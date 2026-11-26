@@ -31,3 +31,8 @@ outdir/
 
 # Internal planning notes
 Turkish Fact-Checking Platforms Analysis.md
+
+# Preprint build outputs (regenerate with make_preprint.py)
+preprint/figures/
+preprint/*.pdf
+preprint/*.zip
