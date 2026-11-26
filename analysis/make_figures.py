@@ -32,8 +32,11 @@ INK, INK2, GRID = "#0b0b0b", "#52514e", "#e4e3df"
 SEQ = LinearSegmentedColormap.from_list("seq", ["#f4f8fd", "#cde2fb", "#86b6ef", "#3987e5", "#1c5cab", "#0d366b"])
 DIV = LinearSegmentedColormap.from_list("div", ["#d03b3b", "#f0efec", "#2a78d6"])
 
+# Journal requirements: Times New Roman inside figures, editable (TrueType-embedded) PDF, at most 16 x 20 cm.
+MAX_W_CM, MAX_H_CM = 16.0, 20.0
 plt.rcParams.update({
-    "font.family": "DejaVu Sans", "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
+    "font.family": "serif", "font.serif": ["Times New Roman", "Times", "DejaVu Serif"], "mathtext.fontset": "stix",
+    "pdf.fonttype": 42, "font.size": 8, "axes.titlesize": 9, "axes.labelsize": 8,
     "axes.edgecolor": INK2, "axes.labelcolor": INK, "xtick.color": INK2, "ytick.color": INK2, "text.color": INK,
     "axes.spines.top": False, "axes.spines.right": False, "axes.grid": True, "grid.color": GRID, "grid.linewidth": 0.6,
     "axes.axisbelow": True, "legend.frameon": False, "legend.fontsize": 7.5, "lines.linewidth": 1.6,
@@ -47,10 +50,25 @@ def read(name: str) -> pd.DataFrame:
     return d.replace({c: {"EN-IFCN": "EN-FCN"} for c in d.columns if not pd.api.types.is_numeric_dtype(d[c])})
 
 
+def _fit_pdf(path: Path) -> None:
+    """Scale a saved PDF (vector content included) down to the journal's maximum figure size."""
+    from pypdf import PdfWriter
+
+    writer = PdfWriter(clone_from=str(path))
+    page = writer.pages[0]
+    w_cm, h_cm = float(page.mediabox.width) / 72 * 2.54, float(page.mediabox.height) / 72 * 2.54
+    factor = min(1.0, MAX_W_CM / w_cm, MAX_H_CM / h_cm)
+    if factor < 1.0:
+        page.scale_by(factor)
+        with open(path, "wb") as f:
+            writer.write(f)
+
+
 def save(fig, name: str) -> None:
     fig.savefig(OUT / f"{name}.pdf", bbox_inches="tight")
     fig.savefig(OUT / f"{name}.png", bbox_inches="tight")
     plt.close(fig)
+    _fit_pdf(OUT / f"{name}.pdf")
     print("saved", name)
 
 
