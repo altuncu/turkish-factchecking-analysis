@@ -1,0 +1,2117 @@
+org_a,org_b,cosine,group_a,group_b
+AFP Fact Check,AFP Fact Check,0.99999994,EN-IFCN,EN-IFCN
+AFP Fact Check,AP News,0.6420375,EN-IFCN,EN-IFCN
+AFP Fact Check,Africa Check,0.7739582,EN-IFCN,EN-IFCN
+AFP Fact Check,Australian Associated Press,0.7912775,EN-IFCN,EN-IFCN
+AFP Fact Check,BOOM,0.8367822,EN-IFCN,EN-IFCN
+AFP Fact Check,Check Your Fact,0.7686187,EN-IFCN,EN-IFCN
+AFP Fact Check,DFRAC_ORG,0.8212925,EN-IFCN,EN-IFCN
+AFP Fact Check,DigitEye India | Fact Checkers,0.79335856,EN-IFCN,EN-IFCN
+AFP Fact Check,Dubawa,0.7811203,EN-IFCN,EN-IFCN
+AFP Fact Check,FACTLY,0.8685975,EN-IFCN,EN-IFCN
+AFP Fact Check,FactCheck.org,0.5949255,EN-IFCN,EN-IFCN
+AFP Fact Check,FactCheckNI,0.34404308,EN-IFCN,EN-IFCN
+AFP Fact Check,FactCheckZW,0.62016475,EN-IFCN,EN-IFCN
+AFP Fact Check,First Check,0.5039613,EN-IFCN,EN-IFCN
+AFP Fact Check,Full Fact,0.7164192,EN-IFCN,EN-IFCN
+AFP Fact Check,Grass Fact Check,0.5578547,EN-IFCN,EN-IFCN
+AFP Fact Check,India Today,0.87050456,EN-IFCN,EN-IFCN
+AFP Fact Check,Lead Stories,0.6882075,EN-IFCN,EN-IFCN
+AFP Fact Check,MindaNews,0.726469,EN-IFCN,EN-IFCN
+AFP Fact Check,Myth Detector,0.77366567,EN-IFCN,EN-IFCN
+AFP Fact Check,NewsMeter,0.7965678,EN-IFCN,EN-IFCN
+AFP Fact Check,NewsMobile,0.8738889,EN-IFCN,EN-IFCN
+AFP Fact Check,PA Fact Check,0.66239524,EN-IFCN,EN-IFCN
+AFP Fact Check,PolitiFact,0.6066803,EN-IFCN,EN-IFCN
+AFP Fact Check,PressOnePH,0.7494613,EN-IFCN,EN-IFCN
+AFP Fact Check,RMIT ABC Fact Check,0.49608743,EN-IFCN,EN-IFCN
+AFP Fact Check,Science Feedback,0.5787456,EN-IFCN,EN-IFCN
+AFP Fact Check,Snopes,0.78950506,EN-IFCN,EN-IFCN
+AFP Fact Check,THIP Media,0.52147186,EN-IFCN,EN-IFCN
+AFP Fact Check,The Dispatch,0.72382176,EN-IFCN,EN-IFCN
+AFP Fact Check,The Ferret,0.47805163,EN-IFCN,EN-IFCN
+AFP Fact Check,The Stage Media Liberia,0.5799148,EN-IFCN,EN-IFCN
+AFP Fact Check,TheJournal.ie,0.66686094,EN-IFCN,EN-IFCN
+AFP Fact Check,USA TODAY,0.8172505,EN-IFCN,EN-IFCN
+AFP Fact Check,VERA Files,0.7424335,EN-IFCN,EN-IFCN
+AFP Fact Check,Vishvas News,0.7981588,EN-IFCN,EN-IFCN
+AFP Fact Check,WebQoof,0.8687599,EN-IFCN,EN-IFCN
+AFP Fact Check,Wisconsin Watch,0.24135649,EN-IFCN,EN-IFCN
+AFP Fact Check,annie lab,0.8728376,EN-IFCN,EN-IFCN
+AFP Fact Check,Doğrula,0.880411,EN-IFCN,TR-IFCN
+AFP Fact Check,Doğruluk Payı,0.86160105,EN-IFCN,TR-IFCN
+AFP Fact Check,Teyit,0.881485,EN-IFCN,TR-IFCN
+AFP Fact Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.77923536,EN-IFCN,TR-State
+AFP Fact Check,Günün Yalanları,0.7538986,EN-IFCN,TR-nonIFCN
+AFP Fact Check,Malumatfuruş,0.822821,EN-IFCN,TR-nonIFCN
+AFP Fact Check,Yalansavar,0.6117752,EN-IFCN,TR-nonIFCN
+AP News,AFP Fact Check,0.6420375,EN-IFCN,EN-IFCN
+AP News,AP News,1.0,EN-IFCN,EN-IFCN
+AP News,Africa Check,0.48994523,EN-IFCN,EN-IFCN
+AP News,Australian Associated Press,0.65675163,EN-IFCN,EN-IFCN
+AP News,BOOM,0.53810257,EN-IFCN,EN-IFCN
+AP News,Check Your Fact,0.7235426,EN-IFCN,EN-IFCN
+AP News,DFRAC_ORG,0.53141963,EN-IFCN,EN-IFCN
+AP News,DigitEye India | Fact Checkers,0.52657324,EN-IFCN,EN-IFCN
+AP News,Dubawa,0.51270145,EN-IFCN,EN-IFCN
+AP News,FACTLY,0.5380177,EN-IFCN,EN-IFCN
+AP News,FactCheck.org,0.7218361,EN-IFCN,EN-IFCN
+AP News,FactCheckNI,0.3511867,EN-IFCN,EN-IFCN
+AP News,FactCheckZW,0.488677,EN-IFCN,EN-IFCN
+AP News,First Check,0.4933949,EN-IFCN,EN-IFCN
+AP News,Full Fact,0.62214434,EN-IFCN,EN-IFCN
+AP News,Grass Fact Check,0.5463304,EN-IFCN,EN-IFCN
+AP News,India Today,0.58735836,EN-IFCN,EN-IFCN
+AP News,Lead Stories,0.7567502,EN-IFCN,EN-IFCN
+AP News,MindaNews,0.47700396,EN-IFCN,EN-IFCN
+AP News,Myth Detector,0.60856485,EN-IFCN,EN-IFCN
+AP News,NewsMeter,0.5078798,EN-IFCN,EN-IFCN
+AP News,NewsMobile,0.58190733,EN-IFCN,EN-IFCN
+AP News,PA Fact Check,0.5535536,EN-IFCN,EN-IFCN
+AP News,PolitiFact,0.6709894,EN-IFCN,EN-IFCN
+AP News,PressOnePH,0.561874,EN-IFCN,EN-IFCN
+AP News,RMIT ABC Fact Check,0.61033916,EN-IFCN,EN-IFCN
+AP News,Science Feedback,0.5393218,EN-IFCN,EN-IFCN
+AP News,Snopes,0.7317949,EN-IFCN,EN-IFCN
+AP News,THIP Media,0.5037225,EN-IFCN,EN-IFCN
+AP News,The Dispatch,0.7501217,EN-IFCN,EN-IFCN
+AP News,The Ferret,0.46033782,EN-IFCN,EN-IFCN
+AP News,The Stage Media Liberia,0.43171686,EN-IFCN,EN-IFCN
+AP News,TheJournal.ie,0.65511334,EN-IFCN,EN-IFCN
+AP News,USA TODAY,0.7317518,EN-IFCN,EN-IFCN
+AP News,VERA Files,0.5591399,EN-IFCN,EN-IFCN
+AP News,Vishvas News,0.59708136,EN-IFCN,EN-IFCN
+AP News,WebQoof,0.575855,EN-IFCN,EN-IFCN
+AP News,Wisconsin Watch,0.3976214,EN-IFCN,EN-IFCN
+AP News,annie lab,0.5996394,EN-IFCN,EN-IFCN
+AP News,Doğrula,0.6222043,EN-IFCN,TR-IFCN
+AP News,Doğruluk Payı,0.5468817,EN-IFCN,TR-IFCN
+AP News,Teyit,0.59080595,EN-IFCN,TR-IFCN
+AP News,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.5441536,EN-IFCN,TR-State
+AP News,Günün Yalanları,0.56084764,EN-IFCN,TR-nonIFCN
+AP News,Malumatfuruş,0.5557981,EN-IFCN,TR-nonIFCN
+AP News,Yalansavar,0.58675855,EN-IFCN,TR-nonIFCN
+Africa Check,AFP Fact Check,0.7739582,EN-IFCN,EN-IFCN
+Africa Check,AP News,0.48994523,EN-IFCN,EN-IFCN
+Africa Check,Africa Check,0.99999976,EN-IFCN,EN-IFCN
+Africa Check,Australian Associated Press,0.70645547,EN-IFCN,EN-IFCN
+Africa Check,BOOM,0.5631541,EN-IFCN,EN-IFCN
+Africa Check,Check Your Fact,0.54560506,EN-IFCN,EN-IFCN
+Africa Check,DFRAC_ORG,0.58222544,EN-IFCN,EN-IFCN
+Africa Check,DigitEye India | Fact Checkers,0.5886842,EN-IFCN,EN-IFCN
+Africa Check,Dubawa,0.88118076,EN-IFCN,EN-IFCN
+Africa Check,FACTLY,0.591468,EN-IFCN,EN-IFCN
+Africa Check,FactCheck.org,0.473283,EN-IFCN,EN-IFCN
+Africa Check,FactCheckNI,0.39394936,EN-IFCN,EN-IFCN
+Africa Check,FactCheckZW,0.8494637,EN-IFCN,EN-IFCN
+Africa Check,First Check,0.46390283,EN-IFCN,EN-IFCN
+Africa Check,Full Fact,0.6737224,EN-IFCN,EN-IFCN
+Africa Check,Grass Fact Check,0.5812274,EN-IFCN,EN-IFCN
+Africa Check,India Today,0.6212832,EN-IFCN,EN-IFCN
+Africa Check,Lead Stories,0.505018,EN-IFCN,EN-IFCN
+Africa Check,MindaNews,0.6654955,EN-IFCN,EN-IFCN
+Africa Check,Myth Detector,0.62091935,EN-IFCN,EN-IFCN
+Africa Check,NewsMeter,0.56877434,EN-IFCN,EN-IFCN
+Africa Check,NewsMobile,0.6104324,EN-IFCN,EN-IFCN
+Africa Check,PA Fact Check,0.6299439,EN-IFCN,EN-IFCN
+Africa Check,PolitiFact,0.4963413,EN-IFCN,EN-IFCN
+Africa Check,PressOnePH,0.6251167,EN-IFCN,EN-IFCN
+Africa Check,RMIT ABC Fact Check,0.50468767,EN-IFCN,EN-IFCN
+Africa Check,Science Feedback,0.5001644,EN-IFCN,EN-IFCN
+Africa Check,Snopes,0.5779545,EN-IFCN,EN-IFCN
+Africa Check,THIP Media,0.47088435,EN-IFCN,EN-IFCN
+Africa Check,The Dispatch,0.556302,EN-IFCN,EN-IFCN
+Africa Check,The Ferret,0.5176101,EN-IFCN,EN-IFCN
+Africa Check,The Stage Media Liberia,0.76614237,EN-IFCN,EN-IFCN
+Africa Check,TheJournal.ie,0.5917781,EN-IFCN,EN-IFCN
+Africa Check,USA TODAY,0.55041397,EN-IFCN,EN-IFCN
+Africa Check,VERA Files,0.653435,EN-IFCN,EN-IFCN
+Africa Check,Vishvas News,0.58459973,EN-IFCN,EN-IFCN
+Africa Check,WebQoof,0.604112,EN-IFCN,EN-IFCN
+Africa Check,Wisconsin Watch,0.15622619,EN-IFCN,EN-IFCN
+Africa Check,annie lab,0.6084868,EN-IFCN,EN-IFCN
+Africa Check,Doğrula,0.6521819,EN-IFCN,TR-IFCN
+Africa Check,Doğruluk Payı,0.62278295,EN-IFCN,TR-IFCN
+Africa Check,Teyit,0.63554716,EN-IFCN,TR-IFCN
+Africa Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.5967859,EN-IFCN,TR-State
+Africa Check,Günün Yalanları,0.6419795,EN-IFCN,TR-nonIFCN
+Africa Check,Malumatfuruş,0.6258917,EN-IFCN,TR-nonIFCN
+Africa Check,Yalansavar,0.49243194,EN-IFCN,TR-nonIFCN
+Australian Associated Press,AFP Fact Check,0.7912775,EN-IFCN,EN-IFCN
+Australian Associated Press,AP News,0.65675163,EN-IFCN,EN-IFCN
+Australian Associated Press,Africa Check,0.70645547,EN-IFCN,EN-IFCN
+Australian Associated Press,Australian Associated Press,1.0,EN-IFCN,EN-IFCN
+Australian Associated Press,BOOM,0.61096454,EN-IFCN,EN-IFCN
+Australian Associated Press,Check Your Fact,0.71966684,EN-IFCN,EN-IFCN
+Australian Associated Press,DFRAC_ORG,0.6191791,EN-IFCN,EN-IFCN
+Australian Associated Press,DigitEye India | Fact Checkers,0.61697245,EN-IFCN,EN-IFCN
+Australian Associated Press,Dubawa,0.70326805,EN-IFCN,EN-IFCN
+Australian Associated Press,FACTLY,0.63972723,EN-IFCN,EN-IFCN
+Australian Associated Press,FactCheck.org,0.6783769,EN-IFCN,EN-IFCN
+Australian Associated Press,FactCheckNI,0.4727612,EN-IFCN,EN-IFCN
+Australian Associated Press,FactCheckZW,0.6447373,EN-IFCN,EN-IFCN
+Australian Associated Press,First Check,0.63733554,EN-IFCN,EN-IFCN
+Australian Associated Press,Full Fact,0.8222041,EN-IFCN,EN-IFCN
+Australian Associated Press,Grass Fact Check,0.5944834,EN-IFCN,EN-IFCN
+Australian Associated Press,India Today,0.6696272,EN-IFCN,EN-IFCN
+Australian Associated Press,Lead Stories,0.68145394,EN-IFCN,EN-IFCN
+Australian Associated Press,MindaNews,0.6084557,EN-IFCN,EN-IFCN
+Australian Associated Press,Myth Detector,0.67535615,EN-IFCN,EN-IFCN
+Australian Associated Press,NewsMeter,0.5936463,EN-IFCN,EN-IFCN
+Australian Associated Press,NewsMobile,0.65451753,EN-IFCN,EN-IFCN
+Australian Associated Press,PA Fact Check,0.7327484,EN-IFCN,EN-IFCN
+Australian Associated Press,PolitiFact,0.6693717,EN-IFCN,EN-IFCN
+Australian Associated Press,PressOnePH,0.6386358,EN-IFCN,EN-IFCN
+Australian Associated Press,RMIT ABC Fact Check,0.74549305,EN-IFCN,EN-IFCN
+Australian Associated Press,Science Feedback,0.7689061,EN-IFCN,EN-IFCN
+Australian Associated Press,Snopes,0.73740685,EN-IFCN,EN-IFCN
+Australian Associated Press,THIP Media,0.594952,EN-IFCN,EN-IFCN
+Australian Associated Press,The Dispatch,0.72919977,EN-IFCN,EN-IFCN
+Australian Associated Press,The Ferret,0.65594405,EN-IFCN,EN-IFCN
+Australian Associated Press,The Stage Media Liberia,0.5129117,EN-IFCN,EN-IFCN
+Australian Associated Press,TheJournal.ie,0.7915858,EN-IFCN,EN-IFCN
+Australian Associated Press,USA TODAY,0.7461492,EN-IFCN,EN-IFCN
+Australian Associated Press,VERA Files,0.6493942,EN-IFCN,EN-IFCN
+Australian Associated Press,Vishvas News,0.6501236,EN-IFCN,EN-IFCN
+Australian Associated Press,WebQoof,0.6534822,EN-IFCN,EN-IFCN
+Australian Associated Press,Wisconsin Watch,0.33028203,EN-IFCN,EN-IFCN
+Australian Associated Press,annie lab,0.7325612,EN-IFCN,EN-IFCN
+Australian Associated Press,Doğrula,0.72859216,EN-IFCN,TR-IFCN
+Australian Associated Press,Doğruluk Payı,0.7065569,EN-IFCN,TR-IFCN
+Australian Associated Press,Teyit,0.70455,EN-IFCN,TR-IFCN
+Australian Associated Press,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6850761,EN-IFCN,TR-State
+Australian Associated Press,Günün Yalanları,0.64006495,EN-IFCN,TR-nonIFCN
+Australian Associated Press,Malumatfuruş,0.67238057,EN-IFCN,TR-nonIFCN
+Australian Associated Press,Yalansavar,0.65426147,EN-IFCN,TR-nonIFCN
+BOOM,AFP Fact Check,0.8367822,EN-IFCN,EN-IFCN
+BOOM,AP News,0.53810257,EN-IFCN,EN-IFCN
+BOOM,Africa Check,0.5631541,EN-IFCN,EN-IFCN
+BOOM,Australian Associated Press,0.61096454,EN-IFCN,EN-IFCN
+BOOM,BOOM,1.0,EN-IFCN,EN-IFCN
+BOOM,Check Your Fact,0.67941916,EN-IFCN,EN-IFCN
+BOOM,DFRAC_ORG,0.9364379,EN-IFCN,EN-IFCN
+BOOM,DigitEye India | Fact Checkers,0.92596555,EN-IFCN,EN-IFCN
+BOOM,Dubawa,0.6483549,EN-IFCN,EN-IFCN
+BOOM,FACTLY,0.9643962,EN-IFCN,EN-IFCN
+BOOM,FactCheck.org,0.42928216,EN-IFCN,EN-IFCN
+BOOM,FactCheckNI,0.25202727,EN-IFCN,EN-IFCN
+BOOM,FactCheckZW,0.5011289,EN-IFCN,EN-IFCN
+BOOM,First Check,0.41214368,EN-IFCN,EN-IFCN
+BOOM,Full Fact,0.5451009,EN-IFCN,EN-IFCN
+BOOM,Grass Fact Check,0.43616638,EN-IFCN,EN-IFCN
+BOOM,India Today,0.95411754,EN-IFCN,EN-IFCN
+BOOM,Lead Stories,0.6166757,EN-IFCN,EN-IFCN
+BOOM,MindaNews,0.5870919,EN-IFCN,EN-IFCN
+BOOM,Myth Detector,0.62039757,EN-IFCN,EN-IFCN
+BOOM,NewsMeter,0.9366735,EN-IFCN,EN-IFCN
+BOOM,NewsMobile,0.965752,EN-IFCN,EN-IFCN
+BOOM,PA Fact Check,0.55326915,EN-IFCN,EN-IFCN
+BOOM,PolitiFact,0.4126801,EN-IFCN,EN-IFCN
+BOOM,PressOnePH,0.60191303,EN-IFCN,EN-IFCN
+BOOM,RMIT ABC Fact Check,0.38939828,EN-IFCN,EN-IFCN
+BOOM,Science Feedback,0.35062337,EN-IFCN,EN-IFCN
+BOOM,Snopes,0.63095534,EN-IFCN,EN-IFCN
+BOOM,THIP Media,0.42977104,EN-IFCN,EN-IFCN
+BOOM,The Dispatch,0.5570604,EN-IFCN,EN-IFCN
+BOOM,The Ferret,0.36539772,EN-IFCN,EN-IFCN
+BOOM,The Stage Media Liberia,0.4267527,EN-IFCN,EN-IFCN
+BOOM,TheJournal.ie,0.5289083,EN-IFCN,EN-IFCN
+BOOM,USA TODAY,0.6414087,EN-IFCN,EN-IFCN
+BOOM,VERA Files,0.602221,EN-IFCN,EN-IFCN
+BOOM,Vishvas News,0.8980063,EN-IFCN,EN-IFCN
+BOOM,WebQoof,0.98608387,EN-IFCN,EN-IFCN
+BOOM,Wisconsin Watch,0.17892122,EN-IFCN,EN-IFCN
+BOOM,annie lab,0.7531159,EN-IFCN,EN-IFCN
+BOOM,Doğrula,0.7363275,EN-IFCN,TR-IFCN
+BOOM,Doğruluk Payı,0.6822624,EN-IFCN,TR-IFCN
+BOOM,Teyit,0.75701934,EN-IFCN,TR-IFCN
+BOOM,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6742227,EN-IFCN,TR-State
+BOOM,Günün Yalanları,0.6463747,EN-IFCN,TR-nonIFCN
+BOOM,Malumatfuruş,0.70692194,EN-IFCN,TR-nonIFCN
+BOOM,Yalansavar,0.4218135,EN-IFCN,TR-nonIFCN
+Check Your Fact,AFP Fact Check,0.7686187,EN-IFCN,EN-IFCN
+Check Your Fact,AP News,0.7235426,EN-IFCN,EN-IFCN
+Check Your Fact,Africa Check,0.54560506,EN-IFCN,EN-IFCN
+Check Your Fact,Australian Associated Press,0.71966684,EN-IFCN,EN-IFCN
+Check Your Fact,BOOM,0.67941916,EN-IFCN,EN-IFCN
+Check Your Fact,Check Your Fact,1.0,EN-IFCN,EN-IFCN
+Check Your Fact,DFRAC_ORG,0.70169497,EN-IFCN,EN-IFCN
+Check Your Fact,DigitEye India | Fact Checkers,0.6482666,EN-IFCN,EN-IFCN
+Check Your Fact,Dubawa,0.6436789,EN-IFCN,EN-IFCN
+Check Your Fact,FACTLY,0.7002517,EN-IFCN,EN-IFCN
+Check Your Fact,FactCheck.org,0.7860274,EN-IFCN,EN-IFCN
+Check Your Fact,FactCheckNI,0.3294333,EN-IFCN,EN-IFCN
+Check Your Fact,FactCheckZW,0.50388664,EN-IFCN,EN-IFCN
+Check Your Fact,First Check,0.46780312,EN-IFCN,EN-IFCN
+Check Your Fact,Full Fact,0.676884,EN-IFCN,EN-IFCN
+Check Your Fact,Grass Fact Check,0.54671913,EN-IFCN,EN-IFCN
+Check Your Fact,India Today,0.7131822,EN-IFCN,EN-IFCN
+Check Your Fact,Lead Stories,0.9083972,EN-IFCN,EN-IFCN
+Check Your Fact,MindaNews,0.58584404,EN-IFCN,EN-IFCN
+Check Your Fact,Myth Detector,0.71003485,EN-IFCN,EN-IFCN
+Check Your Fact,NewsMeter,0.63213456,EN-IFCN,EN-IFCN
+Check Your Fact,NewsMobile,0.72498333,EN-IFCN,EN-IFCN
+Check Your Fact,PA Fact Check,0.64939046,EN-IFCN,EN-IFCN
+Check Your Fact,PolitiFact,0.7772122,EN-IFCN,EN-IFCN
+Check Your Fact,PressOnePH,0.738796,EN-IFCN,EN-IFCN
+Check Your Fact,RMIT ABC Fact Check,0.5585277,EN-IFCN,EN-IFCN
+Check Your Fact,Science Feedback,0.48995647,EN-IFCN,EN-IFCN
+Check Your Fact,Snopes,0.88179797,EN-IFCN,EN-IFCN
+Check Your Fact,THIP Media,0.5221053,EN-IFCN,EN-IFCN
+Check Your Fact,The Dispatch,0.9106364,EN-IFCN,EN-IFCN
+Check Your Fact,The Ferret,0.46806628,EN-IFCN,EN-IFCN
+Check Your Fact,The Stage Media Liberia,0.4873876,EN-IFCN,EN-IFCN
+Check Your Fact,TheJournal.ie,0.6665224,EN-IFCN,EN-IFCN
+Check Your Fact,USA TODAY,0.892285,EN-IFCN,EN-IFCN
+Check Your Fact,VERA Files,0.6851224,EN-IFCN,EN-IFCN
+Check Your Fact,Vishvas News,0.6661839,EN-IFCN,EN-IFCN
+Check Your Fact,WebQoof,0.7030183,EN-IFCN,EN-IFCN
+Check Your Fact,Wisconsin Watch,0.4245684,EN-IFCN,EN-IFCN
+Check Your Fact,annie lab,0.7441647,EN-IFCN,EN-IFCN
+Check Your Fact,Doğrula,0.7292768,EN-IFCN,TR-IFCN
+Check Your Fact,Doğruluk Payı,0.70134366,EN-IFCN,TR-IFCN
+Check Your Fact,Teyit,0.72407734,EN-IFCN,TR-IFCN
+Check Your Fact,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.70077884,EN-IFCN,TR-State
+Check Your Fact,Günün Yalanları,0.65600836,EN-IFCN,TR-nonIFCN
+Check Your Fact,Malumatfuruş,0.6564326,EN-IFCN,TR-nonIFCN
+Check Your Fact,Yalansavar,0.48519975,EN-IFCN,TR-nonIFCN
+DFRAC_ORG,AFP Fact Check,0.8212925,EN-IFCN,EN-IFCN
+DFRAC_ORG,AP News,0.53141963,EN-IFCN,EN-IFCN
+DFRAC_ORG,Africa Check,0.58222544,EN-IFCN,EN-IFCN
+DFRAC_ORG,Australian Associated Press,0.6191791,EN-IFCN,EN-IFCN
+DFRAC_ORG,BOOM,0.9364379,EN-IFCN,EN-IFCN
+DFRAC_ORG,Check Your Fact,0.70169497,EN-IFCN,EN-IFCN
+DFRAC_ORG,DFRAC_ORG,0.99999994,EN-IFCN,EN-IFCN
+DFRAC_ORG,DigitEye India | Fact Checkers,0.9424898,EN-IFCN,EN-IFCN
+DFRAC_ORG,Dubawa,0.669279,EN-IFCN,EN-IFCN
+DFRAC_ORG,FACTLY,0.93149066,EN-IFCN,EN-IFCN
+DFRAC_ORG,FactCheck.org,0.44831356,EN-IFCN,EN-IFCN
+DFRAC_ORG,FactCheckNI,0.32306373,EN-IFCN,EN-IFCN
+DFRAC_ORG,FactCheckZW,0.54165757,EN-IFCN,EN-IFCN
+DFRAC_ORG,First Check,0.4619922,EN-IFCN,EN-IFCN
+DFRAC_ORG,Full Fact,0.57899654,EN-IFCN,EN-IFCN
+DFRAC_ORG,Grass Fact Check,0.4973219,EN-IFCN,EN-IFCN
+DFRAC_ORG,India Today,0.9585959,EN-IFCN,EN-IFCN
+DFRAC_ORG,Lead Stories,0.62371004,EN-IFCN,EN-IFCN
+DFRAC_ORG,MindaNews,0.63564205,EN-IFCN,EN-IFCN
+DFRAC_ORG,Myth Detector,0.6538631,EN-IFCN,EN-IFCN
+DFRAC_ORG,NewsMeter,0.94311565,EN-IFCN,EN-IFCN
+DFRAC_ORG,NewsMobile,0.9652198,EN-IFCN,EN-IFCN
+DFRAC_ORG,PA Fact Check,0.599645,EN-IFCN,EN-IFCN
+DFRAC_ORG,PolitiFact,0.42242765,EN-IFCN,EN-IFCN
+DFRAC_ORG,PressOnePH,0.64731157,EN-IFCN,EN-IFCN
+DFRAC_ORG,RMIT ABC Fact Check,0.4581056,EN-IFCN,EN-IFCN
+DFRAC_ORG,Science Feedback,0.35152918,EN-IFCN,EN-IFCN
+DFRAC_ORG,Snopes,0.641849,EN-IFCN,EN-IFCN
+DFRAC_ORG,THIP Media,0.4904701,EN-IFCN,EN-IFCN
+DFRAC_ORG,The Dispatch,0.5972827,EN-IFCN,EN-IFCN
+DFRAC_ORG,The Ferret,0.4114887,EN-IFCN,EN-IFCN
+DFRAC_ORG,The Stage Media Liberia,0.45519787,EN-IFCN,EN-IFCN
+DFRAC_ORG,TheJournal.ie,0.5759323,EN-IFCN,EN-IFCN
+DFRAC_ORG,USA TODAY,0.65094674,EN-IFCN,EN-IFCN
+DFRAC_ORG,VERA Files,0.64662564,EN-IFCN,EN-IFCN
+DFRAC_ORG,Vishvas News,0.89597595,EN-IFCN,EN-IFCN
+DFRAC_ORG,WebQoof,0.9592837,EN-IFCN,EN-IFCN
+DFRAC_ORG,Wisconsin Watch,0.18069296,EN-IFCN,EN-IFCN
+DFRAC_ORG,annie lab,0.72172976,EN-IFCN,EN-IFCN
+DFRAC_ORG,Doğrula,0.742996,EN-IFCN,TR-IFCN
+DFRAC_ORG,Doğruluk Payı,0.7026275,EN-IFCN,TR-IFCN
+DFRAC_ORG,Teyit,0.7330036,EN-IFCN,TR-IFCN
+DFRAC_ORG,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.70439446,EN-IFCN,TR-State
+DFRAC_ORG,Günün Yalanları,0.68757594,EN-IFCN,TR-nonIFCN
+DFRAC_ORG,Malumatfuruş,0.7109253,EN-IFCN,TR-nonIFCN
+DFRAC_ORG,Yalansavar,0.44833732,EN-IFCN,TR-nonIFCN
+DigitEye India | Fact Checkers,AFP Fact Check,0.79335856,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,AP News,0.52657324,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Africa Check,0.5886842,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Australian Associated Press,0.61697245,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,BOOM,0.92596555,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Check Your Fact,0.6482666,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,DFRAC_ORG,0.9424898,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,DigitEye India | Fact Checkers,1.0000002,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Dubawa,0.6661948,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,FACTLY,0.92898464,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,FactCheck.org,0.44527018,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,FactCheckNI,0.32577097,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,FactCheckZW,0.54889226,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,First Check,0.49591213,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Full Fact,0.5550991,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Grass Fact Check,0.4722407,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,India Today,0.94218135,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Lead Stories,0.61122584,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,MindaNews,0.60936487,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Myth Detector,0.57139957,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,NewsMeter,0.96726704,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,NewsMobile,0.9564614,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,PA Fact Check,0.57001865,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,PolitiFact,0.4157202,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,PressOnePH,0.6075365,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,RMIT ABC Fact Check,0.4662488,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Science Feedback,0.3733545,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Snopes,0.6056584,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,THIP Media,0.51679206,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,The Dispatch,0.570127,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,The Ferret,0.38035762,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,The Stage Media Liberia,0.4519956,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,TheJournal.ie,0.5627524,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,USA TODAY,0.6094736,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,VERA Files,0.62224686,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Vishvas News,0.90557575,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,WebQoof,0.95230985,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Wisconsin Watch,0.22284842,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,annie lab,0.6856979,EN-IFCN,EN-IFCN
+DigitEye India | Fact Checkers,Doğrula,0.67324495,EN-IFCN,TR-IFCN
+DigitEye India | Fact Checkers,Doğruluk Payı,0.64169276,EN-IFCN,TR-IFCN
+DigitEye India | Fact Checkers,Teyit,0.673244,EN-IFCN,TR-IFCN
+DigitEye India | Fact Checkers,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6200257,EN-IFCN,TR-State
+DigitEye India | Fact Checkers,Günün Yalanları,0.6191754,EN-IFCN,TR-nonIFCN
+DigitEye India | Fact Checkers,Malumatfuruş,0.64680135,EN-IFCN,TR-nonIFCN
+DigitEye India | Fact Checkers,Yalansavar,0.4289607,EN-IFCN,TR-nonIFCN
+Dubawa,AFP Fact Check,0.7811203,EN-IFCN,EN-IFCN
+Dubawa,AP News,0.51270145,EN-IFCN,EN-IFCN
+Dubawa,Africa Check,0.88118076,EN-IFCN,EN-IFCN
+Dubawa,Australian Associated Press,0.70326805,EN-IFCN,EN-IFCN
+Dubawa,BOOM,0.6483549,EN-IFCN,EN-IFCN
+Dubawa,Check Your Fact,0.6436789,EN-IFCN,EN-IFCN
+Dubawa,DFRAC_ORG,0.669279,EN-IFCN,EN-IFCN
+Dubawa,DigitEye India | Fact Checkers,0.6661948,EN-IFCN,EN-IFCN
+Dubawa,Dubawa,1.0000001,EN-IFCN,EN-IFCN
+Dubawa,FACTLY,0.66330045,EN-IFCN,EN-IFCN
+Dubawa,FactCheck.org,0.5084797,EN-IFCN,EN-IFCN
+Dubawa,FactCheckNI,0.37107372,EN-IFCN,EN-IFCN
+Dubawa,FactCheckZW,0.7367594,EN-IFCN,EN-IFCN
+Dubawa,First Check,0.46929267,EN-IFCN,EN-IFCN
+Dubawa,Full Fact,0.6401987,EN-IFCN,EN-IFCN
+Dubawa,Grass Fact Check,0.53416604,EN-IFCN,EN-IFCN
+Dubawa,India Today,0.68456846,EN-IFCN,EN-IFCN
+Dubawa,Lead Stories,0.6044951,EN-IFCN,EN-IFCN
+Dubawa,MindaNews,0.7336502,EN-IFCN,EN-IFCN
+Dubawa,Myth Detector,0.5636528,EN-IFCN,EN-IFCN
+Dubawa,NewsMeter,0.6433729,EN-IFCN,EN-IFCN
+Dubawa,NewsMobile,0.68428385,EN-IFCN,EN-IFCN
+Dubawa,PA Fact Check,0.61209255,EN-IFCN,EN-IFCN
+Dubawa,PolitiFact,0.5051647,EN-IFCN,EN-IFCN
+Dubawa,PressOnePH,0.72876966,EN-IFCN,EN-IFCN
+Dubawa,RMIT ABC Fact Check,0.5272962,EN-IFCN,EN-IFCN
+Dubawa,Science Feedback,0.46110827,EN-IFCN,EN-IFCN
+Dubawa,Snopes,0.60594124,EN-IFCN,EN-IFCN
+Dubawa,THIP Media,0.48573,EN-IFCN,EN-IFCN
+Dubawa,The Dispatch,0.5892729,EN-IFCN,EN-IFCN
+Dubawa,The Ferret,0.48245233,EN-IFCN,EN-IFCN
+Dubawa,The Stage Media Liberia,0.76357573,EN-IFCN,EN-IFCN
+Dubawa,TheJournal.ie,0.5881537,EN-IFCN,EN-IFCN
+Dubawa,USA TODAY,0.5789509,EN-IFCN,EN-IFCN
+Dubawa,VERA Files,0.73503935,EN-IFCN,EN-IFCN
+Dubawa,Vishvas News,0.6671231,EN-IFCN,EN-IFCN
+Dubawa,WebQoof,0.6800587,EN-IFCN,EN-IFCN
+Dubawa,Wisconsin Watch,0.18989035,EN-IFCN,EN-IFCN
+Dubawa,annie lab,0.67198384,EN-IFCN,EN-IFCN
+Dubawa,Doğrula,0.66446936,EN-IFCN,TR-IFCN
+Dubawa,Doğruluk Payı,0.62149966,EN-IFCN,TR-IFCN
+Dubawa,Teyit,0.6563659,EN-IFCN,TR-IFCN
+Dubawa,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6430283,EN-IFCN,TR-State
+Dubawa,Günün Yalanları,0.67041624,EN-IFCN,TR-nonIFCN
+Dubawa,Malumatfuruş,0.632863,EN-IFCN,TR-nonIFCN
+Dubawa,Yalansavar,0.45275903,EN-IFCN,TR-nonIFCN
+FACTLY,AFP Fact Check,0.8685975,EN-IFCN,EN-IFCN
+FACTLY,AP News,0.5380177,EN-IFCN,EN-IFCN
+FACTLY,Africa Check,0.591468,EN-IFCN,EN-IFCN
+FACTLY,Australian Associated Press,0.63972723,EN-IFCN,EN-IFCN
+FACTLY,BOOM,0.9643962,EN-IFCN,EN-IFCN
+FACTLY,Check Your Fact,0.7002517,EN-IFCN,EN-IFCN
+FACTLY,DFRAC_ORG,0.93149066,EN-IFCN,EN-IFCN
+FACTLY,DigitEye India | Fact Checkers,0.92898464,EN-IFCN,EN-IFCN
+FACTLY,Dubawa,0.66330045,EN-IFCN,EN-IFCN
+FACTLY,FACTLY,1.0,EN-IFCN,EN-IFCN
+FACTLY,FactCheck.org,0.45116115,EN-IFCN,EN-IFCN
+FACTLY,FactCheckNI,0.28389257,EN-IFCN,EN-IFCN
+FACTLY,FactCheckZW,0.5195755,EN-IFCN,EN-IFCN
+FACTLY,First Check,0.45751286,EN-IFCN,EN-IFCN
+FACTLY,Full Fact,0.6017226,EN-IFCN,EN-IFCN
+FACTLY,Grass Fact Check,0.4542631,EN-IFCN,EN-IFCN
+FACTLY,India Today,0.9523663,EN-IFCN,EN-IFCN
+FACTLY,Lead Stories,0.6455388,EN-IFCN,EN-IFCN
+FACTLY,MindaNews,0.61066085,EN-IFCN,EN-IFCN
+FACTLY,Myth Detector,0.6356813,EN-IFCN,EN-IFCN
+FACTLY,NewsMeter,0.9422488,EN-IFCN,EN-IFCN
+FACTLY,NewsMobile,0.97112787,EN-IFCN,EN-IFCN
+FACTLY,PA Fact Check,0.58413273,EN-IFCN,EN-IFCN
+FACTLY,PolitiFact,0.4379451,EN-IFCN,EN-IFCN
+FACTLY,PressOnePH,0.6290695,EN-IFCN,EN-IFCN
+FACTLY,RMIT ABC Fact Check,0.39652488,EN-IFCN,EN-IFCN
+FACTLY,Science Feedback,0.3961685,EN-IFCN,EN-IFCN
+FACTLY,Snopes,0.6627455,EN-IFCN,EN-IFCN
+FACTLY,THIP Media,0.47667676,EN-IFCN,EN-IFCN
+FACTLY,The Dispatch,0.5866011,EN-IFCN,EN-IFCN
+FACTLY,The Ferret,0.3785236,EN-IFCN,EN-IFCN
+FACTLY,The Stage Media Liberia,0.4342643,EN-IFCN,EN-IFCN
+FACTLY,TheJournal.ie,0.55707395,EN-IFCN,EN-IFCN
+FACTLY,USA TODAY,0.6919383,EN-IFCN,EN-IFCN
+FACTLY,VERA Files,0.6239792,EN-IFCN,EN-IFCN
+FACTLY,Vishvas News,0.90006614,EN-IFCN,EN-IFCN
+FACTLY,WebQoof,0.97806907,EN-IFCN,EN-IFCN
+FACTLY,Wisconsin Watch,0.18922533,EN-IFCN,EN-IFCN
+FACTLY,annie lab,0.7671327,EN-IFCN,EN-IFCN
+FACTLY,Doğrula,0.7725042,EN-IFCN,TR-IFCN
+FACTLY,Doğruluk Payı,0.7356357,EN-IFCN,TR-IFCN
+FACTLY,Teyit,0.79249346,EN-IFCN,TR-IFCN
+FACTLY,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.7070326,EN-IFCN,TR-State
+FACTLY,Günün Yalanları,0.65936875,EN-IFCN,TR-nonIFCN
+FACTLY,Malumatfuruş,0.7361777,EN-IFCN,TR-nonIFCN
+FACTLY,Yalansavar,0.46305516,EN-IFCN,TR-nonIFCN
+FactCheck.org,AFP Fact Check,0.5949255,EN-IFCN,EN-IFCN
+FactCheck.org,AP News,0.7218361,EN-IFCN,EN-IFCN
+FactCheck.org,Africa Check,0.473283,EN-IFCN,EN-IFCN
+FactCheck.org,Australian Associated Press,0.6783769,EN-IFCN,EN-IFCN
+FactCheck.org,BOOM,0.42928216,EN-IFCN,EN-IFCN
+FactCheck.org,Check Your Fact,0.7860274,EN-IFCN,EN-IFCN
+FactCheck.org,DFRAC_ORG,0.44831356,EN-IFCN,EN-IFCN
+FactCheck.org,DigitEye India | Fact Checkers,0.44527018,EN-IFCN,EN-IFCN
+FactCheck.org,Dubawa,0.5084797,EN-IFCN,EN-IFCN
+FactCheck.org,FACTLY,0.45116115,EN-IFCN,EN-IFCN
+FactCheck.org,FactCheck.org,1.0000001,EN-IFCN,EN-IFCN
+FactCheck.org,FactCheckNI,0.3674593,EN-IFCN,EN-IFCN
+FactCheck.org,FactCheckZW,0.46342474,EN-IFCN,EN-IFCN
+FactCheck.org,First Check,0.46765712,EN-IFCN,EN-IFCN
+FactCheck.org,Full Fact,0.6349032,EN-IFCN,EN-IFCN
+FactCheck.org,Grass Fact Check,0.6346613,EN-IFCN,EN-IFCN
+FactCheck.org,India Today,0.45646077,EN-IFCN,EN-IFCN
+FactCheck.org,Lead Stories,0.7672308,EN-IFCN,EN-IFCN
+FactCheck.org,MindaNews,0.43137658,EN-IFCN,EN-IFCN
+FactCheck.org,Myth Detector,0.5971991,EN-IFCN,EN-IFCN
+FactCheck.org,NewsMeter,0.3974278,EN-IFCN,EN-IFCN
+FactCheck.org,NewsMobile,0.47057283,EN-IFCN,EN-IFCN
+FactCheck.org,PA Fact Check,0.6293433,EN-IFCN,EN-IFCN
+FactCheck.org,PolitiFact,0.9336729,EN-IFCN,EN-IFCN
+FactCheck.org,PressOnePH,0.6102461,EN-IFCN,EN-IFCN
+FactCheck.org,RMIT ABC Fact Check,0.65096444,EN-IFCN,EN-IFCN
+FactCheck.org,Science Feedback,0.5639271,EN-IFCN,EN-IFCN
+FactCheck.org,Snopes,0.76085544,EN-IFCN,EN-IFCN
+FactCheck.org,THIP Media,0.42425147,EN-IFCN,EN-IFCN
+FactCheck.org,The Dispatch,0.9046632,EN-IFCN,EN-IFCN
+FactCheck.org,The Ferret,0.49143168,EN-IFCN,EN-IFCN
+FactCheck.org,The Stage Media Liberia,0.400361,EN-IFCN,EN-IFCN
+FactCheck.org,TheJournal.ie,0.6683265,EN-IFCN,EN-IFCN
+FactCheck.org,USA TODAY,0.78340805,EN-IFCN,EN-IFCN
+FactCheck.org,VERA Files,0.6105828,EN-IFCN,EN-IFCN
+FactCheck.org,Vishvas News,0.4607812,EN-IFCN,EN-IFCN
+FactCheck.org,WebQoof,0.47242093,EN-IFCN,EN-IFCN
+FactCheck.org,Wisconsin Watch,0.58231485,EN-IFCN,EN-IFCN
+FactCheck.org,annie lab,0.5310219,EN-IFCN,EN-IFCN
+FactCheck.org,Doğrula,0.5975914,EN-IFCN,TR-IFCN
+FactCheck.org,Doğruluk Payı,0.53257096,EN-IFCN,TR-IFCN
+FactCheck.org,Teyit,0.55155575,EN-IFCN,TR-IFCN
+FactCheck.org,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.5142151,EN-IFCN,TR-State
+FactCheck.org,Günün Yalanları,0.5886491,EN-IFCN,TR-nonIFCN
+FactCheck.org,Malumatfuruş,0.54741585,EN-IFCN,TR-nonIFCN
+FactCheck.org,Yalansavar,0.5674242,EN-IFCN,TR-nonIFCN
+FactCheckNI,AFP Fact Check,0.34404308,EN-IFCN,EN-IFCN
+FactCheckNI,AP News,0.3511867,EN-IFCN,EN-IFCN
+FactCheckNI,Africa Check,0.39394936,EN-IFCN,EN-IFCN
+FactCheckNI,Australian Associated Press,0.4727612,EN-IFCN,EN-IFCN
+FactCheckNI,BOOM,0.25202727,EN-IFCN,EN-IFCN
+FactCheckNI,Check Your Fact,0.3294333,EN-IFCN,EN-IFCN
+FactCheckNI,DFRAC_ORG,0.32306373,EN-IFCN,EN-IFCN
+FactCheckNI,DigitEye India | Fact Checkers,0.32577097,EN-IFCN,EN-IFCN
+FactCheckNI,Dubawa,0.37107372,EN-IFCN,EN-IFCN
+FactCheckNI,FACTLY,0.28389257,EN-IFCN,EN-IFCN
+FactCheckNI,FactCheck.org,0.3674593,EN-IFCN,EN-IFCN
+FactCheckNI,FactCheckNI,1.0,EN-IFCN,EN-IFCN
+FactCheckNI,FactCheckZW,0.41568452,EN-IFCN,EN-IFCN
+FactCheckNI,First Check,0.32716846,EN-IFCN,EN-IFCN
+FactCheckNI,Full Fact,0.69913757,EN-IFCN,EN-IFCN
+FactCheckNI,Grass Fact Check,0.4391834,EN-IFCN,EN-IFCN
+FactCheckNI,India Today,0.32919267,EN-IFCN,EN-IFCN
+FactCheckNI,Lead Stories,0.3653381,EN-IFCN,EN-IFCN
+FactCheckNI,MindaNews,0.36369616,EN-IFCN,EN-IFCN
+FactCheckNI,Myth Detector,0.26822966,EN-IFCN,EN-IFCN
+FactCheckNI,NewsMeter,0.29188454,EN-IFCN,EN-IFCN
+FactCheckNI,NewsMobile,0.2998373,EN-IFCN,EN-IFCN
+FactCheckNI,PA Fact Check,0.7051549,EN-IFCN,EN-IFCN
+FactCheckNI,PolitiFact,0.3829587,EN-IFCN,EN-IFCN
+FactCheckNI,PressOnePH,0.2995805,EN-IFCN,EN-IFCN
+FactCheckNI,RMIT ABC Fact Check,0.45408514,EN-IFCN,EN-IFCN
+FactCheckNI,Science Feedback,0.33572072,EN-IFCN,EN-IFCN
+FactCheckNI,Snopes,0.33647376,EN-IFCN,EN-IFCN
+FactCheckNI,THIP Media,0.32479256,EN-IFCN,EN-IFCN
+FactCheckNI,The Dispatch,0.36288303,EN-IFCN,EN-IFCN
+FactCheckNI,The Ferret,0.74961364,EN-IFCN,EN-IFCN
+FactCheckNI,The Stage Media Liberia,0.29525384,EN-IFCN,EN-IFCN
+FactCheckNI,TheJournal.ie,0.8003228,EN-IFCN,EN-IFCN
+FactCheckNI,USA TODAY,0.32484365,EN-IFCN,EN-IFCN
+FactCheckNI,VERA Files,0.32251936,EN-IFCN,EN-IFCN
+FactCheckNI,Vishvas News,0.26441678,EN-IFCN,EN-IFCN
+FactCheckNI,WebQoof,0.2966047,EN-IFCN,EN-IFCN
+FactCheckNI,Wisconsin Watch,0.2890947,EN-IFCN,EN-IFCN
+FactCheckNI,annie lab,0.2502633,EN-IFCN,EN-IFCN
+FactCheckNI,Doğrula,0.32155675,EN-IFCN,TR-IFCN
+FactCheckNI,Doğruluk Payı,0.33175904,EN-IFCN,TR-IFCN
+FactCheckNI,Teyit,0.2859942,EN-IFCN,TR-IFCN
+FactCheckNI,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.35421574,EN-IFCN,TR-State
+FactCheckNI,Günün Yalanları,0.3476389,EN-IFCN,TR-nonIFCN
+FactCheckNI,Malumatfuruş,0.29911378,EN-IFCN,TR-nonIFCN
+FactCheckNI,Yalansavar,0.2906392,EN-IFCN,TR-nonIFCN
+FactCheckZW,AFP Fact Check,0.62016475,EN-IFCN,EN-IFCN
+FactCheckZW,AP News,0.488677,EN-IFCN,EN-IFCN
+FactCheckZW,Africa Check,0.8494637,EN-IFCN,EN-IFCN
+FactCheckZW,Australian Associated Press,0.6447373,EN-IFCN,EN-IFCN
+FactCheckZW,BOOM,0.5011289,EN-IFCN,EN-IFCN
+FactCheckZW,Check Your Fact,0.50388664,EN-IFCN,EN-IFCN
+FactCheckZW,DFRAC_ORG,0.54165757,EN-IFCN,EN-IFCN
+FactCheckZW,DigitEye India | Fact Checkers,0.54889226,EN-IFCN,EN-IFCN
+FactCheckZW,Dubawa,0.7367594,EN-IFCN,EN-IFCN
+FactCheckZW,FACTLY,0.5195755,EN-IFCN,EN-IFCN
+FactCheckZW,FactCheck.org,0.46342474,EN-IFCN,EN-IFCN
+FactCheckZW,FactCheckNI,0.41568452,EN-IFCN,EN-IFCN
+FactCheckZW,FactCheckZW,1.0000001,EN-IFCN,EN-IFCN
+FactCheckZW,First Check,0.4159646,EN-IFCN,EN-IFCN
+FactCheckZW,Full Fact,0.6253128,EN-IFCN,EN-IFCN
+FactCheckZW,Grass Fact Check,0.6571479,EN-IFCN,EN-IFCN
+FactCheckZW,India Today,0.55038095,EN-IFCN,EN-IFCN
+FactCheckZW,Lead Stories,0.49279463,EN-IFCN,EN-IFCN
+FactCheckZW,MindaNews,0.5849692,EN-IFCN,EN-IFCN
+FactCheckZW,Myth Detector,0.5545055,EN-IFCN,EN-IFCN
+FactCheckZW,NewsMeter,0.5298481,EN-IFCN,EN-IFCN
+FactCheckZW,NewsMobile,0.54018617,EN-IFCN,EN-IFCN
+FactCheckZW,PA Fact Check,0.6400157,EN-IFCN,EN-IFCN
+FactCheckZW,PolitiFact,0.46788424,EN-IFCN,EN-IFCN
+FactCheckZW,PressOnePH,0.55363005,EN-IFCN,EN-IFCN
+FactCheckZW,RMIT ABC Fact Check,0.553424,EN-IFCN,EN-IFCN
+FactCheckZW,Science Feedback,0.40775406,EN-IFCN,EN-IFCN
+FactCheckZW,Snopes,0.4961823,EN-IFCN,EN-IFCN
+FactCheckZW,THIP Media,0.4236399,EN-IFCN,EN-IFCN
+FactCheckZW,The Dispatch,0.5030612,EN-IFCN,EN-IFCN
+FactCheckZW,The Ferret,0.5150332,EN-IFCN,EN-IFCN
+FactCheckZW,The Stage Media Liberia,0.7150693,EN-IFCN,EN-IFCN
+FactCheckZW,TheJournal.ie,0.54359037,EN-IFCN,EN-IFCN
+FactCheckZW,USA TODAY,0.47542357,EN-IFCN,EN-IFCN
+FactCheckZW,VERA Files,0.58550763,EN-IFCN,EN-IFCN
+FactCheckZW,Vishvas News,0.53428245,EN-IFCN,EN-IFCN
+FactCheckZW,WebQoof,0.540306,EN-IFCN,EN-IFCN
+FactCheckZW,Wisconsin Watch,0.1769714,EN-IFCN,EN-IFCN
+FactCheckZW,annie lab,0.5137366,EN-IFCN,EN-IFCN
+FactCheckZW,Doğrula,0.5542318,EN-IFCN,TR-IFCN
+FactCheckZW,Doğruluk Payı,0.52483875,EN-IFCN,TR-IFCN
+FactCheckZW,Teyit,0.52721626,EN-IFCN,TR-IFCN
+FactCheckZW,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.51986,EN-IFCN,TR-State
+FactCheckZW,Günün Yalanları,0.58169144,EN-IFCN,TR-nonIFCN
+FactCheckZW,Malumatfuruş,0.54485613,EN-IFCN,TR-nonIFCN
+FactCheckZW,Yalansavar,0.44659787,EN-IFCN,TR-nonIFCN
+First Check,AFP Fact Check,0.5039613,EN-IFCN,EN-IFCN
+First Check,AP News,0.4933949,EN-IFCN,EN-IFCN
+First Check,Africa Check,0.46390283,EN-IFCN,EN-IFCN
+First Check,Australian Associated Press,0.63733554,EN-IFCN,EN-IFCN
+First Check,BOOM,0.41214368,EN-IFCN,EN-IFCN
+First Check,Check Your Fact,0.46780312,EN-IFCN,EN-IFCN
+First Check,DFRAC_ORG,0.4619922,EN-IFCN,EN-IFCN
+First Check,DigitEye India | Fact Checkers,0.49591213,EN-IFCN,EN-IFCN
+First Check,Dubawa,0.46929267,EN-IFCN,EN-IFCN
+First Check,FACTLY,0.45751286,EN-IFCN,EN-IFCN
+First Check,FactCheck.org,0.46765712,EN-IFCN,EN-IFCN
+First Check,FactCheckNI,0.32716846,EN-IFCN,EN-IFCN
+First Check,FactCheckZW,0.4159646,EN-IFCN,EN-IFCN
+First Check,First Check,0.99999976,EN-IFCN,EN-IFCN
+First Check,Full Fact,0.57207286,EN-IFCN,EN-IFCN
+First Check,Grass Fact Check,0.41472405,EN-IFCN,EN-IFCN
+First Check,India Today,0.5053821,EN-IFCN,EN-IFCN
+First Check,Lead Stories,0.49412042,EN-IFCN,EN-IFCN
+First Check,MindaNews,0.43085694,EN-IFCN,EN-IFCN
+First Check,Myth Detector,0.4194187,EN-IFCN,EN-IFCN
+First Check,NewsMeter,0.50744367,EN-IFCN,EN-IFCN
+First Check,NewsMobile,0.495322,EN-IFCN,EN-IFCN
+First Check,PA Fact Check,0.45118672,EN-IFCN,EN-IFCN
+First Check,PolitiFact,0.40239286,EN-IFCN,EN-IFCN
+First Check,PressOnePH,0.4562898,EN-IFCN,EN-IFCN
+First Check,RMIT ABC Fact Check,0.51651,EN-IFCN,EN-IFCN
+First Check,Science Feedback,0.7174078,EN-IFCN,EN-IFCN
+First Check,Snopes,0.49385154,EN-IFCN,EN-IFCN
+First Check,THIP Media,0.8702584,EN-IFCN,EN-IFCN
+First Check,The Dispatch,0.4904657,EN-IFCN,EN-IFCN
+First Check,The Ferret,0.4477622,EN-IFCN,EN-IFCN
+First Check,The Stage Media Liberia,0.22570868,EN-IFCN,EN-IFCN
+First Check,TheJournal.ie,0.58219194,EN-IFCN,EN-IFCN
+First Check,USA TODAY,0.48752803,EN-IFCN,EN-IFCN
+First Check,VERA Files,0.48885858,EN-IFCN,EN-IFCN
+First Check,Vishvas News,0.5462703,EN-IFCN,EN-IFCN
+First Check,WebQoof,0.46143138,EN-IFCN,EN-IFCN
+First Check,Wisconsin Watch,0.21103561,EN-IFCN,EN-IFCN
+First Check,annie lab,0.47477105,EN-IFCN,EN-IFCN
+First Check,Doğrula,0.46852183,EN-IFCN,TR-IFCN
+First Check,Doğruluk Payı,0.4370042,EN-IFCN,TR-IFCN
+First Check,Teyit,0.43850183,EN-IFCN,TR-IFCN
+First Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.36711735,EN-IFCN,TR-State
+First Check,Günün Yalanları,0.38793778,EN-IFCN,TR-nonIFCN
+First Check,Malumatfuruş,0.4357621,EN-IFCN,TR-nonIFCN
+First Check,Yalansavar,0.6144185,EN-IFCN,TR-nonIFCN
+Full Fact,AFP Fact Check,0.7164192,EN-IFCN,EN-IFCN
+Full Fact,AP News,0.62214434,EN-IFCN,EN-IFCN
+Full Fact,Africa Check,0.6737224,EN-IFCN,EN-IFCN
+Full Fact,Australian Associated Press,0.8222041,EN-IFCN,EN-IFCN
+Full Fact,BOOM,0.5451009,EN-IFCN,EN-IFCN
+Full Fact,Check Your Fact,0.676884,EN-IFCN,EN-IFCN
+Full Fact,DFRAC_ORG,0.57899654,EN-IFCN,EN-IFCN
+Full Fact,DigitEye India | Fact Checkers,0.5550991,EN-IFCN,EN-IFCN
+Full Fact,Dubawa,0.6401987,EN-IFCN,EN-IFCN
+Full Fact,FACTLY,0.6017226,EN-IFCN,EN-IFCN
+Full Fact,FactCheck.org,0.6349032,EN-IFCN,EN-IFCN
+Full Fact,FactCheckNI,0.69913757,EN-IFCN,EN-IFCN
+Full Fact,FactCheckZW,0.6253128,EN-IFCN,EN-IFCN
+Full Fact,First Check,0.57207286,EN-IFCN,EN-IFCN
+Full Fact,Full Fact,0.99999994,EN-IFCN,EN-IFCN
+Full Fact,Grass Fact Check,0.6446687,EN-IFCN,EN-IFCN
+Full Fact,India Today,0.62167096,EN-IFCN,EN-IFCN
+Full Fact,Lead Stories,0.66377753,EN-IFCN,EN-IFCN
+Full Fact,MindaNews,0.5554303,EN-IFCN,EN-IFCN
+Full Fact,Myth Detector,0.63735014,EN-IFCN,EN-IFCN
+Full Fact,NewsMeter,0.53105843,EN-IFCN,EN-IFCN
+Full Fact,NewsMobile,0.59653616,EN-IFCN,EN-IFCN
+Full Fact,PA Fact Check,0.89433116,EN-IFCN,EN-IFCN
+Full Fact,PolitiFact,0.6398822,EN-IFCN,EN-IFCN
+Full Fact,PressOnePH,0.58239245,EN-IFCN,EN-IFCN
+Full Fact,RMIT ABC Fact Check,0.63827455,EN-IFCN,EN-IFCN
+Full Fact,Science Feedback,0.66279316,EN-IFCN,EN-IFCN
+Full Fact,Snopes,0.7015663,EN-IFCN,EN-IFCN
+Full Fact,THIP Media,0.5657548,EN-IFCN,EN-IFCN
+Full Fact,The Dispatch,0.6958947,EN-IFCN,EN-IFCN
+Full Fact,The Ferret,0.7832947,EN-IFCN,EN-IFCN
+Full Fact,The Stage Media Liberia,0.5086446,EN-IFCN,EN-IFCN
+Full Fact,TheJournal.ie,0.84688,EN-IFCN,EN-IFCN
+Full Fact,USA TODAY,0.6942699,EN-IFCN,EN-IFCN
+Full Fact,VERA Files,0.59089327,EN-IFCN,EN-IFCN
+Full Fact,Vishvas News,0.5591617,EN-IFCN,EN-IFCN
+Full Fact,WebQoof,0.59492004,EN-IFCN,EN-IFCN
+Full Fact,Wisconsin Watch,0.32405102,EN-IFCN,EN-IFCN
+Full Fact,annie lab,0.6383134,EN-IFCN,EN-IFCN
+Full Fact,Doğrula,0.69206005,EN-IFCN,TR-IFCN
+Full Fact,Doğruluk Payı,0.67360306,EN-IFCN,TR-IFCN
+Full Fact,Teyit,0.6686483,EN-IFCN,TR-IFCN
+Full Fact,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.65719706,EN-IFCN,TR-State
+Full Fact,Günün Yalanları,0.62331516,EN-IFCN,TR-nonIFCN
+Full Fact,Malumatfuruş,0.62552625,EN-IFCN,TR-nonIFCN
+Full Fact,Yalansavar,0.57729185,EN-IFCN,TR-nonIFCN
+Grass Fact Check,AFP Fact Check,0.5578547,EN-IFCN,EN-IFCN
+Grass Fact Check,AP News,0.5463304,EN-IFCN,EN-IFCN
+Grass Fact Check,Africa Check,0.5812274,EN-IFCN,EN-IFCN
+Grass Fact Check,Australian Associated Press,0.5944834,EN-IFCN,EN-IFCN
+Grass Fact Check,BOOM,0.43616638,EN-IFCN,EN-IFCN
+Grass Fact Check,Check Your Fact,0.54671913,EN-IFCN,EN-IFCN
+Grass Fact Check,DFRAC_ORG,0.4973219,EN-IFCN,EN-IFCN
+Grass Fact Check,DigitEye India | Fact Checkers,0.4722407,EN-IFCN,EN-IFCN
+Grass Fact Check,Dubawa,0.53416604,EN-IFCN,EN-IFCN
+Grass Fact Check,FACTLY,0.4542631,EN-IFCN,EN-IFCN
+Grass Fact Check,FactCheck.org,0.6346613,EN-IFCN,EN-IFCN
+Grass Fact Check,FactCheckNI,0.4391834,EN-IFCN,EN-IFCN
+Grass Fact Check,FactCheckZW,0.6571479,EN-IFCN,EN-IFCN
+Grass Fact Check,First Check,0.41472405,EN-IFCN,EN-IFCN
+Grass Fact Check,Full Fact,0.6446687,EN-IFCN,EN-IFCN
+Grass Fact Check,Grass Fact Check,0.99999994,EN-IFCN,EN-IFCN
+Grass Fact Check,India Today,0.48500738,EN-IFCN,EN-IFCN
+Grass Fact Check,Lead Stories,0.51421404,EN-IFCN,EN-IFCN
+Grass Fact Check,MindaNews,0.49496686,EN-IFCN,EN-IFCN
+Grass Fact Check,Myth Detector,0.76051855,EN-IFCN,EN-IFCN
+Grass Fact Check,NewsMeter,0.44567013,EN-IFCN,EN-IFCN
+Grass Fact Check,NewsMobile,0.4824143,EN-IFCN,EN-IFCN
+Grass Fact Check,PA Fact Check,0.64221114,EN-IFCN,EN-IFCN
+Grass Fact Check,PolitiFact,0.62294936,EN-IFCN,EN-IFCN
+Grass Fact Check,PressOnePH,0.53855544,EN-IFCN,EN-IFCN
+Grass Fact Check,RMIT ABC Fact Check,0.5661009,EN-IFCN,EN-IFCN
+Grass Fact Check,Science Feedback,0.4968464,EN-IFCN,EN-IFCN
+Grass Fact Check,Snopes,0.5413885,EN-IFCN,EN-IFCN
+Grass Fact Check,THIP Media,0.41465998,EN-IFCN,EN-IFCN
+Grass Fact Check,The Dispatch,0.60629714,EN-IFCN,EN-IFCN
+Grass Fact Check,The Ferret,0.5197851,EN-IFCN,EN-IFCN
+Grass Fact Check,The Stage Media Liberia,0.4276464,EN-IFCN,EN-IFCN
+Grass Fact Check,TheJournal.ie,0.60996634,EN-IFCN,EN-IFCN
+Grass Fact Check,USA TODAY,0.5576131,EN-IFCN,EN-IFCN
+Grass Fact Check,VERA Files,0.5521511,EN-IFCN,EN-IFCN
+Grass Fact Check,Vishvas News,0.4722541,EN-IFCN,EN-IFCN
+Grass Fact Check,WebQoof,0.47838646,EN-IFCN,EN-IFCN
+Grass Fact Check,Wisconsin Watch,0.46037856,EN-IFCN,EN-IFCN
+Grass Fact Check,annie lab,0.49352318,EN-IFCN,EN-IFCN
+Grass Fact Check,Doğrula,0.6284676,EN-IFCN,TR-IFCN
+Grass Fact Check,Doğruluk Payı,0.56498384,EN-IFCN,TR-IFCN
+Grass Fact Check,Teyit,0.58173585,EN-IFCN,TR-IFCN
+Grass Fact Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.5270981,EN-IFCN,TR-State
+Grass Fact Check,Günün Yalanları,0.6486336,EN-IFCN,TR-nonIFCN
+Grass Fact Check,Malumatfuruş,0.606405,EN-IFCN,TR-nonIFCN
+Grass Fact Check,Yalansavar,0.5222635,EN-IFCN,TR-nonIFCN
+India Today,AFP Fact Check,0.87050456,EN-IFCN,EN-IFCN
+India Today,AP News,0.58735836,EN-IFCN,EN-IFCN
+India Today,Africa Check,0.6212832,EN-IFCN,EN-IFCN
+India Today,Australian Associated Press,0.6696272,EN-IFCN,EN-IFCN
+India Today,BOOM,0.95411754,EN-IFCN,EN-IFCN
+India Today,Check Your Fact,0.7131822,EN-IFCN,EN-IFCN
+India Today,DFRAC_ORG,0.9585959,EN-IFCN,EN-IFCN
+India Today,DigitEye India | Fact Checkers,0.94218135,EN-IFCN,EN-IFCN
+India Today,Dubawa,0.68456846,EN-IFCN,EN-IFCN
+India Today,FACTLY,0.9523663,EN-IFCN,EN-IFCN
+India Today,FactCheck.org,0.45646077,EN-IFCN,EN-IFCN
+India Today,FactCheckNI,0.32919267,EN-IFCN,EN-IFCN
+India Today,FactCheckZW,0.55038095,EN-IFCN,EN-IFCN
+India Today,First Check,0.5053821,EN-IFCN,EN-IFCN
+India Today,Full Fact,0.62167096,EN-IFCN,EN-IFCN
+India Today,Grass Fact Check,0.48500738,EN-IFCN,EN-IFCN
+India Today,India Today,0.9999999,EN-IFCN,EN-IFCN
+India Today,Lead Stories,0.6423646,EN-IFCN,EN-IFCN
+India Today,MindaNews,0.6599153,EN-IFCN,EN-IFCN
+India Today,Myth Detector,0.6598438,EN-IFCN,EN-IFCN
+India Today,NewsMeter,0.95658886,EN-IFCN,EN-IFCN
+India Today,NewsMobile,0.97999895,EN-IFCN,EN-IFCN
+India Today,PA Fact Check,0.6186976,EN-IFCN,EN-IFCN
+India Today,PolitiFact,0.45064962,EN-IFCN,EN-IFCN
+India Today,PressOnePH,0.6524884,EN-IFCN,EN-IFCN
+India Today,RMIT ABC Fact Check,0.46730348,EN-IFCN,EN-IFCN
+India Today,Science Feedback,0.4236967,EN-IFCN,EN-IFCN
+India Today,Snopes,0.6704395,EN-IFCN,EN-IFCN
+India Today,THIP Media,0.5005022,EN-IFCN,EN-IFCN
+India Today,The Dispatch,0.6040867,EN-IFCN,EN-IFCN
+India Today,The Ferret,0.42793864,EN-IFCN,EN-IFCN
+India Today,The Stage Media Liberia,0.4595279,EN-IFCN,EN-IFCN
+India Today,TheJournal.ie,0.6047244,EN-IFCN,EN-IFCN
+India Today,USA TODAY,0.6783978,EN-IFCN,EN-IFCN
+India Today,VERA Files,0.6487652,EN-IFCN,EN-IFCN
+India Today,Vishvas News,0.9016129,EN-IFCN,EN-IFCN
+India Today,WebQoof,0.97297454,EN-IFCN,EN-IFCN
+India Today,Wisconsin Watch,0.1926626,EN-IFCN,EN-IFCN
+India Today,annie lab,0.77756715,EN-IFCN,EN-IFCN
+India Today,Doğrula,0.785344,EN-IFCN,TR-IFCN
+India Today,Doğruluk Payı,0.71831965,EN-IFCN,TR-IFCN
+India Today,Teyit,0.7913215,EN-IFCN,TR-IFCN
+India Today,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.74020857,EN-IFCN,TR-State
+India Today,Günün Yalanları,0.7013654,EN-IFCN,TR-nonIFCN
+India Today,Malumatfuruş,0.7499563,EN-IFCN,TR-nonIFCN
+India Today,Yalansavar,0.48723456,EN-IFCN,TR-nonIFCN
+Lead Stories,AFP Fact Check,0.6882075,EN-IFCN,EN-IFCN
+Lead Stories,AP News,0.7567502,EN-IFCN,EN-IFCN
+Lead Stories,Africa Check,0.505018,EN-IFCN,EN-IFCN
+Lead Stories,Australian Associated Press,0.68145394,EN-IFCN,EN-IFCN
+Lead Stories,BOOM,0.6166757,EN-IFCN,EN-IFCN
+Lead Stories,Check Your Fact,0.9083972,EN-IFCN,EN-IFCN
+Lead Stories,DFRAC_ORG,0.62371004,EN-IFCN,EN-IFCN
+Lead Stories,DigitEye India | Fact Checkers,0.61122584,EN-IFCN,EN-IFCN
+Lead Stories,Dubawa,0.6044951,EN-IFCN,EN-IFCN
+Lead Stories,FACTLY,0.6455388,EN-IFCN,EN-IFCN
+Lead Stories,FactCheck.org,0.7672308,EN-IFCN,EN-IFCN
+Lead Stories,FactCheckNI,0.3653381,EN-IFCN,EN-IFCN
+Lead Stories,FactCheckZW,0.49279463,EN-IFCN,EN-IFCN
+Lead Stories,First Check,0.49412042,EN-IFCN,EN-IFCN
+Lead Stories,Full Fact,0.66377753,EN-IFCN,EN-IFCN
+Lead Stories,Grass Fact Check,0.51421404,EN-IFCN,EN-IFCN
+Lead Stories,India Today,0.6423646,EN-IFCN,EN-IFCN
+Lead Stories,Lead Stories,1.0,EN-IFCN,EN-IFCN
+Lead Stories,MindaNews,0.53903663,EN-IFCN,EN-IFCN
+Lead Stories,Myth Detector,0.610986,EN-IFCN,EN-IFCN
+Lead Stories,NewsMeter,0.59265083,EN-IFCN,EN-IFCN
+Lead Stories,NewsMobile,0.66237026,EN-IFCN,EN-IFCN
+Lead Stories,PA Fact Check,0.6225047,EN-IFCN,EN-IFCN
+Lead Stories,PolitiFact,0.74636805,EN-IFCN,EN-IFCN
+Lead Stories,PressOnePH,0.7024665,EN-IFCN,EN-IFCN
+Lead Stories,RMIT ABC Fact Check,0.5588505,EN-IFCN,EN-IFCN
+Lead Stories,Science Feedback,0.47038257,EN-IFCN,EN-IFCN
+Lead Stories,Snopes,0.8601135,EN-IFCN,EN-IFCN
+Lead Stories,THIP Media,0.5539026,EN-IFCN,EN-IFCN
+Lead Stories,The Dispatch,0.86506534,EN-IFCN,EN-IFCN
+Lead Stories,The Ferret,0.46006417,EN-IFCN,EN-IFCN
+Lead Stories,The Stage Media Liberia,0.4632846,EN-IFCN,EN-IFCN
+Lead Stories,TheJournal.ie,0.67429996,EN-IFCN,EN-IFCN
+Lead Stories,USA TODAY,0.84338295,EN-IFCN,EN-IFCN
+Lead Stories,VERA Files,0.6546818,EN-IFCN,EN-IFCN
+Lead Stories,Vishvas News,0.64530396,EN-IFCN,EN-IFCN
+Lead Stories,WebQoof,0.64811957,EN-IFCN,EN-IFCN
+Lead Stories,Wisconsin Watch,0.4627571,EN-IFCN,EN-IFCN
+Lead Stories,annie lab,0.67569816,EN-IFCN,EN-IFCN
+Lead Stories,Doğrula,0.6343737,EN-IFCN,TR-IFCN
+Lead Stories,Doğruluk Payı,0.61635864,EN-IFCN,TR-IFCN
+Lead Stories,Teyit,0.6342112,EN-IFCN,TR-IFCN
+Lead Stories,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.58660764,EN-IFCN,TR-State
+Lead Stories,Günün Yalanları,0.5783142,EN-IFCN,TR-nonIFCN
+Lead Stories,Malumatfuruş,0.5735407,EN-IFCN,TR-nonIFCN
+Lead Stories,Yalansavar,0.48233426,EN-IFCN,TR-nonIFCN
+MindaNews,AFP Fact Check,0.726469,EN-IFCN,EN-IFCN
+MindaNews,AP News,0.47700396,EN-IFCN,EN-IFCN
+MindaNews,Africa Check,0.6654955,EN-IFCN,EN-IFCN
+MindaNews,Australian Associated Press,0.6084557,EN-IFCN,EN-IFCN
+MindaNews,BOOM,0.5870919,EN-IFCN,EN-IFCN
+MindaNews,Check Your Fact,0.58584404,EN-IFCN,EN-IFCN
+MindaNews,DFRAC_ORG,0.63564205,EN-IFCN,EN-IFCN
+MindaNews,DigitEye India | Fact Checkers,0.60936487,EN-IFCN,EN-IFCN
+MindaNews,Dubawa,0.7336502,EN-IFCN,EN-IFCN
+MindaNews,FACTLY,0.61066085,EN-IFCN,EN-IFCN
+MindaNews,FactCheck.org,0.43137658,EN-IFCN,EN-IFCN
+MindaNews,FactCheckNI,0.36369616,EN-IFCN,EN-IFCN
+MindaNews,FactCheckZW,0.5849692,EN-IFCN,EN-IFCN
+MindaNews,First Check,0.43085694,EN-IFCN,EN-IFCN
+MindaNews,Full Fact,0.5554303,EN-IFCN,EN-IFCN
+MindaNews,Grass Fact Check,0.49496686,EN-IFCN,EN-IFCN
+MindaNews,India Today,0.6599153,EN-IFCN,EN-IFCN
+MindaNews,Lead Stories,0.53903663,EN-IFCN,EN-IFCN
+MindaNews,MindaNews,0.99999994,EN-IFCN,EN-IFCN
+MindaNews,Myth Detector,0.5264334,EN-IFCN,EN-IFCN
+MindaNews,NewsMeter,0.6278119,EN-IFCN,EN-IFCN
+MindaNews,NewsMobile,0.6495075,EN-IFCN,EN-IFCN
+MindaNews,PA Fact Check,0.5400436,EN-IFCN,EN-IFCN
+MindaNews,PolitiFact,0.4684687,EN-IFCN,EN-IFCN
+MindaNews,PressOnePH,0.88504475,EN-IFCN,EN-IFCN
+MindaNews,RMIT ABC Fact Check,0.46144694,EN-IFCN,EN-IFCN
+MindaNews,Science Feedback,0.37240446,EN-IFCN,EN-IFCN
+MindaNews,Snopes,0.5534256,EN-IFCN,EN-IFCN
+MindaNews,THIP Media,0.4373765,EN-IFCN,EN-IFCN
+MindaNews,The Dispatch,0.53106356,EN-IFCN,EN-IFCN
+MindaNews,The Ferret,0.49550012,EN-IFCN,EN-IFCN
+MindaNews,The Stage Media Liberia,0.5150165,EN-IFCN,EN-IFCN
+MindaNews,TheJournal.ie,0.54263234,EN-IFCN,EN-IFCN
+MindaNews,USA TODAY,0.5403757,EN-IFCN,EN-IFCN
+MindaNews,VERA Files,0.8384236,EN-IFCN,EN-IFCN
+MindaNews,Vishvas News,0.6575425,EN-IFCN,EN-IFCN
+MindaNews,WebQoof,0.6274744,EN-IFCN,EN-IFCN
+MindaNews,Wisconsin Watch,0.17669056,EN-IFCN,EN-IFCN
+MindaNews,annie lab,0.6780076,EN-IFCN,EN-IFCN
+MindaNews,Doğrula,0.61012685,EN-IFCN,TR-IFCN
+MindaNews,Doğruluk Payı,0.57026654,EN-IFCN,TR-IFCN
+MindaNews,Teyit,0.6205525,EN-IFCN,TR-IFCN
+MindaNews,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6091008,EN-IFCN,TR-State
+MindaNews,Günün Yalanları,0.6791591,EN-IFCN,TR-nonIFCN
+MindaNews,Malumatfuruş,0.6076826,EN-IFCN,TR-nonIFCN
+MindaNews,Yalansavar,0.39847493,EN-IFCN,TR-nonIFCN
+Myth Detector,AFP Fact Check,0.77366567,EN-IFCN,EN-IFCN
+Myth Detector,AP News,0.60856485,EN-IFCN,EN-IFCN
+Myth Detector,Africa Check,0.62091935,EN-IFCN,EN-IFCN
+Myth Detector,Australian Associated Press,0.67535615,EN-IFCN,EN-IFCN
+Myth Detector,BOOM,0.62039757,EN-IFCN,EN-IFCN
+Myth Detector,Check Your Fact,0.71003485,EN-IFCN,EN-IFCN
+Myth Detector,DFRAC_ORG,0.6538631,EN-IFCN,EN-IFCN
+Myth Detector,DigitEye India | Fact Checkers,0.57139957,EN-IFCN,EN-IFCN
+Myth Detector,Dubawa,0.5636528,EN-IFCN,EN-IFCN
+Myth Detector,FACTLY,0.6356813,EN-IFCN,EN-IFCN
+Myth Detector,FactCheck.org,0.5971991,EN-IFCN,EN-IFCN
+Myth Detector,FactCheckNI,0.26822966,EN-IFCN,EN-IFCN
+Myth Detector,FactCheckZW,0.5545055,EN-IFCN,EN-IFCN
+Myth Detector,First Check,0.4194187,EN-IFCN,EN-IFCN
+Myth Detector,Full Fact,0.63735014,EN-IFCN,EN-IFCN
+Myth Detector,Grass Fact Check,0.76051855,EN-IFCN,EN-IFCN
+Myth Detector,India Today,0.6598438,EN-IFCN,EN-IFCN
+Myth Detector,Lead Stories,0.610986,EN-IFCN,EN-IFCN
+Myth Detector,MindaNews,0.5264334,EN-IFCN,EN-IFCN
+Myth Detector,Myth Detector,1.0000005,EN-IFCN,EN-IFCN
+Myth Detector,NewsMeter,0.56602204,EN-IFCN,EN-IFCN
+Myth Detector,NewsMobile,0.653556,EN-IFCN,EN-IFCN
+Myth Detector,PA Fact Check,0.5711682,EN-IFCN,EN-IFCN
+Myth Detector,PolitiFact,0.6065274,EN-IFCN,EN-IFCN
+Myth Detector,PressOnePH,0.6016031,EN-IFCN,EN-IFCN
+Myth Detector,RMIT ABC Fact Check,0.46181703,EN-IFCN,EN-IFCN
+Myth Detector,Science Feedback,0.56699014,EN-IFCN,EN-IFCN
+Myth Detector,Snopes,0.74567616,EN-IFCN,EN-IFCN
+Myth Detector,THIP Media,0.4581866,EN-IFCN,EN-IFCN
+Myth Detector,The Dispatch,0.7347306,EN-IFCN,EN-IFCN
+Myth Detector,The Ferret,0.46777958,EN-IFCN,EN-IFCN
+Myth Detector,The Stage Media Liberia,0.42587274,EN-IFCN,EN-IFCN
+Myth Detector,TheJournal.ie,0.6305772,EN-IFCN,EN-IFCN
+Myth Detector,USA TODAY,0.7327957,EN-IFCN,EN-IFCN
+Myth Detector,VERA Files,0.601992,EN-IFCN,EN-IFCN
+Myth Detector,Vishvas News,0.5953858,EN-IFCN,EN-IFCN
+Myth Detector,WebQoof,0.65608186,EN-IFCN,EN-IFCN
+Myth Detector,Wisconsin Watch,0.34384143,EN-IFCN,EN-IFCN
+Myth Detector,annie lab,0.6903924,EN-IFCN,EN-IFCN
+Myth Detector,Doğrula,0.8340155,EN-IFCN,TR-IFCN
+Myth Detector,Doğruluk Payı,0.7884063,EN-IFCN,TR-IFCN
+Myth Detector,Teyit,0.8233379,EN-IFCN,TR-IFCN
+Myth Detector,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.7209981,EN-IFCN,TR-State
+Myth Detector,Günün Yalanları,0.76608557,EN-IFCN,TR-nonIFCN
+Myth Detector,Malumatfuruş,0.79095757,EN-IFCN,TR-nonIFCN
+Myth Detector,Yalansavar,0.61854804,EN-IFCN,TR-nonIFCN
+NewsMeter,AFP Fact Check,0.7965678,EN-IFCN,EN-IFCN
+NewsMeter,AP News,0.5078798,EN-IFCN,EN-IFCN
+NewsMeter,Africa Check,0.56877434,EN-IFCN,EN-IFCN
+NewsMeter,Australian Associated Press,0.5936463,EN-IFCN,EN-IFCN
+NewsMeter,BOOM,0.9366735,EN-IFCN,EN-IFCN
+NewsMeter,Check Your Fact,0.63213456,EN-IFCN,EN-IFCN
+NewsMeter,DFRAC_ORG,0.94311565,EN-IFCN,EN-IFCN
+NewsMeter,DigitEye India | Fact Checkers,0.96726704,EN-IFCN,EN-IFCN
+NewsMeter,Dubawa,0.6433729,EN-IFCN,EN-IFCN
+NewsMeter,FACTLY,0.9422488,EN-IFCN,EN-IFCN
+NewsMeter,FactCheck.org,0.3974278,EN-IFCN,EN-IFCN
+NewsMeter,FactCheckNI,0.29188454,EN-IFCN,EN-IFCN
+NewsMeter,FactCheckZW,0.5298481,EN-IFCN,EN-IFCN
+NewsMeter,First Check,0.50744367,EN-IFCN,EN-IFCN
+NewsMeter,Full Fact,0.53105843,EN-IFCN,EN-IFCN
+NewsMeter,Grass Fact Check,0.44567013,EN-IFCN,EN-IFCN
+NewsMeter,India Today,0.95658886,EN-IFCN,EN-IFCN
+NewsMeter,Lead Stories,0.59265083,EN-IFCN,EN-IFCN
+NewsMeter,MindaNews,0.6278119,EN-IFCN,EN-IFCN
+NewsMeter,Myth Detector,0.56602204,EN-IFCN,EN-IFCN
+NewsMeter,NewsMeter,0.9999998,EN-IFCN,EN-IFCN
+NewsMeter,NewsMobile,0.96292275,EN-IFCN,EN-IFCN
+NewsMeter,PA Fact Check,0.5470413,EN-IFCN,EN-IFCN
+NewsMeter,PolitiFact,0.38418442,EN-IFCN,EN-IFCN
+NewsMeter,PressOnePH,0.609565,EN-IFCN,EN-IFCN
+NewsMeter,RMIT ABC Fact Check,0.41624326,EN-IFCN,EN-IFCN
+NewsMeter,Science Feedback,0.36064065,EN-IFCN,EN-IFCN
+NewsMeter,Snopes,0.58829486,EN-IFCN,EN-IFCN
+NewsMeter,THIP Media,0.5236382,EN-IFCN,EN-IFCN
+NewsMeter,The Dispatch,0.5318972,EN-IFCN,EN-IFCN
+NewsMeter,The Ferret,0.35707366,EN-IFCN,EN-IFCN
+NewsMeter,The Stage Media Liberia,0.391704,EN-IFCN,EN-IFCN
+NewsMeter,TheJournal.ie,0.5255824,EN-IFCN,EN-IFCN
+NewsMeter,USA TODAY,0.5947504,EN-IFCN,EN-IFCN
+NewsMeter,VERA Files,0.6139012,EN-IFCN,EN-IFCN
+NewsMeter,Vishvas News,0.9142514,EN-IFCN,EN-IFCN
+NewsMeter,WebQoof,0.9569515,EN-IFCN,EN-IFCN
+NewsMeter,Wisconsin Watch,0.19582547,EN-IFCN,EN-IFCN
+NewsMeter,annie lab,0.692522,EN-IFCN,EN-IFCN
+NewsMeter,Doğrula,0.674541,EN-IFCN,TR-IFCN
+NewsMeter,Doğruluk Payı,0.6367537,EN-IFCN,TR-IFCN
+NewsMeter,Teyit,0.6821666,EN-IFCN,TR-IFCN
+NewsMeter,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6288418,EN-IFCN,TR-State
+NewsMeter,Günün Yalanları,0.61494243,EN-IFCN,TR-nonIFCN
+NewsMeter,Malumatfuruş,0.6503207,EN-IFCN,TR-nonIFCN
+NewsMeter,Yalansavar,0.4208047,EN-IFCN,TR-nonIFCN
+NewsMobile,AFP Fact Check,0.8738889,EN-IFCN,EN-IFCN
+NewsMobile,AP News,0.58190733,EN-IFCN,EN-IFCN
+NewsMobile,Africa Check,0.6104324,EN-IFCN,EN-IFCN
+NewsMobile,Australian Associated Press,0.65451753,EN-IFCN,EN-IFCN
+NewsMobile,BOOM,0.965752,EN-IFCN,EN-IFCN
+NewsMobile,Check Your Fact,0.72498333,EN-IFCN,EN-IFCN
+NewsMobile,DFRAC_ORG,0.9652198,EN-IFCN,EN-IFCN
+NewsMobile,DigitEye India | Fact Checkers,0.9564614,EN-IFCN,EN-IFCN
+NewsMobile,Dubawa,0.68428385,EN-IFCN,EN-IFCN
+NewsMobile,FACTLY,0.97112787,EN-IFCN,EN-IFCN
+NewsMobile,FactCheck.org,0.47057283,EN-IFCN,EN-IFCN
+NewsMobile,FactCheckNI,0.2998373,EN-IFCN,EN-IFCN
+NewsMobile,FactCheckZW,0.54018617,EN-IFCN,EN-IFCN
+NewsMobile,First Check,0.495322,EN-IFCN,EN-IFCN
+NewsMobile,Full Fact,0.59653616,EN-IFCN,EN-IFCN
+NewsMobile,Grass Fact Check,0.4824143,EN-IFCN,EN-IFCN
+NewsMobile,India Today,0.97999895,EN-IFCN,EN-IFCN
+NewsMobile,Lead Stories,0.66237026,EN-IFCN,EN-IFCN
+NewsMobile,MindaNews,0.6495075,EN-IFCN,EN-IFCN
+NewsMobile,Myth Detector,0.653556,EN-IFCN,EN-IFCN
+NewsMobile,NewsMeter,0.96292275,EN-IFCN,EN-IFCN
+NewsMobile,NewsMobile,0.9999997,EN-IFCN,EN-IFCN
+NewsMobile,PA Fact Check,0.6054369,EN-IFCN,EN-IFCN
+NewsMobile,PolitiFact,0.44775498,EN-IFCN,EN-IFCN
+NewsMobile,PressOnePH,0.6662601,EN-IFCN,EN-IFCN
+NewsMobile,RMIT ABC Fact Check,0.47014105,EN-IFCN,EN-IFCN
+NewsMobile,Science Feedback,0.3949564,EN-IFCN,EN-IFCN
+NewsMobile,Snopes,0.6734502,EN-IFCN,EN-IFCN
+NewsMobile,THIP Media,0.51550746,EN-IFCN,EN-IFCN
+NewsMobile,The Dispatch,0.61258256,EN-IFCN,EN-IFCN
+NewsMobile,The Ferret,0.39530453,EN-IFCN,EN-IFCN
+NewsMobile,The Stage Media Liberia,0.45828664,EN-IFCN,EN-IFCN
+NewsMobile,TheJournal.ie,0.5847496,EN-IFCN,EN-IFCN
+NewsMobile,USA TODAY,0.69808555,EN-IFCN,EN-IFCN
+NewsMobile,VERA Files,0.6648092,EN-IFCN,EN-IFCN
+NewsMobile,Vishvas News,0.9316256,EN-IFCN,EN-IFCN
+NewsMobile,WebQoof,0.9828565,EN-IFCN,EN-IFCN
+NewsMobile,Wisconsin Watch,0.19911402,EN-IFCN,EN-IFCN
+NewsMobile,annie lab,0.77753484,EN-IFCN,EN-IFCN
+NewsMobile,Doğrula,0.76759124,EN-IFCN,TR-IFCN
+NewsMobile,Doğruluk Payı,0.7255863,EN-IFCN,TR-IFCN
+NewsMobile,Teyit,0.7765836,EN-IFCN,TR-IFCN
+NewsMobile,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.70038986,EN-IFCN,TR-State
+NewsMobile,Günün Yalanları,0.6735173,EN-IFCN,TR-nonIFCN
+NewsMobile,Malumatfuruş,0.72910404,EN-IFCN,TR-nonIFCN
+NewsMobile,Yalansavar,0.46969396,EN-IFCN,TR-nonIFCN
+PA Fact Check,AFP Fact Check,0.66239524,EN-IFCN,EN-IFCN
+PA Fact Check,AP News,0.5535536,EN-IFCN,EN-IFCN
+PA Fact Check,Africa Check,0.6299439,EN-IFCN,EN-IFCN
+PA Fact Check,Australian Associated Press,0.7327484,EN-IFCN,EN-IFCN
+PA Fact Check,BOOM,0.55326915,EN-IFCN,EN-IFCN
+PA Fact Check,Check Your Fact,0.64939046,EN-IFCN,EN-IFCN
+PA Fact Check,DFRAC_ORG,0.599645,EN-IFCN,EN-IFCN
+PA Fact Check,DigitEye India | Fact Checkers,0.57001865,EN-IFCN,EN-IFCN
+PA Fact Check,Dubawa,0.61209255,EN-IFCN,EN-IFCN
+PA Fact Check,FACTLY,0.58413273,EN-IFCN,EN-IFCN
+PA Fact Check,FactCheck.org,0.6293433,EN-IFCN,EN-IFCN
+PA Fact Check,FactCheckNI,0.7051549,EN-IFCN,EN-IFCN
+PA Fact Check,FactCheckZW,0.6400157,EN-IFCN,EN-IFCN
+PA Fact Check,First Check,0.45118672,EN-IFCN,EN-IFCN
+PA Fact Check,Full Fact,0.89433116,EN-IFCN,EN-IFCN
+PA Fact Check,Grass Fact Check,0.64221114,EN-IFCN,EN-IFCN
+PA Fact Check,India Today,0.6186976,EN-IFCN,EN-IFCN
+PA Fact Check,Lead Stories,0.6225047,EN-IFCN,EN-IFCN
+PA Fact Check,MindaNews,0.5400436,EN-IFCN,EN-IFCN
+PA Fact Check,Myth Detector,0.5711682,EN-IFCN,EN-IFCN
+PA Fact Check,NewsMeter,0.5470413,EN-IFCN,EN-IFCN
+PA Fact Check,NewsMobile,0.6054369,EN-IFCN,EN-IFCN
+PA Fact Check,PA Fact Check,1.0,EN-IFCN,EN-IFCN
+PA Fact Check,PolitiFact,0.63696265,EN-IFCN,EN-IFCN
+PA Fact Check,PressOnePH,0.6040998,EN-IFCN,EN-IFCN
+PA Fact Check,RMIT ABC Fact Check,0.7043456,EN-IFCN,EN-IFCN
+PA Fact Check,Science Feedback,0.45417112,EN-IFCN,EN-IFCN
+PA Fact Check,Snopes,0.6340693,EN-IFCN,EN-IFCN
+PA Fact Check,THIP Media,0.42366755,EN-IFCN,EN-IFCN
+PA Fact Check,The Dispatch,0.644071,EN-IFCN,EN-IFCN
+PA Fact Check,The Ferret,0.8208244,EN-IFCN,EN-IFCN
+PA Fact Check,The Stage Media Liberia,0.48813528,EN-IFCN,EN-IFCN
+PA Fact Check,TheJournal.ie,0.79670584,EN-IFCN,EN-IFCN
+PA Fact Check,USA TODAY,0.6281172,EN-IFCN,EN-IFCN
+PA Fact Check,VERA Files,0.6033236,EN-IFCN,EN-IFCN
+PA Fact Check,Vishvas News,0.5583453,EN-IFCN,EN-IFCN
+PA Fact Check,WebQoof,0.5934536,EN-IFCN,EN-IFCN
+PA Fact Check,Wisconsin Watch,0.3144861,EN-IFCN,EN-IFCN
+PA Fact Check,annie lab,0.5648874,EN-IFCN,EN-IFCN
+PA Fact Check,Doğrula,0.65120137,EN-IFCN,TR-IFCN
+PA Fact Check,Doğruluk Payı,0.61802125,EN-IFCN,TR-IFCN
+PA Fact Check,Teyit,0.6206806,EN-IFCN,TR-IFCN
+PA Fact Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.600363,EN-IFCN,TR-State
+PA Fact Check,Günün Yalanları,0.6107186,EN-IFCN,TR-nonIFCN
+PA Fact Check,Malumatfuruş,0.60744476,EN-IFCN,TR-nonIFCN
+PA Fact Check,Yalansavar,0.4981708,EN-IFCN,TR-nonIFCN
+PolitiFact,AFP Fact Check,0.6066803,EN-IFCN,EN-IFCN
+PolitiFact,AP News,0.6709894,EN-IFCN,EN-IFCN
+PolitiFact,Africa Check,0.4963413,EN-IFCN,EN-IFCN
+PolitiFact,Australian Associated Press,0.6693717,EN-IFCN,EN-IFCN
+PolitiFact,BOOM,0.4126801,EN-IFCN,EN-IFCN
+PolitiFact,Check Your Fact,0.7772122,EN-IFCN,EN-IFCN
+PolitiFact,DFRAC_ORG,0.42242765,EN-IFCN,EN-IFCN
+PolitiFact,DigitEye India | Fact Checkers,0.4157202,EN-IFCN,EN-IFCN
+PolitiFact,Dubawa,0.5051647,EN-IFCN,EN-IFCN
+PolitiFact,FACTLY,0.4379451,EN-IFCN,EN-IFCN
+PolitiFact,FactCheck.org,0.9336729,EN-IFCN,EN-IFCN
+PolitiFact,FactCheckNI,0.3829587,EN-IFCN,EN-IFCN
+PolitiFact,FactCheckZW,0.46788424,EN-IFCN,EN-IFCN
+PolitiFact,First Check,0.40239286,EN-IFCN,EN-IFCN
+PolitiFact,Full Fact,0.6398822,EN-IFCN,EN-IFCN
+PolitiFact,Grass Fact Check,0.62294936,EN-IFCN,EN-IFCN
+PolitiFact,India Today,0.45064962,EN-IFCN,EN-IFCN
+PolitiFact,Lead Stories,0.74636805,EN-IFCN,EN-IFCN
+PolitiFact,MindaNews,0.4684687,EN-IFCN,EN-IFCN
+PolitiFact,Myth Detector,0.6065274,EN-IFCN,EN-IFCN
+PolitiFact,NewsMeter,0.38418442,EN-IFCN,EN-IFCN
+PolitiFact,NewsMobile,0.44775498,EN-IFCN,EN-IFCN
+PolitiFact,PA Fact Check,0.63696265,EN-IFCN,EN-IFCN
+PolitiFact,PolitiFact,0.9999997,EN-IFCN,EN-IFCN
+PolitiFact,PressOnePH,0.6227251,EN-IFCN,EN-IFCN
+PolitiFact,RMIT ABC Fact Check,0.60786927,EN-IFCN,EN-IFCN
+PolitiFact,Science Feedback,0.5281896,EN-IFCN,EN-IFCN
+PolitiFact,Snopes,0.7915219,EN-IFCN,EN-IFCN
+PolitiFact,THIP Media,0.3711906,EN-IFCN,EN-IFCN
+PolitiFact,The Dispatch,0.9043958,EN-IFCN,EN-IFCN
+PolitiFact,The Ferret,0.494907,EN-IFCN,EN-IFCN
+PolitiFact,The Stage Media Liberia,0.40958345,EN-IFCN,EN-IFCN
+PolitiFact,TheJournal.ie,0.63787186,EN-IFCN,EN-IFCN
+PolitiFact,USA TODAY,0.7784152,EN-IFCN,EN-IFCN
+PolitiFact,VERA Files,0.606066,EN-IFCN,EN-IFCN
+PolitiFact,Vishvas News,0.40420687,EN-IFCN,EN-IFCN
+PolitiFact,WebQoof,0.45412433,EN-IFCN,EN-IFCN
+PolitiFact,Wisconsin Watch,0.6537868,EN-IFCN,EN-IFCN
+PolitiFact,annie lab,0.53084886,EN-IFCN,EN-IFCN
+PolitiFact,Doğrula,0.59840256,EN-IFCN,TR-IFCN
+PolitiFact,Doğruluk Payı,0.51655716,EN-IFCN,TR-IFCN
+PolitiFact,Teyit,0.5568992,EN-IFCN,TR-IFCN
+PolitiFact,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.5317152,EN-IFCN,TR-State
+PolitiFact,Günün Yalanları,0.5942706,EN-IFCN,TR-nonIFCN
+PolitiFact,Malumatfuruş,0.5577913,EN-IFCN,TR-nonIFCN
+PolitiFact,Yalansavar,0.5277486,EN-IFCN,TR-nonIFCN
+PressOnePH,AFP Fact Check,0.7494613,EN-IFCN,EN-IFCN
+PressOnePH,AP News,0.561874,EN-IFCN,EN-IFCN
+PressOnePH,Africa Check,0.6251167,EN-IFCN,EN-IFCN
+PressOnePH,Australian Associated Press,0.6386358,EN-IFCN,EN-IFCN
+PressOnePH,BOOM,0.60191303,EN-IFCN,EN-IFCN
+PressOnePH,Check Your Fact,0.738796,EN-IFCN,EN-IFCN
+PressOnePH,DFRAC_ORG,0.64731157,EN-IFCN,EN-IFCN
+PressOnePH,DigitEye India | Fact Checkers,0.6075365,EN-IFCN,EN-IFCN
+PressOnePH,Dubawa,0.72876966,EN-IFCN,EN-IFCN
+PressOnePH,FACTLY,0.6290695,EN-IFCN,EN-IFCN
+PressOnePH,FactCheck.org,0.6102461,EN-IFCN,EN-IFCN
+PressOnePH,FactCheckNI,0.2995805,EN-IFCN,EN-IFCN
+PressOnePH,FactCheckZW,0.55363005,EN-IFCN,EN-IFCN
+PressOnePH,First Check,0.4562898,EN-IFCN,EN-IFCN
+PressOnePH,Full Fact,0.58239245,EN-IFCN,EN-IFCN
+PressOnePH,Grass Fact Check,0.53855544,EN-IFCN,EN-IFCN
+PressOnePH,India Today,0.6524884,EN-IFCN,EN-IFCN
+PressOnePH,Lead Stories,0.7024665,EN-IFCN,EN-IFCN
+PressOnePH,MindaNews,0.88504475,EN-IFCN,EN-IFCN
+PressOnePH,Myth Detector,0.6016031,EN-IFCN,EN-IFCN
+PressOnePH,NewsMeter,0.609565,EN-IFCN,EN-IFCN
+PressOnePH,NewsMobile,0.6662601,EN-IFCN,EN-IFCN
+PressOnePH,PA Fact Check,0.6040998,EN-IFCN,EN-IFCN
+PressOnePH,PolitiFact,0.6227251,EN-IFCN,EN-IFCN
+PressOnePH,PressOnePH,1.0,EN-IFCN,EN-IFCN
+PressOnePH,RMIT ABC Fact Check,0.5324396,EN-IFCN,EN-IFCN
+PressOnePH,Science Feedback,0.38569677,EN-IFCN,EN-IFCN
+PressOnePH,Snopes,0.68440527,EN-IFCN,EN-IFCN
+PressOnePH,THIP Media,0.45665535,EN-IFCN,EN-IFCN
+PressOnePH,The Dispatch,0.6938697,EN-IFCN,EN-IFCN
+PressOnePH,The Ferret,0.46828616,EN-IFCN,EN-IFCN
+PressOnePH,The Stage Media Liberia,0.5377928,EN-IFCN,EN-IFCN
+PressOnePH,TheJournal.ie,0.56945026,EN-IFCN,EN-IFCN
+PressOnePH,USA TODAY,0.67472404,EN-IFCN,EN-IFCN
+PressOnePH,VERA Files,0.90968317,EN-IFCN,EN-IFCN
+PressOnePH,Vishvas News,0.65257156,EN-IFCN,EN-IFCN
+PressOnePH,WebQoof,0.64137006,EN-IFCN,EN-IFCN
+PressOnePH,Wisconsin Watch,0.25642955,EN-IFCN,EN-IFCN
+PressOnePH,annie lab,0.7079092,EN-IFCN,EN-IFCN
+PressOnePH,Doğrula,0.6685072,EN-IFCN,TR-IFCN
+PressOnePH,Doğruluk Payı,0.6182742,EN-IFCN,TR-IFCN
+PressOnePH,Teyit,0.6623699,EN-IFCN,TR-IFCN
+PressOnePH,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6182772,EN-IFCN,TR-State
+PressOnePH,Günün Yalanları,0.6875674,EN-IFCN,TR-nonIFCN
+PressOnePH,Malumatfuruş,0.6606885,EN-IFCN,TR-nonIFCN
+PressOnePH,Yalansavar,0.47099507,EN-IFCN,TR-nonIFCN
+RMIT ABC Fact Check,AFP Fact Check,0.49608743,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,AP News,0.61033916,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Africa Check,0.50468767,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Australian Associated Press,0.74549305,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,BOOM,0.38939828,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Check Your Fact,0.5585277,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,DFRAC_ORG,0.4581056,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,DigitEye India | Fact Checkers,0.4662488,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Dubawa,0.5272962,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,FACTLY,0.39652488,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,FactCheck.org,0.65096444,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,FactCheckNI,0.45408514,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,FactCheckZW,0.553424,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,First Check,0.51651,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Full Fact,0.63827455,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Grass Fact Check,0.5661009,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,India Today,0.46730348,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Lead Stories,0.5588505,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,MindaNews,0.46144694,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Myth Detector,0.46181703,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,NewsMeter,0.41624326,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,NewsMobile,0.47014105,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,PA Fact Check,0.7043456,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,PolitiFact,0.60786927,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,PressOnePH,0.5324396,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,RMIT ABC Fact Check,1.0,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Science Feedback,0.47968835,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Snopes,0.5425476,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,THIP Media,0.43430856,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,The Dispatch,0.6013294,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,The Ferret,0.57169044,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,The Stage Media Liberia,0.43745306,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,TheJournal.ie,0.6308505,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,USA TODAY,0.5391256,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,VERA Files,0.55691755,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Vishvas News,0.47684836,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,WebQoof,0.44382024,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Wisconsin Watch,0.34883308,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,annie lab,0.4584852,EN-IFCN,EN-IFCN
+RMIT ABC Fact Check,Doğrula,0.49447298,EN-IFCN,TR-IFCN
+RMIT ABC Fact Check,Doğruluk Payı,0.43879816,EN-IFCN,TR-IFCN
+RMIT ABC Fact Check,Teyit,0.4407348,EN-IFCN,TR-IFCN
+RMIT ABC Fact Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.4454571,EN-IFCN,TR-State
+RMIT ABC Fact Check,Günün Yalanları,0.508877,EN-IFCN,TR-nonIFCN
+RMIT ABC Fact Check,Malumatfuruş,0.4717166,EN-IFCN,TR-nonIFCN
+RMIT ABC Fact Check,Yalansavar,0.5569695,EN-IFCN,TR-nonIFCN
+Science Feedback,AFP Fact Check,0.5787456,EN-IFCN,EN-IFCN
+Science Feedback,AP News,0.5393218,EN-IFCN,EN-IFCN
+Science Feedback,Africa Check,0.5001644,EN-IFCN,EN-IFCN
+Science Feedback,Australian Associated Press,0.7689061,EN-IFCN,EN-IFCN
+Science Feedback,BOOM,0.35062337,EN-IFCN,EN-IFCN
+Science Feedback,Check Your Fact,0.48995647,EN-IFCN,EN-IFCN
+Science Feedback,DFRAC_ORG,0.35152918,EN-IFCN,EN-IFCN
+Science Feedback,DigitEye India | Fact Checkers,0.3733545,EN-IFCN,EN-IFCN
+Science Feedback,Dubawa,0.46110827,EN-IFCN,EN-IFCN
+Science Feedback,FACTLY,0.3961685,EN-IFCN,EN-IFCN
+Science Feedback,FactCheck.org,0.5639271,EN-IFCN,EN-IFCN
+Science Feedback,FactCheckNI,0.33572072,EN-IFCN,EN-IFCN
+Science Feedback,FactCheckZW,0.40775406,EN-IFCN,EN-IFCN
+Science Feedback,First Check,0.7174078,EN-IFCN,EN-IFCN
+Science Feedback,Full Fact,0.66279316,EN-IFCN,EN-IFCN
+Science Feedback,Grass Fact Check,0.4968464,EN-IFCN,EN-IFCN
+Science Feedback,India Today,0.4236967,EN-IFCN,EN-IFCN
+Science Feedback,Lead Stories,0.47038257,EN-IFCN,EN-IFCN
+Science Feedback,MindaNews,0.37240446,EN-IFCN,EN-IFCN
+Science Feedback,Myth Detector,0.56699014,EN-IFCN,EN-IFCN
+Science Feedback,NewsMeter,0.36064065,EN-IFCN,EN-IFCN
+Science Feedback,NewsMobile,0.3949564,EN-IFCN,EN-IFCN
+Science Feedback,PA Fact Check,0.45417112,EN-IFCN,EN-IFCN
+Science Feedback,PolitiFact,0.5281896,EN-IFCN,EN-IFCN
+Science Feedback,PressOnePH,0.38569677,EN-IFCN,EN-IFCN
+Science Feedback,RMIT ABC Fact Check,0.47968835,EN-IFCN,EN-IFCN
+Science Feedback,Science Feedback,1.0,EN-IFCN,EN-IFCN
+Science Feedback,Snopes,0.5674232,EN-IFCN,EN-IFCN
+Science Feedback,THIP Media,0.6756178,EN-IFCN,EN-IFCN
+Science Feedback,The Dispatch,0.5854133,EN-IFCN,EN-IFCN
+Science Feedback,The Ferret,0.4776653,EN-IFCN,EN-IFCN
+Science Feedback,The Stage Media Liberia,0.2914061,EN-IFCN,EN-IFCN
+Science Feedback,TheJournal.ie,0.61747336,EN-IFCN,EN-IFCN
+Science Feedback,USA TODAY,0.5920541,EN-IFCN,EN-IFCN
+Science Feedback,VERA Files,0.44223762,EN-IFCN,EN-IFCN
+Science Feedback,Vishvas News,0.42143467,EN-IFCN,EN-IFCN
+Science Feedback,WebQoof,0.39449176,EN-IFCN,EN-IFCN
+Science Feedback,Wisconsin Watch,0.31575206,EN-IFCN,EN-IFCN
+Science Feedback,annie lab,0.55419993,EN-IFCN,EN-IFCN
+Science Feedback,Doğrula,0.58570886,EN-IFCN,TR-IFCN
+Science Feedback,Doğruluk Payı,0.56658435,EN-IFCN,TR-IFCN
+Science Feedback,Teyit,0.55458987,EN-IFCN,TR-IFCN
+Science Feedback,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.44918138,EN-IFCN,TR-State
+Science Feedback,Günün Yalanları,0.44135225,EN-IFCN,TR-nonIFCN
+Science Feedback,Malumatfuruş,0.49713123,EN-IFCN,TR-nonIFCN
+Science Feedback,Yalansavar,0.6824418,EN-IFCN,TR-nonIFCN
+Snopes,AFP Fact Check,0.78950506,EN-IFCN,EN-IFCN
+Snopes,AP News,0.7317949,EN-IFCN,EN-IFCN
+Snopes,Africa Check,0.5779545,EN-IFCN,EN-IFCN
+Snopes,Australian Associated Press,0.73740685,EN-IFCN,EN-IFCN
+Snopes,BOOM,0.63095534,EN-IFCN,EN-IFCN
+Snopes,Check Your Fact,0.88179797,EN-IFCN,EN-IFCN
+Snopes,DFRAC_ORG,0.641849,EN-IFCN,EN-IFCN
+Snopes,DigitEye India | Fact Checkers,0.6056584,EN-IFCN,EN-IFCN
+Snopes,Dubawa,0.60594124,EN-IFCN,EN-IFCN
+Snopes,FACTLY,0.6627455,EN-IFCN,EN-IFCN
+Snopes,FactCheck.org,0.76085544,EN-IFCN,EN-IFCN
+Snopes,FactCheckNI,0.33647376,EN-IFCN,EN-IFCN
+Snopes,FactCheckZW,0.4961823,EN-IFCN,EN-IFCN
+Snopes,First Check,0.49385154,EN-IFCN,EN-IFCN
+Snopes,Full Fact,0.7015663,EN-IFCN,EN-IFCN
+Snopes,Grass Fact Check,0.5413885,EN-IFCN,EN-IFCN
+Snopes,India Today,0.6704395,EN-IFCN,EN-IFCN
+Snopes,Lead Stories,0.8601135,EN-IFCN,EN-IFCN
+Snopes,MindaNews,0.5534256,EN-IFCN,EN-IFCN
+Snopes,Myth Detector,0.74567616,EN-IFCN,EN-IFCN
+Snopes,NewsMeter,0.58829486,EN-IFCN,EN-IFCN
+Snopes,NewsMobile,0.6734502,EN-IFCN,EN-IFCN
+Snopes,PA Fact Check,0.6340693,EN-IFCN,EN-IFCN
+Snopes,PolitiFact,0.7915219,EN-IFCN,EN-IFCN
+Snopes,PressOnePH,0.68440527,EN-IFCN,EN-IFCN
+Snopes,RMIT ABC Fact Check,0.5425476,EN-IFCN,EN-IFCN
+Snopes,Science Feedback,0.5674232,EN-IFCN,EN-IFCN
+Snopes,Snopes,1.0000002,EN-IFCN,EN-IFCN
+Snopes,THIP Media,0.5464917,EN-IFCN,EN-IFCN
+Snopes,The Dispatch,0.89474595,EN-IFCN,EN-IFCN
+Snopes,The Ferret,0.47989976,EN-IFCN,EN-IFCN
+Snopes,The Stage Media Liberia,0.4526145,EN-IFCN,EN-IFCN
+Snopes,TheJournal.ie,0.6821606,EN-IFCN,EN-IFCN
+Snopes,USA TODAY,0.89419556,EN-IFCN,EN-IFCN
+Snopes,VERA Files,0.6543107,EN-IFCN,EN-IFCN
+Snopes,Vishvas News,0.61162114,EN-IFCN,EN-IFCN
+Snopes,WebQoof,0.6674576,EN-IFCN,EN-IFCN
+Snopes,Wisconsin Watch,0.44091603,EN-IFCN,EN-IFCN
+Snopes,annie lab,0.7348485,EN-IFCN,EN-IFCN
+Snopes,Doğrula,0.767164,EN-IFCN,TR-IFCN
+Snopes,Doğruluk Payı,0.74474955,EN-IFCN,TR-IFCN
+Snopes,Teyit,0.7501732,EN-IFCN,TR-IFCN
+Snopes,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.65666986,EN-IFCN,TR-State
+Snopes,Günün Yalanları,0.66193193,EN-IFCN,TR-nonIFCN
+Snopes,Malumatfuruş,0.73607814,EN-IFCN,TR-nonIFCN
+Snopes,Yalansavar,0.6676822,EN-IFCN,TR-nonIFCN
+THIP Media,AFP Fact Check,0.52147186,EN-IFCN,EN-IFCN
+THIP Media,AP News,0.5037225,EN-IFCN,EN-IFCN
+THIP Media,Africa Check,0.47088435,EN-IFCN,EN-IFCN
+THIP Media,Australian Associated Press,0.594952,EN-IFCN,EN-IFCN
+THIP Media,BOOM,0.42977104,EN-IFCN,EN-IFCN
+THIP Media,Check Your Fact,0.5221053,EN-IFCN,EN-IFCN
+THIP Media,DFRAC_ORG,0.4904701,EN-IFCN,EN-IFCN
+THIP Media,DigitEye India | Fact Checkers,0.51679206,EN-IFCN,EN-IFCN
+THIP Media,Dubawa,0.48573,EN-IFCN,EN-IFCN
+THIP Media,FACTLY,0.47667676,EN-IFCN,EN-IFCN
+THIP Media,FactCheck.org,0.42425147,EN-IFCN,EN-IFCN
+THIP Media,FactCheckNI,0.32479256,EN-IFCN,EN-IFCN
+THIP Media,FactCheckZW,0.4236399,EN-IFCN,EN-IFCN
+THIP Media,First Check,0.8702584,EN-IFCN,EN-IFCN
+THIP Media,Full Fact,0.5657548,EN-IFCN,EN-IFCN
+THIP Media,Grass Fact Check,0.41465998,EN-IFCN,EN-IFCN
+THIP Media,India Today,0.5005022,EN-IFCN,EN-IFCN
+THIP Media,Lead Stories,0.5539026,EN-IFCN,EN-IFCN
+THIP Media,MindaNews,0.4373765,EN-IFCN,EN-IFCN
+THIP Media,Myth Detector,0.4581866,EN-IFCN,EN-IFCN
+THIP Media,NewsMeter,0.5236382,EN-IFCN,EN-IFCN
+THIP Media,NewsMobile,0.51550746,EN-IFCN,EN-IFCN
+THIP Media,PA Fact Check,0.42366755,EN-IFCN,EN-IFCN
+THIP Media,PolitiFact,0.3711906,EN-IFCN,EN-IFCN
+THIP Media,PressOnePH,0.45665535,EN-IFCN,EN-IFCN
+THIP Media,RMIT ABC Fact Check,0.43430856,EN-IFCN,EN-IFCN
+THIP Media,Science Feedback,0.6756178,EN-IFCN,EN-IFCN
+THIP Media,Snopes,0.5464917,EN-IFCN,EN-IFCN
+THIP Media,THIP Media,1.0,EN-IFCN,EN-IFCN
+THIP Media,The Dispatch,0.5339977,EN-IFCN,EN-IFCN
+THIP Media,The Ferret,0.40698695,EN-IFCN,EN-IFCN
+THIP Media,The Stage Media Liberia,0.26653904,EN-IFCN,EN-IFCN
+THIP Media,TheJournal.ie,0.5748038,EN-IFCN,EN-IFCN
+THIP Media,USA TODAY,0.5098629,EN-IFCN,EN-IFCN
+THIP Media,VERA Files,0.48380876,EN-IFCN,EN-IFCN
+THIP Media,Vishvas News,0.56321776,EN-IFCN,EN-IFCN
+THIP Media,WebQoof,0.47845507,EN-IFCN,EN-IFCN
+THIP Media,Wisconsin Watch,0.20788078,EN-IFCN,EN-IFCN
+THIP Media,annie lab,0.48381907,EN-IFCN,EN-IFCN
+THIP Media,Doğrula,0.4335875,EN-IFCN,TR-IFCN
+THIP Media,Doğruluk Payı,0.46812665,EN-IFCN,TR-IFCN
+THIP Media,Teyit,0.41836715,EN-IFCN,TR-IFCN
+THIP Media,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.34713542,EN-IFCN,TR-State
+THIP Media,Günün Yalanları,0.37003034,EN-IFCN,TR-nonIFCN
+THIP Media,Malumatfuruş,0.37869692,EN-IFCN,TR-nonIFCN
+THIP Media,Yalansavar,0.51185805,EN-IFCN,TR-nonIFCN
+The Dispatch,AFP Fact Check,0.72382176,EN-IFCN,EN-IFCN
+The Dispatch,AP News,0.7501217,EN-IFCN,EN-IFCN
+The Dispatch,Africa Check,0.556302,EN-IFCN,EN-IFCN
+The Dispatch,Australian Associated Press,0.72919977,EN-IFCN,EN-IFCN
+The Dispatch,BOOM,0.5570604,EN-IFCN,EN-IFCN
+The Dispatch,Check Your Fact,0.9106364,EN-IFCN,EN-IFCN
+The Dispatch,DFRAC_ORG,0.5972827,EN-IFCN,EN-IFCN
+The Dispatch,DigitEye India | Fact Checkers,0.570127,EN-IFCN,EN-IFCN
+The Dispatch,Dubawa,0.5892729,EN-IFCN,EN-IFCN
+The Dispatch,FACTLY,0.5866011,EN-IFCN,EN-IFCN
+The Dispatch,FactCheck.org,0.9046632,EN-IFCN,EN-IFCN
+The Dispatch,FactCheckNI,0.36288303,EN-IFCN,EN-IFCN
+The Dispatch,FactCheckZW,0.5030612,EN-IFCN,EN-IFCN
+The Dispatch,First Check,0.4904657,EN-IFCN,EN-IFCN
+The Dispatch,Full Fact,0.6958947,EN-IFCN,EN-IFCN
+The Dispatch,Grass Fact Check,0.60629714,EN-IFCN,EN-IFCN
+The Dispatch,India Today,0.6040867,EN-IFCN,EN-IFCN
+The Dispatch,Lead Stories,0.86506534,EN-IFCN,EN-IFCN
+The Dispatch,MindaNews,0.53106356,EN-IFCN,EN-IFCN
+The Dispatch,Myth Detector,0.7347306,EN-IFCN,EN-IFCN
+The Dispatch,NewsMeter,0.5318972,EN-IFCN,EN-IFCN
+The Dispatch,NewsMobile,0.61258256,EN-IFCN,EN-IFCN
+The Dispatch,PA Fact Check,0.644071,EN-IFCN,EN-IFCN
+The Dispatch,PolitiFact,0.9043958,EN-IFCN,EN-IFCN
+The Dispatch,PressOnePH,0.6938697,EN-IFCN,EN-IFCN
+The Dispatch,RMIT ABC Fact Check,0.6013294,EN-IFCN,EN-IFCN
+The Dispatch,Science Feedback,0.5854133,EN-IFCN,EN-IFCN
+The Dispatch,Snopes,0.89474595,EN-IFCN,EN-IFCN
+The Dispatch,THIP Media,0.5339977,EN-IFCN,EN-IFCN
+The Dispatch,The Dispatch,0.99999994,EN-IFCN,EN-IFCN
+The Dispatch,The Ferret,0.50220424,EN-IFCN,EN-IFCN
+The Dispatch,The Stage Media Liberia,0.45357695,EN-IFCN,EN-IFCN
+The Dispatch,TheJournal.ie,0.70263445,EN-IFCN,EN-IFCN
+The Dispatch,USA TODAY,0.8693646,EN-IFCN,EN-IFCN
+The Dispatch,VERA Files,0.6697544,EN-IFCN,EN-IFCN
+The Dispatch,Vishvas News,0.5691829,EN-IFCN,EN-IFCN
+The Dispatch,WebQoof,0.60528594,EN-IFCN,EN-IFCN
+The Dispatch,Wisconsin Watch,0.55021393,EN-IFCN,EN-IFCN
+The Dispatch,annie lab,0.66750836,EN-IFCN,EN-IFCN
+The Dispatch,Doğrula,0.70056975,EN-IFCN,TR-IFCN
+The Dispatch,Doğruluk Payı,0.6624601,EN-IFCN,TR-IFCN
+The Dispatch,Teyit,0.66827714,EN-IFCN,TR-IFCN
+The Dispatch,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6352049,EN-IFCN,TR-State
+The Dispatch,Günün Yalanları,0.65361416,EN-IFCN,TR-nonIFCN
+The Dispatch,Malumatfuruş,0.62848663,EN-IFCN,TR-nonIFCN
+The Dispatch,Yalansavar,0.566323,EN-IFCN,TR-nonIFCN
+The Ferret,AFP Fact Check,0.47805163,EN-IFCN,EN-IFCN
+The Ferret,AP News,0.46033782,EN-IFCN,EN-IFCN
+The Ferret,Africa Check,0.5176101,EN-IFCN,EN-IFCN
+The Ferret,Australian Associated Press,0.65594405,EN-IFCN,EN-IFCN
+The Ferret,BOOM,0.36539772,EN-IFCN,EN-IFCN
+The Ferret,Check Your Fact,0.46806628,EN-IFCN,EN-IFCN
+The Ferret,DFRAC_ORG,0.4114887,EN-IFCN,EN-IFCN
+The Ferret,DigitEye India | Fact Checkers,0.38035762,EN-IFCN,EN-IFCN
+The Ferret,Dubawa,0.48245233,EN-IFCN,EN-IFCN
+The Ferret,FACTLY,0.3785236,EN-IFCN,EN-IFCN
+The Ferret,FactCheck.org,0.49143168,EN-IFCN,EN-IFCN
+The Ferret,FactCheckNI,0.74961364,EN-IFCN,EN-IFCN
+The Ferret,FactCheckZW,0.5150332,EN-IFCN,EN-IFCN
+The Ferret,First Check,0.4477622,EN-IFCN,EN-IFCN
+The Ferret,Full Fact,0.7832947,EN-IFCN,EN-IFCN
+The Ferret,Grass Fact Check,0.5197851,EN-IFCN,EN-IFCN
+The Ferret,India Today,0.42793864,EN-IFCN,EN-IFCN
+The Ferret,Lead Stories,0.46006417,EN-IFCN,EN-IFCN
+The Ferret,MindaNews,0.49550012,EN-IFCN,EN-IFCN
+The Ferret,Myth Detector,0.46777958,EN-IFCN,EN-IFCN
+The Ferret,NewsMeter,0.35707366,EN-IFCN,EN-IFCN
+The Ferret,NewsMobile,0.39530453,EN-IFCN,EN-IFCN
+The Ferret,PA Fact Check,0.8208244,EN-IFCN,EN-IFCN
+The Ferret,PolitiFact,0.494907,EN-IFCN,EN-IFCN
+The Ferret,PressOnePH,0.46828616,EN-IFCN,EN-IFCN
+The Ferret,RMIT ABC Fact Check,0.57169044,EN-IFCN,EN-IFCN
+The Ferret,Science Feedback,0.4776653,EN-IFCN,EN-IFCN
+The Ferret,Snopes,0.47989976,EN-IFCN,EN-IFCN
+The Ferret,THIP Media,0.40698695,EN-IFCN,EN-IFCN
+The Ferret,The Dispatch,0.50220424,EN-IFCN,EN-IFCN
+The Ferret,The Ferret,1.0000001,EN-IFCN,EN-IFCN
+The Ferret,The Stage Media Liberia,0.3099789,EN-IFCN,EN-IFCN
+The Ferret,TheJournal.ie,0.7845092,EN-IFCN,EN-IFCN
+The Ferret,USA TODAY,0.4593085,EN-IFCN,EN-IFCN
+The Ferret,VERA Files,0.50079525,EN-IFCN,EN-IFCN
+The Ferret,Vishvas News,0.39784276,EN-IFCN,EN-IFCN
+The Ferret,WebQoof,0.39995444,EN-IFCN,EN-IFCN
+The Ferret,Wisconsin Watch,0.27539843,EN-IFCN,EN-IFCN
+The Ferret,annie lab,0.38546565,EN-IFCN,EN-IFCN
+The Ferret,Doğrula,0.48206824,EN-IFCN,TR-IFCN
+The Ferret,Doğruluk Payı,0.44768798,EN-IFCN,TR-IFCN
+The Ferret,Teyit,0.43947536,EN-IFCN,TR-IFCN
+The Ferret,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.44533825,EN-IFCN,TR-State
+The Ferret,Günün Yalanları,0.4787587,EN-IFCN,TR-nonIFCN
+The Ferret,Malumatfuruş,0.45260507,EN-IFCN,TR-nonIFCN
+The Ferret,Yalansavar,0.44326073,EN-IFCN,TR-nonIFCN
+The Stage Media Liberia,AFP Fact Check,0.5799148,EN-IFCN,EN-IFCN
+The Stage Media Liberia,AP News,0.43171686,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Africa Check,0.76614237,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Australian Associated Press,0.5129117,EN-IFCN,EN-IFCN
+The Stage Media Liberia,BOOM,0.4267527,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Check Your Fact,0.4873876,EN-IFCN,EN-IFCN
+The Stage Media Liberia,DFRAC_ORG,0.45519787,EN-IFCN,EN-IFCN
+The Stage Media Liberia,DigitEye India | Fact Checkers,0.4519956,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Dubawa,0.76357573,EN-IFCN,EN-IFCN
+The Stage Media Liberia,FACTLY,0.4342643,EN-IFCN,EN-IFCN
+The Stage Media Liberia,FactCheck.org,0.400361,EN-IFCN,EN-IFCN
+The Stage Media Liberia,FactCheckNI,0.29525384,EN-IFCN,EN-IFCN
+The Stage Media Liberia,FactCheckZW,0.7150693,EN-IFCN,EN-IFCN
+The Stage Media Liberia,First Check,0.22570868,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Full Fact,0.5086446,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Grass Fact Check,0.4276464,EN-IFCN,EN-IFCN
+The Stage Media Liberia,India Today,0.4595279,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Lead Stories,0.4632846,EN-IFCN,EN-IFCN
+The Stage Media Liberia,MindaNews,0.5150165,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Myth Detector,0.42587274,EN-IFCN,EN-IFCN
+The Stage Media Liberia,NewsMeter,0.391704,EN-IFCN,EN-IFCN
+The Stage Media Liberia,NewsMobile,0.45828664,EN-IFCN,EN-IFCN
+The Stage Media Liberia,PA Fact Check,0.48813528,EN-IFCN,EN-IFCN
+The Stage Media Liberia,PolitiFact,0.40958345,EN-IFCN,EN-IFCN
+The Stage Media Liberia,PressOnePH,0.5377928,EN-IFCN,EN-IFCN
+The Stage Media Liberia,RMIT ABC Fact Check,0.43745306,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Science Feedback,0.2914061,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Snopes,0.4526145,EN-IFCN,EN-IFCN
+The Stage Media Liberia,THIP Media,0.26653904,EN-IFCN,EN-IFCN
+The Stage Media Liberia,The Dispatch,0.45357695,EN-IFCN,EN-IFCN
+The Stage Media Liberia,The Ferret,0.3099789,EN-IFCN,EN-IFCN
+The Stage Media Liberia,The Stage Media Liberia,1.0,EN-IFCN,EN-IFCN
+The Stage Media Liberia,TheJournal.ie,0.42416,EN-IFCN,EN-IFCN
+The Stage Media Liberia,USA TODAY,0.43939173,EN-IFCN,EN-IFCN
+The Stage Media Liberia,VERA Files,0.5204502,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Vishvas News,0.43679687,EN-IFCN,EN-IFCN
+The Stage Media Liberia,WebQoof,0.46228504,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Wisconsin Watch,0.15771627,EN-IFCN,EN-IFCN
+The Stage Media Liberia,annie lab,0.46825254,EN-IFCN,EN-IFCN
+The Stage Media Liberia,Doğrula,0.49537864,EN-IFCN,TR-IFCN
+The Stage Media Liberia,Doğruluk Payı,0.4480484,EN-IFCN,TR-IFCN
+The Stage Media Liberia,Teyit,0.47874954,EN-IFCN,TR-IFCN
+The Stage Media Liberia,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.5309422,EN-IFCN,TR-State
+The Stage Media Liberia,Günün Yalanları,0.5437753,EN-IFCN,TR-nonIFCN
+The Stage Media Liberia,Malumatfuruş,0.4726023,EN-IFCN,TR-nonIFCN
+The Stage Media Liberia,Yalansavar,0.32190293,EN-IFCN,TR-nonIFCN
+TheJournal.ie,AFP Fact Check,0.66686094,EN-IFCN,EN-IFCN
+TheJournal.ie,AP News,0.65511334,EN-IFCN,EN-IFCN
+TheJournal.ie,Africa Check,0.5917781,EN-IFCN,EN-IFCN
+TheJournal.ie,Australian Associated Press,0.7915858,EN-IFCN,EN-IFCN
+TheJournal.ie,BOOM,0.5289083,EN-IFCN,EN-IFCN
+TheJournal.ie,Check Your Fact,0.6665224,EN-IFCN,EN-IFCN
+TheJournal.ie,DFRAC_ORG,0.5759323,EN-IFCN,EN-IFCN
+TheJournal.ie,DigitEye India | Fact Checkers,0.5627524,EN-IFCN,EN-IFCN
+TheJournal.ie,Dubawa,0.5881537,EN-IFCN,EN-IFCN
+TheJournal.ie,FACTLY,0.55707395,EN-IFCN,EN-IFCN
+TheJournal.ie,FactCheck.org,0.6683265,EN-IFCN,EN-IFCN
+TheJournal.ie,FactCheckNI,0.8003228,EN-IFCN,EN-IFCN
+TheJournal.ie,FactCheckZW,0.54359037,EN-IFCN,EN-IFCN
+TheJournal.ie,First Check,0.58219194,EN-IFCN,EN-IFCN
+TheJournal.ie,Full Fact,0.84688,EN-IFCN,EN-IFCN
+TheJournal.ie,Grass Fact Check,0.60996634,EN-IFCN,EN-IFCN
+TheJournal.ie,India Today,0.6047244,EN-IFCN,EN-IFCN
+TheJournal.ie,Lead Stories,0.67429996,EN-IFCN,EN-IFCN
+TheJournal.ie,MindaNews,0.54263234,EN-IFCN,EN-IFCN
+TheJournal.ie,Myth Detector,0.6305772,EN-IFCN,EN-IFCN
+TheJournal.ie,NewsMeter,0.5255824,EN-IFCN,EN-IFCN
+TheJournal.ie,NewsMobile,0.5847496,EN-IFCN,EN-IFCN
+TheJournal.ie,PA Fact Check,0.79670584,EN-IFCN,EN-IFCN
+TheJournal.ie,PolitiFact,0.63787186,EN-IFCN,EN-IFCN
+TheJournal.ie,PressOnePH,0.56945026,EN-IFCN,EN-IFCN
+TheJournal.ie,RMIT ABC Fact Check,0.6308505,EN-IFCN,EN-IFCN
+TheJournal.ie,Science Feedback,0.61747336,EN-IFCN,EN-IFCN
+TheJournal.ie,Snopes,0.6821606,EN-IFCN,EN-IFCN
+TheJournal.ie,THIP Media,0.5748038,EN-IFCN,EN-IFCN
+TheJournal.ie,The Dispatch,0.70263445,EN-IFCN,EN-IFCN
+TheJournal.ie,The Ferret,0.7845092,EN-IFCN,EN-IFCN
+TheJournal.ie,The Stage Media Liberia,0.42416,EN-IFCN,EN-IFCN
+TheJournal.ie,TheJournal.ie,1.0,EN-IFCN,EN-IFCN
+TheJournal.ie,USA TODAY,0.66144836,EN-IFCN,EN-IFCN
+TheJournal.ie,VERA Files,0.5891166,EN-IFCN,EN-IFCN
+TheJournal.ie,Vishvas News,0.56708896,EN-IFCN,EN-IFCN
+TheJournal.ie,WebQoof,0.58016217,EN-IFCN,EN-IFCN
+TheJournal.ie,Wisconsin Watch,0.38720304,EN-IFCN,EN-IFCN
+TheJournal.ie,annie lab,0.58438826,EN-IFCN,EN-IFCN
+TheJournal.ie,Doğrula,0.64727044,EN-IFCN,TR-IFCN
+TheJournal.ie,Doğruluk Payı,0.6123489,EN-IFCN,TR-IFCN
+TheJournal.ie,Teyit,0.6177686,EN-IFCN,TR-IFCN
+TheJournal.ie,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.63311744,EN-IFCN,TR-State
+TheJournal.ie,Günün Yalanları,0.62658966,EN-IFCN,TR-nonIFCN
+TheJournal.ie,Malumatfuruş,0.6114758,EN-IFCN,TR-nonIFCN
+TheJournal.ie,Yalansavar,0.5917174,EN-IFCN,TR-nonIFCN
+USA TODAY,AFP Fact Check,0.8172505,EN-IFCN,EN-IFCN
+USA TODAY,AP News,0.7317518,EN-IFCN,EN-IFCN
+USA TODAY,Africa Check,0.55041397,EN-IFCN,EN-IFCN
+USA TODAY,Australian Associated Press,0.7461492,EN-IFCN,EN-IFCN
+USA TODAY,BOOM,0.6414087,EN-IFCN,EN-IFCN
+USA TODAY,Check Your Fact,0.892285,EN-IFCN,EN-IFCN
+USA TODAY,DFRAC_ORG,0.65094674,EN-IFCN,EN-IFCN
+USA TODAY,DigitEye India | Fact Checkers,0.6094736,EN-IFCN,EN-IFCN
+USA TODAY,Dubawa,0.5789509,EN-IFCN,EN-IFCN
+USA TODAY,FACTLY,0.6919383,EN-IFCN,EN-IFCN
+USA TODAY,FactCheck.org,0.78340805,EN-IFCN,EN-IFCN
+USA TODAY,FactCheckNI,0.32484365,EN-IFCN,EN-IFCN
+USA TODAY,FactCheckZW,0.47542357,EN-IFCN,EN-IFCN
+USA TODAY,First Check,0.48752803,EN-IFCN,EN-IFCN
+USA TODAY,Full Fact,0.6942699,EN-IFCN,EN-IFCN
+USA TODAY,Grass Fact Check,0.5576131,EN-IFCN,EN-IFCN
+USA TODAY,India Today,0.6783978,EN-IFCN,EN-IFCN
+USA TODAY,Lead Stories,0.84338295,EN-IFCN,EN-IFCN
+USA TODAY,MindaNews,0.5403757,EN-IFCN,EN-IFCN
+USA TODAY,Myth Detector,0.7327957,EN-IFCN,EN-IFCN
+USA TODAY,NewsMeter,0.5947504,EN-IFCN,EN-IFCN
+USA TODAY,NewsMobile,0.69808555,EN-IFCN,EN-IFCN
+USA TODAY,PA Fact Check,0.6281172,EN-IFCN,EN-IFCN
+USA TODAY,PolitiFact,0.7784152,EN-IFCN,EN-IFCN
+USA TODAY,PressOnePH,0.67472404,EN-IFCN,EN-IFCN
+USA TODAY,RMIT ABC Fact Check,0.5391256,EN-IFCN,EN-IFCN
+USA TODAY,Science Feedback,0.5920541,EN-IFCN,EN-IFCN
+USA TODAY,Snopes,0.89419556,EN-IFCN,EN-IFCN
+USA TODAY,THIP Media,0.5098629,EN-IFCN,EN-IFCN
+USA TODAY,The Dispatch,0.8693646,EN-IFCN,EN-IFCN
+USA TODAY,The Ferret,0.4593085,EN-IFCN,EN-IFCN
+USA TODAY,The Stage Media Liberia,0.43939173,EN-IFCN,EN-IFCN
+USA TODAY,TheJournal.ie,0.66144836,EN-IFCN,EN-IFCN
+USA TODAY,USA TODAY,1.0000004,EN-IFCN,EN-IFCN
+USA TODAY,VERA Files,0.6473341,EN-IFCN,EN-IFCN
+USA TODAY,Vishvas News,0.6479645,EN-IFCN,EN-IFCN
+USA TODAY,WebQoof,0.6784971,EN-IFCN,EN-IFCN
+USA TODAY,Wisconsin Watch,0.3933379,EN-IFCN,EN-IFCN
+USA TODAY,annie lab,0.7576672,EN-IFCN,EN-IFCN
+USA TODAY,Doğrula,0.7718171,EN-IFCN,TR-IFCN
+USA TODAY,Doğruluk Payı,0.77908266,EN-IFCN,TR-IFCN
+USA TODAY,Teyit,0.766981,EN-IFCN,TR-IFCN
+USA TODAY,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6712401,EN-IFCN,TR-State
+USA TODAY,Günün Yalanları,0.64609396,EN-IFCN,TR-nonIFCN
+USA TODAY,Malumatfuruş,0.70617557,EN-IFCN,TR-nonIFCN
+USA TODAY,Yalansavar,0.625657,EN-IFCN,TR-nonIFCN
+VERA Files,AFP Fact Check,0.7424335,EN-IFCN,EN-IFCN
+VERA Files,AP News,0.5591399,EN-IFCN,EN-IFCN
+VERA Files,Africa Check,0.653435,EN-IFCN,EN-IFCN
+VERA Files,Australian Associated Press,0.6493942,EN-IFCN,EN-IFCN
+VERA Files,BOOM,0.602221,EN-IFCN,EN-IFCN
+VERA Files,Check Your Fact,0.6851224,EN-IFCN,EN-IFCN
+VERA Files,DFRAC_ORG,0.64662564,EN-IFCN,EN-IFCN
+VERA Files,DigitEye India | Fact Checkers,0.62224686,EN-IFCN,EN-IFCN
+VERA Files,Dubawa,0.73503935,EN-IFCN,EN-IFCN
+VERA Files,FACTLY,0.6239792,EN-IFCN,EN-IFCN
+VERA Files,FactCheck.org,0.6105828,EN-IFCN,EN-IFCN
+VERA Files,FactCheckNI,0.32251936,EN-IFCN,EN-IFCN
+VERA Files,FactCheckZW,0.58550763,EN-IFCN,EN-IFCN
+VERA Files,First Check,0.48885858,EN-IFCN,EN-IFCN
+VERA Files,Full Fact,0.59089327,EN-IFCN,EN-IFCN
+VERA Files,Grass Fact Check,0.5521511,EN-IFCN,EN-IFCN
+VERA Files,India Today,0.6487652,EN-IFCN,EN-IFCN
+VERA Files,Lead Stories,0.6546818,EN-IFCN,EN-IFCN
+VERA Files,MindaNews,0.8384236,EN-IFCN,EN-IFCN
+VERA Files,Myth Detector,0.601992,EN-IFCN,EN-IFCN
+VERA Files,NewsMeter,0.6139012,EN-IFCN,EN-IFCN
+VERA Files,NewsMobile,0.6648092,EN-IFCN,EN-IFCN
+VERA Files,PA Fact Check,0.6033236,EN-IFCN,EN-IFCN
+VERA Files,PolitiFact,0.606066,EN-IFCN,EN-IFCN
+VERA Files,PressOnePH,0.90968317,EN-IFCN,EN-IFCN
+VERA Files,RMIT ABC Fact Check,0.55691755,EN-IFCN,EN-IFCN
+VERA Files,Science Feedback,0.44223762,EN-IFCN,EN-IFCN
+VERA Files,Snopes,0.6543107,EN-IFCN,EN-IFCN
+VERA Files,THIP Media,0.48380876,EN-IFCN,EN-IFCN
+VERA Files,The Dispatch,0.6697544,EN-IFCN,EN-IFCN
+VERA Files,The Ferret,0.50079525,EN-IFCN,EN-IFCN
+VERA Files,The Stage Media Liberia,0.5204502,EN-IFCN,EN-IFCN
+VERA Files,TheJournal.ie,0.5891166,EN-IFCN,EN-IFCN
+VERA Files,USA TODAY,0.6473341,EN-IFCN,EN-IFCN
+VERA Files,VERA Files,1.0000002,EN-IFCN,EN-IFCN
+VERA Files,Vishvas News,0.66730976,EN-IFCN,EN-IFCN
+VERA Files,WebQoof,0.64488935,EN-IFCN,EN-IFCN
+VERA Files,Wisconsin Watch,0.23713113,EN-IFCN,EN-IFCN
+VERA Files,annie lab,0.674732,EN-IFCN,EN-IFCN
+VERA Files,Doğrula,0.6723752,EN-IFCN,TR-IFCN
+VERA Files,Doğruluk Payı,0.61159277,EN-IFCN,TR-IFCN
+VERA Files,Teyit,0.66619194,EN-IFCN,TR-IFCN
+VERA Files,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6141191,EN-IFCN,TR-State
+VERA Files,Günün Yalanları,0.702385,EN-IFCN,TR-nonIFCN
+VERA Files,Malumatfuruş,0.6593617,EN-IFCN,TR-nonIFCN
+VERA Files,Yalansavar,0.5048082,EN-IFCN,TR-nonIFCN
+Vishvas News,AFP Fact Check,0.7981588,EN-IFCN,EN-IFCN
+Vishvas News,AP News,0.59708136,EN-IFCN,EN-IFCN
+Vishvas News,Africa Check,0.58459973,EN-IFCN,EN-IFCN
+Vishvas News,Australian Associated Press,0.6501236,EN-IFCN,EN-IFCN
+Vishvas News,BOOM,0.8980063,EN-IFCN,EN-IFCN
+Vishvas News,Check Your Fact,0.6661839,EN-IFCN,EN-IFCN
+Vishvas News,DFRAC_ORG,0.89597595,EN-IFCN,EN-IFCN
+Vishvas News,DigitEye India | Fact Checkers,0.90557575,EN-IFCN,EN-IFCN
+Vishvas News,Dubawa,0.6671231,EN-IFCN,EN-IFCN
+Vishvas News,FACTLY,0.90006614,EN-IFCN,EN-IFCN
+Vishvas News,FactCheck.org,0.4607812,EN-IFCN,EN-IFCN
+Vishvas News,FactCheckNI,0.26441678,EN-IFCN,EN-IFCN
+Vishvas News,FactCheckZW,0.53428245,EN-IFCN,EN-IFCN
+Vishvas News,First Check,0.5462703,EN-IFCN,EN-IFCN
+Vishvas News,Full Fact,0.5591617,EN-IFCN,EN-IFCN
+Vishvas News,Grass Fact Check,0.4722541,EN-IFCN,EN-IFCN
+Vishvas News,India Today,0.9016129,EN-IFCN,EN-IFCN
+Vishvas News,Lead Stories,0.64530396,EN-IFCN,EN-IFCN
+Vishvas News,MindaNews,0.6575425,EN-IFCN,EN-IFCN
+Vishvas News,Myth Detector,0.5953858,EN-IFCN,EN-IFCN
+Vishvas News,NewsMeter,0.9142514,EN-IFCN,EN-IFCN
+Vishvas News,NewsMobile,0.9316256,EN-IFCN,EN-IFCN
+Vishvas News,PA Fact Check,0.5583453,EN-IFCN,EN-IFCN
+Vishvas News,PolitiFact,0.40420687,EN-IFCN,EN-IFCN
+Vishvas News,PressOnePH,0.65257156,EN-IFCN,EN-IFCN
+Vishvas News,RMIT ABC Fact Check,0.47684836,EN-IFCN,EN-IFCN
+Vishvas News,Science Feedback,0.42143467,EN-IFCN,EN-IFCN
+Vishvas News,Snopes,0.61162114,EN-IFCN,EN-IFCN
+Vishvas News,THIP Media,0.56321776,EN-IFCN,EN-IFCN
+Vishvas News,The Dispatch,0.5691829,EN-IFCN,EN-IFCN
+Vishvas News,The Ferret,0.39784276,EN-IFCN,EN-IFCN
+Vishvas News,The Stage Media Liberia,0.43679687,EN-IFCN,EN-IFCN
+Vishvas News,TheJournal.ie,0.56708896,EN-IFCN,EN-IFCN
+Vishvas News,USA TODAY,0.6479645,EN-IFCN,EN-IFCN
+Vishvas News,VERA Files,0.66730976,EN-IFCN,EN-IFCN
+Vishvas News,Vishvas News,1.0,EN-IFCN,EN-IFCN
+Vishvas News,WebQoof,0.9132596,EN-IFCN,EN-IFCN
+Vishvas News,Wisconsin Watch,0.20790768,EN-IFCN,EN-IFCN
+Vishvas News,annie lab,0.7288556,EN-IFCN,EN-IFCN
+Vishvas News,Doğrula,0.6914388,EN-IFCN,TR-IFCN
+Vishvas News,Doğruluk Payı,0.6578476,EN-IFCN,TR-IFCN
+Vishvas News,Teyit,0.7044066,EN-IFCN,TR-IFCN
+Vishvas News,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6359766,EN-IFCN,TR-State
+Vishvas News,Günün Yalanları,0.6416452,EN-IFCN,TR-nonIFCN
+Vishvas News,Malumatfuruş,0.6513554,EN-IFCN,TR-nonIFCN
+Vishvas News,Yalansavar,0.46476787,EN-IFCN,TR-nonIFCN
+WebQoof,AFP Fact Check,0.8687599,EN-IFCN,EN-IFCN
+WebQoof,AP News,0.575855,EN-IFCN,EN-IFCN
+WebQoof,Africa Check,0.604112,EN-IFCN,EN-IFCN
+WebQoof,Australian Associated Press,0.6534822,EN-IFCN,EN-IFCN
+WebQoof,BOOM,0.98608387,EN-IFCN,EN-IFCN
+WebQoof,Check Your Fact,0.7030183,EN-IFCN,EN-IFCN
+WebQoof,DFRAC_ORG,0.9592837,EN-IFCN,EN-IFCN
+WebQoof,DigitEye India | Fact Checkers,0.95230985,EN-IFCN,EN-IFCN
+WebQoof,Dubawa,0.6800587,EN-IFCN,EN-IFCN
+WebQoof,FACTLY,0.97806907,EN-IFCN,EN-IFCN
+WebQoof,FactCheck.org,0.47242093,EN-IFCN,EN-IFCN
+WebQoof,FactCheckNI,0.2966047,EN-IFCN,EN-IFCN
+WebQoof,FactCheckZW,0.540306,EN-IFCN,EN-IFCN
+WebQoof,First Check,0.46143138,EN-IFCN,EN-IFCN
+WebQoof,Full Fact,0.59492004,EN-IFCN,EN-IFCN
+WebQoof,Grass Fact Check,0.47838646,EN-IFCN,EN-IFCN
+WebQoof,India Today,0.97297454,EN-IFCN,EN-IFCN
+WebQoof,Lead Stories,0.64811957,EN-IFCN,EN-IFCN
+WebQoof,MindaNews,0.6274744,EN-IFCN,EN-IFCN
+WebQoof,Myth Detector,0.65608186,EN-IFCN,EN-IFCN
+WebQoof,NewsMeter,0.9569515,EN-IFCN,EN-IFCN
+WebQoof,NewsMobile,0.9828565,EN-IFCN,EN-IFCN
+WebQoof,PA Fact Check,0.5934536,EN-IFCN,EN-IFCN
+WebQoof,PolitiFact,0.45412433,EN-IFCN,EN-IFCN
+WebQoof,PressOnePH,0.64137006,EN-IFCN,EN-IFCN
+WebQoof,RMIT ABC Fact Check,0.44382024,EN-IFCN,EN-IFCN
+WebQoof,Science Feedback,0.39449176,EN-IFCN,EN-IFCN
+WebQoof,Snopes,0.6674576,EN-IFCN,EN-IFCN
+WebQoof,THIP Media,0.47845507,EN-IFCN,EN-IFCN
+WebQoof,The Dispatch,0.60528594,EN-IFCN,EN-IFCN
+WebQoof,The Ferret,0.39995444,EN-IFCN,EN-IFCN
+WebQoof,The Stage Media Liberia,0.46228504,EN-IFCN,EN-IFCN
+WebQoof,TheJournal.ie,0.58016217,EN-IFCN,EN-IFCN
+WebQoof,USA TODAY,0.6784971,EN-IFCN,EN-IFCN
+WebQoof,VERA Files,0.64488935,EN-IFCN,EN-IFCN
+WebQoof,Vishvas News,0.9132596,EN-IFCN,EN-IFCN
+WebQoof,WebQoof,0.99999994,EN-IFCN,EN-IFCN
+WebQoof,Wisconsin Watch,0.19966382,EN-IFCN,EN-IFCN
+WebQoof,annie lab,0.77032244,EN-IFCN,EN-IFCN
+WebQoof,Doğrula,0.76989686,EN-IFCN,TR-IFCN
+WebQoof,Doğruluk Payı,0.7187924,EN-IFCN,TR-IFCN
+WebQoof,Teyit,0.7802197,EN-IFCN,TR-IFCN
+WebQoof,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.71828234,EN-IFCN,TR-State
+WebQoof,Günün Yalanları,0.69212437,EN-IFCN,TR-nonIFCN
+WebQoof,Malumatfuruş,0.7412158,EN-IFCN,TR-nonIFCN
+WebQoof,Yalansavar,0.47658724,EN-IFCN,TR-nonIFCN
+Wisconsin Watch,AFP Fact Check,0.24135649,EN-IFCN,EN-IFCN
+Wisconsin Watch,AP News,0.3976214,EN-IFCN,EN-IFCN
+Wisconsin Watch,Africa Check,0.15622619,EN-IFCN,EN-IFCN
+Wisconsin Watch,Australian Associated Press,0.33028203,EN-IFCN,EN-IFCN
+Wisconsin Watch,BOOM,0.17892122,EN-IFCN,EN-IFCN
+Wisconsin Watch,Check Your Fact,0.4245684,EN-IFCN,EN-IFCN
+Wisconsin Watch,DFRAC_ORG,0.18069296,EN-IFCN,EN-IFCN
+Wisconsin Watch,DigitEye India | Fact Checkers,0.22284842,EN-IFCN,EN-IFCN
+Wisconsin Watch,Dubawa,0.18989035,EN-IFCN,EN-IFCN
+Wisconsin Watch,FACTLY,0.18922533,EN-IFCN,EN-IFCN
+Wisconsin Watch,FactCheck.org,0.58231485,EN-IFCN,EN-IFCN
+Wisconsin Watch,FactCheckNI,0.2890947,EN-IFCN,EN-IFCN
+Wisconsin Watch,FactCheckZW,0.1769714,EN-IFCN,EN-IFCN
+Wisconsin Watch,First Check,0.21103561,EN-IFCN,EN-IFCN
+Wisconsin Watch,Full Fact,0.32405102,EN-IFCN,EN-IFCN
+Wisconsin Watch,Grass Fact Check,0.46037856,EN-IFCN,EN-IFCN
+Wisconsin Watch,India Today,0.1926626,EN-IFCN,EN-IFCN
+Wisconsin Watch,Lead Stories,0.4627571,EN-IFCN,EN-IFCN
+Wisconsin Watch,MindaNews,0.17669056,EN-IFCN,EN-IFCN
+Wisconsin Watch,Myth Detector,0.34384143,EN-IFCN,EN-IFCN
+Wisconsin Watch,NewsMeter,0.19582547,EN-IFCN,EN-IFCN
+Wisconsin Watch,NewsMobile,0.19911402,EN-IFCN,EN-IFCN
+Wisconsin Watch,PA Fact Check,0.3144861,EN-IFCN,EN-IFCN
+Wisconsin Watch,PolitiFact,0.6537868,EN-IFCN,EN-IFCN
+Wisconsin Watch,PressOnePH,0.25642955,EN-IFCN,EN-IFCN
+Wisconsin Watch,RMIT ABC Fact Check,0.34883308,EN-IFCN,EN-IFCN
+Wisconsin Watch,Science Feedback,0.31575206,EN-IFCN,EN-IFCN
+Wisconsin Watch,Snopes,0.44091603,EN-IFCN,EN-IFCN
+Wisconsin Watch,THIP Media,0.20788078,EN-IFCN,EN-IFCN
+Wisconsin Watch,The Dispatch,0.55021393,EN-IFCN,EN-IFCN
+Wisconsin Watch,The Ferret,0.27539843,EN-IFCN,EN-IFCN
+Wisconsin Watch,The Stage Media Liberia,0.15771627,EN-IFCN,EN-IFCN
+Wisconsin Watch,TheJournal.ie,0.38720304,EN-IFCN,EN-IFCN
+Wisconsin Watch,USA TODAY,0.3933379,EN-IFCN,EN-IFCN
+Wisconsin Watch,VERA Files,0.23713113,EN-IFCN,EN-IFCN
+Wisconsin Watch,Vishvas News,0.20790768,EN-IFCN,EN-IFCN
+Wisconsin Watch,WebQoof,0.19966382,EN-IFCN,EN-IFCN
+Wisconsin Watch,Wisconsin Watch,1.0000002,EN-IFCN,EN-IFCN
+Wisconsin Watch,annie lab,0.23111379,EN-IFCN,EN-IFCN
+Wisconsin Watch,Doğrula,0.22091398,EN-IFCN,TR-IFCN
+Wisconsin Watch,Doğruluk Payı,0.2051427,EN-IFCN,TR-IFCN
+Wisconsin Watch,Teyit,0.19047353,EN-IFCN,TR-IFCN
+Wisconsin Watch,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.17220718,EN-IFCN,TR-State
+Wisconsin Watch,Günün Yalanları,0.22873947,EN-IFCN,TR-nonIFCN
+Wisconsin Watch,Malumatfuruş,0.17905949,EN-IFCN,TR-nonIFCN
+Wisconsin Watch,Yalansavar,0.23099265,EN-IFCN,TR-nonIFCN
+annie lab,AFP Fact Check,0.8728376,EN-IFCN,EN-IFCN
+annie lab,AP News,0.5996394,EN-IFCN,EN-IFCN
+annie lab,Africa Check,0.6084868,EN-IFCN,EN-IFCN
+annie lab,Australian Associated Press,0.7325612,EN-IFCN,EN-IFCN
+annie lab,BOOM,0.7531159,EN-IFCN,EN-IFCN
+annie lab,Check Your Fact,0.7441647,EN-IFCN,EN-IFCN
+annie lab,DFRAC_ORG,0.72172976,EN-IFCN,EN-IFCN
+annie lab,DigitEye India | Fact Checkers,0.6856979,EN-IFCN,EN-IFCN
+annie lab,Dubawa,0.67198384,EN-IFCN,EN-IFCN
+annie lab,FACTLY,0.7671327,EN-IFCN,EN-IFCN
+annie lab,FactCheck.org,0.5310219,EN-IFCN,EN-IFCN
+annie lab,FactCheckNI,0.2502633,EN-IFCN,EN-IFCN
+annie lab,FactCheckZW,0.5137366,EN-IFCN,EN-IFCN
+annie lab,First Check,0.47477105,EN-IFCN,EN-IFCN
+annie lab,Full Fact,0.6383134,EN-IFCN,EN-IFCN
+annie lab,Grass Fact Check,0.49352318,EN-IFCN,EN-IFCN
+annie lab,India Today,0.77756715,EN-IFCN,EN-IFCN
+annie lab,Lead Stories,0.67569816,EN-IFCN,EN-IFCN
+annie lab,MindaNews,0.6780076,EN-IFCN,EN-IFCN
+annie lab,Myth Detector,0.6903924,EN-IFCN,EN-IFCN
+annie lab,NewsMeter,0.692522,EN-IFCN,EN-IFCN
+annie lab,NewsMobile,0.77753484,EN-IFCN,EN-IFCN
+annie lab,PA Fact Check,0.5648874,EN-IFCN,EN-IFCN
+annie lab,PolitiFact,0.53084886,EN-IFCN,EN-IFCN
+annie lab,PressOnePH,0.7079092,EN-IFCN,EN-IFCN
+annie lab,RMIT ABC Fact Check,0.4584852,EN-IFCN,EN-IFCN
+annie lab,Science Feedback,0.55419993,EN-IFCN,EN-IFCN
+annie lab,Snopes,0.7348485,EN-IFCN,EN-IFCN
+annie lab,THIP Media,0.48381907,EN-IFCN,EN-IFCN
+annie lab,The Dispatch,0.66750836,EN-IFCN,EN-IFCN
+annie lab,The Ferret,0.38546565,EN-IFCN,EN-IFCN
+annie lab,The Stage Media Liberia,0.46825254,EN-IFCN,EN-IFCN
+annie lab,TheJournal.ie,0.58438826,EN-IFCN,EN-IFCN
+annie lab,USA TODAY,0.7576672,EN-IFCN,EN-IFCN
+annie lab,VERA Files,0.674732,EN-IFCN,EN-IFCN
+annie lab,Vishvas News,0.7288556,EN-IFCN,EN-IFCN
+annie lab,WebQoof,0.77032244,EN-IFCN,EN-IFCN
+annie lab,Wisconsin Watch,0.23111379,EN-IFCN,EN-IFCN
+annie lab,annie lab,0.99999976,EN-IFCN,EN-IFCN
+annie lab,Doğrula,0.774086,EN-IFCN,TR-IFCN
+annie lab,Doğruluk Payı,0.7489928,EN-IFCN,TR-IFCN
+annie lab,Teyit,0.7935138,EN-IFCN,TR-IFCN
+annie lab,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.7154921,EN-IFCN,TR-State
+annie lab,Günün Yalanları,0.6471993,EN-IFCN,TR-nonIFCN
+annie lab,Malumatfuruş,0.71026355,EN-IFCN,TR-nonIFCN
+annie lab,Yalansavar,0.55363345,EN-IFCN,TR-nonIFCN
+Doğrula,AFP Fact Check,0.880411,TR-IFCN,EN-IFCN
+Doğrula,AP News,0.6222043,TR-IFCN,EN-IFCN
+Doğrula,Africa Check,0.6521819,TR-IFCN,EN-IFCN
+Doğrula,Australian Associated Press,0.72859216,TR-IFCN,EN-IFCN
+Doğrula,BOOM,0.7363275,TR-IFCN,EN-IFCN
+Doğrula,Check Your Fact,0.7292768,TR-IFCN,EN-IFCN
+Doğrula,DFRAC_ORG,0.742996,TR-IFCN,EN-IFCN
+Doğrula,DigitEye India | Fact Checkers,0.67324495,TR-IFCN,EN-IFCN
+Doğrula,Dubawa,0.66446936,TR-IFCN,EN-IFCN
+Doğrula,FACTLY,0.7725042,TR-IFCN,EN-IFCN
+Doğrula,FactCheck.org,0.5975914,TR-IFCN,EN-IFCN
+Doğrula,FactCheckNI,0.32155675,TR-IFCN,EN-IFCN
+Doğrula,FactCheckZW,0.5542318,TR-IFCN,EN-IFCN
+Doğrula,First Check,0.46852183,TR-IFCN,EN-IFCN
+Doğrula,Full Fact,0.69206005,TR-IFCN,EN-IFCN
+Doğrula,Grass Fact Check,0.6284676,TR-IFCN,EN-IFCN
+Doğrula,India Today,0.785344,TR-IFCN,EN-IFCN
+Doğrula,Lead Stories,0.6343737,TR-IFCN,EN-IFCN
+Doğrula,MindaNews,0.61012685,TR-IFCN,EN-IFCN
+Doğrula,Myth Detector,0.8340155,TR-IFCN,EN-IFCN
+Doğrula,NewsMeter,0.674541,TR-IFCN,EN-IFCN
+Doğrula,NewsMobile,0.76759124,TR-IFCN,EN-IFCN
+Doğrula,PA Fact Check,0.65120137,TR-IFCN,EN-IFCN
+Doğrula,PolitiFact,0.59840256,TR-IFCN,EN-IFCN
+Doğrula,PressOnePH,0.6685072,TR-IFCN,EN-IFCN
+Doğrula,RMIT ABC Fact Check,0.49447298,TR-IFCN,EN-IFCN
+Doğrula,Science Feedback,0.58570886,TR-IFCN,EN-IFCN
+Doğrula,Snopes,0.767164,TR-IFCN,EN-IFCN
+Doğrula,THIP Media,0.4335875,TR-IFCN,EN-IFCN
+Doğrula,The Dispatch,0.70056975,TR-IFCN,EN-IFCN
+Doğrula,The Ferret,0.48206824,TR-IFCN,EN-IFCN
+Doğrula,The Stage Media Liberia,0.49537864,TR-IFCN,EN-IFCN
+Doğrula,TheJournal.ie,0.64727044,TR-IFCN,EN-IFCN
+Doğrula,USA TODAY,0.7718171,TR-IFCN,EN-IFCN
+Doğrula,VERA Files,0.6723752,TR-IFCN,EN-IFCN
+Doğrula,Vishvas News,0.6914388,TR-IFCN,EN-IFCN
+Doğrula,WebQoof,0.76989686,TR-IFCN,EN-IFCN
+Doğrula,Wisconsin Watch,0.22091398,TR-IFCN,EN-IFCN
+Doğrula,annie lab,0.774086,TR-IFCN,EN-IFCN
+Doğrula,Doğrula,1.0000002,TR-IFCN,TR-IFCN
+Doğrula,Doğruluk Payı,0.8986595,TR-IFCN,TR-IFCN
+Doğrula,Teyit,0.97682273,TR-IFCN,TR-IFCN
+Doğrula,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.8522947,TR-IFCN,TR-State
+Doğrula,Günün Yalanları,0.85619515,TR-IFCN,TR-nonIFCN
+Doğrula,Malumatfuruş,0.9346446,TR-IFCN,TR-nonIFCN
+Doğrula,Yalansavar,0.7217151,TR-IFCN,TR-nonIFCN
+Doğruluk Payı,AFP Fact Check,0.86160105,TR-IFCN,EN-IFCN
+Doğruluk Payı,AP News,0.5468817,TR-IFCN,EN-IFCN
+Doğruluk Payı,Africa Check,0.62278295,TR-IFCN,EN-IFCN
+Doğruluk Payı,Australian Associated Press,0.7065569,TR-IFCN,EN-IFCN
+Doğruluk Payı,BOOM,0.6822624,TR-IFCN,EN-IFCN
+Doğruluk Payı,Check Your Fact,0.70134366,TR-IFCN,EN-IFCN
+Doğruluk Payı,DFRAC_ORG,0.7026275,TR-IFCN,EN-IFCN
+Doğruluk Payı,DigitEye India | Fact Checkers,0.64169276,TR-IFCN,EN-IFCN
+Doğruluk Payı,Dubawa,0.62149966,TR-IFCN,EN-IFCN
+Doğruluk Payı,FACTLY,0.7356357,TR-IFCN,EN-IFCN
+Doğruluk Payı,FactCheck.org,0.53257096,TR-IFCN,EN-IFCN
+Doğruluk Payı,FactCheckNI,0.33175904,TR-IFCN,EN-IFCN
+Doğruluk Payı,FactCheckZW,0.52483875,TR-IFCN,EN-IFCN
+Doğruluk Payı,First Check,0.4370042,TR-IFCN,EN-IFCN
+Doğruluk Payı,Full Fact,0.67360306,TR-IFCN,EN-IFCN
+Doğruluk Payı,Grass Fact Check,0.56498384,TR-IFCN,EN-IFCN
+Doğruluk Payı,India Today,0.71831965,TR-IFCN,EN-IFCN
+Doğruluk Payı,Lead Stories,0.61635864,TR-IFCN,EN-IFCN
+Doğruluk Payı,MindaNews,0.57026654,TR-IFCN,EN-IFCN
+Doğruluk Payı,Myth Detector,0.7884063,TR-IFCN,EN-IFCN
+Doğruluk Payı,NewsMeter,0.6367537,TR-IFCN,EN-IFCN
+Doğruluk Payı,NewsMobile,0.7255863,TR-IFCN,EN-IFCN
+Doğruluk Payı,PA Fact Check,0.61802125,TR-IFCN,EN-IFCN
+Doğruluk Payı,PolitiFact,0.51655716,TR-IFCN,EN-IFCN
+Doğruluk Payı,PressOnePH,0.6182742,TR-IFCN,EN-IFCN
+Doğruluk Payı,RMIT ABC Fact Check,0.43879816,TR-IFCN,EN-IFCN
+Doğruluk Payı,Science Feedback,0.56658435,TR-IFCN,EN-IFCN
+Doğruluk Payı,Snopes,0.74474955,TR-IFCN,EN-IFCN
+Doğruluk Payı,THIP Media,0.46812665,TR-IFCN,EN-IFCN
+Doğruluk Payı,The Dispatch,0.6624601,TR-IFCN,EN-IFCN
+Doğruluk Payı,The Ferret,0.44768798,TR-IFCN,EN-IFCN
+Doğruluk Payı,The Stage Media Liberia,0.4480484,TR-IFCN,EN-IFCN
+Doğruluk Payı,TheJournal.ie,0.6123489,TR-IFCN,EN-IFCN
+Doğruluk Payı,USA TODAY,0.77908266,TR-IFCN,EN-IFCN
+Doğruluk Payı,VERA Files,0.61159277,TR-IFCN,EN-IFCN
+Doğruluk Payı,Vishvas News,0.6578476,TR-IFCN,EN-IFCN
+Doğruluk Payı,WebQoof,0.7187924,TR-IFCN,EN-IFCN
+Doğruluk Payı,Wisconsin Watch,0.2051427,TR-IFCN,EN-IFCN
+Doğruluk Payı,annie lab,0.7489928,TR-IFCN,EN-IFCN
+Doğruluk Payı,Doğrula,0.8986595,TR-IFCN,TR-IFCN
+Doğruluk Payı,Doğruluk Payı,1.0000001,TR-IFCN,TR-IFCN
+Doğruluk Payı,Teyit,0.8970494,TR-IFCN,TR-IFCN
+Doğruluk Payı,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.74718946,TR-IFCN,TR-State
+Doğruluk Payı,Günün Yalanları,0.7233683,TR-IFCN,TR-nonIFCN
+Doğruluk Payı,Malumatfuruş,0.80881304,TR-IFCN,TR-nonIFCN
+Doğruluk Payı,Yalansavar,0.622608,TR-IFCN,TR-nonIFCN
+Teyit,AFP Fact Check,0.881485,TR-IFCN,EN-IFCN
+Teyit,AP News,0.59080595,TR-IFCN,EN-IFCN
+Teyit,Africa Check,0.63554716,TR-IFCN,EN-IFCN
+Teyit,Australian Associated Press,0.70455,TR-IFCN,EN-IFCN
+Teyit,BOOM,0.75701934,TR-IFCN,EN-IFCN
+Teyit,Check Your Fact,0.72407734,TR-IFCN,EN-IFCN
+Teyit,DFRAC_ORG,0.7330036,TR-IFCN,EN-IFCN
+Teyit,DigitEye India | Fact Checkers,0.673244,TR-IFCN,EN-IFCN
+Teyit,Dubawa,0.6563659,TR-IFCN,EN-IFCN
+Teyit,FACTLY,0.79249346,TR-IFCN,EN-IFCN
+Teyit,FactCheck.org,0.55155575,TR-IFCN,EN-IFCN
+Teyit,FactCheckNI,0.2859942,TR-IFCN,EN-IFCN
+Teyit,FactCheckZW,0.52721626,TR-IFCN,EN-IFCN
+Teyit,First Check,0.43850183,TR-IFCN,EN-IFCN
+Teyit,Full Fact,0.6686483,TR-IFCN,EN-IFCN
+Teyit,Grass Fact Check,0.58173585,TR-IFCN,EN-IFCN
+Teyit,India Today,0.7913215,TR-IFCN,EN-IFCN
+Teyit,Lead Stories,0.6342112,TR-IFCN,EN-IFCN
+Teyit,MindaNews,0.6205525,TR-IFCN,EN-IFCN
+Teyit,Myth Detector,0.8233379,TR-IFCN,EN-IFCN
+Teyit,NewsMeter,0.6821666,TR-IFCN,EN-IFCN
+Teyit,NewsMobile,0.7765836,TR-IFCN,EN-IFCN
+Teyit,PA Fact Check,0.6206806,TR-IFCN,EN-IFCN
+Teyit,PolitiFact,0.5568992,TR-IFCN,EN-IFCN
+Teyit,PressOnePH,0.6623699,TR-IFCN,EN-IFCN
+Teyit,RMIT ABC Fact Check,0.4407348,TR-IFCN,EN-IFCN
+Teyit,Science Feedback,0.55458987,TR-IFCN,EN-IFCN
+Teyit,Snopes,0.7501732,TR-IFCN,EN-IFCN
+Teyit,THIP Media,0.41836715,TR-IFCN,EN-IFCN
+Teyit,The Dispatch,0.66827714,TR-IFCN,EN-IFCN
+Teyit,The Ferret,0.43947536,TR-IFCN,EN-IFCN
+Teyit,The Stage Media Liberia,0.47874954,TR-IFCN,EN-IFCN
+Teyit,TheJournal.ie,0.6177686,TR-IFCN,EN-IFCN
+Teyit,USA TODAY,0.766981,TR-IFCN,EN-IFCN
+Teyit,VERA Files,0.66619194,TR-IFCN,EN-IFCN
+Teyit,Vishvas News,0.7044066,TR-IFCN,EN-IFCN
+Teyit,WebQoof,0.7802197,TR-IFCN,EN-IFCN
+Teyit,Wisconsin Watch,0.19047353,TR-IFCN,EN-IFCN
+Teyit,annie lab,0.7935138,TR-IFCN,EN-IFCN
+Teyit,Doğrula,0.97682273,TR-IFCN,TR-IFCN
+Teyit,Doğruluk Payı,0.8970494,TR-IFCN,TR-IFCN
+Teyit,Teyit,1.0,TR-IFCN,TR-IFCN
+Teyit,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.8600291,TR-IFCN,TR-State
+Teyit,Günün Yalanları,0.85101795,TR-IFCN,TR-nonIFCN
+Teyit,Malumatfuruş,0.922247,TR-IFCN,TR-nonIFCN
+Teyit,Yalansavar,0.6618985,TR-IFCN,TR-nonIFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,AFP Fact Check,0.77923536,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,AP News,0.5441536,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Africa Check,0.5967859,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Australian Associated Press,0.6850761,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,BOOM,0.6742227,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Check Your Fact,0.70077884,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,DFRAC_ORG,0.70439446,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,DigitEye India | Fact Checkers,0.6200257,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Dubawa,0.6430283,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,FACTLY,0.7070326,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,FactCheck.org,0.5142151,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,FactCheckNI,0.35421574,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,FactCheckZW,0.51986,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,First Check,0.36711735,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Full Fact,0.65719706,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Grass Fact Check,0.5270981,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,India Today,0.74020857,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Lead Stories,0.58660764,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,MindaNews,0.6091008,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Myth Detector,0.7209981,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,NewsMeter,0.6288418,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,NewsMobile,0.70038986,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,PA Fact Check,0.600363,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,PolitiFact,0.5317152,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,PressOnePH,0.6182772,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,RMIT ABC Fact Check,0.4454571,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Science Feedback,0.44918138,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Snopes,0.65666986,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,THIP Media,0.34713542,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,The Dispatch,0.6352049,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,The Ferret,0.44533825,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,The Stage Media Liberia,0.5309422,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,TheJournal.ie,0.63311744,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,USA TODAY,0.6712401,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,VERA Files,0.6141191,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Vishvas News,0.6359766,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,WebQoof,0.71828234,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Wisconsin Watch,0.17220718,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,annie lab,0.7154921,TR-State,EN-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Doğrula,0.8522947,TR-State,TR-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Doğruluk Payı,0.74718946,TR-State,TR-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Teyit,0.8600291,TR-State,TR-IFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,1.0000002,TR-State,TR-State
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Günün Yalanları,0.86538744,TR-State,TR-nonIFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Malumatfuruş,0.84414726,TR-State,TR-nonIFCN
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,Yalansavar,0.562542,TR-State,TR-nonIFCN
+Günün Yalanları,AFP Fact Check,0.7538986,TR-nonIFCN,EN-IFCN
+Günün Yalanları,AP News,0.56084764,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Africa Check,0.6419795,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Australian Associated Press,0.64006495,TR-nonIFCN,EN-IFCN
+Günün Yalanları,BOOM,0.6463747,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Check Your Fact,0.65600836,TR-nonIFCN,EN-IFCN
+Günün Yalanları,DFRAC_ORG,0.68757594,TR-nonIFCN,EN-IFCN
+Günün Yalanları,DigitEye India | Fact Checkers,0.6191754,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Dubawa,0.67041624,TR-nonIFCN,EN-IFCN
+Günün Yalanları,FACTLY,0.65936875,TR-nonIFCN,EN-IFCN
+Günün Yalanları,FactCheck.org,0.5886491,TR-nonIFCN,EN-IFCN
+Günün Yalanları,FactCheckNI,0.3476389,TR-nonIFCN,EN-IFCN
+Günün Yalanları,FactCheckZW,0.58169144,TR-nonIFCN,EN-IFCN
+Günün Yalanları,First Check,0.38793778,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Full Fact,0.62331516,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Grass Fact Check,0.6486336,TR-nonIFCN,EN-IFCN
+Günün Yalanları,India Today,0.7013654,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Lead Stories,0.5783142,TR-nonIFCN,EN-IFCN
+Günün Yalanları,MindaNews,0.6791591,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Myth Detector,0.76608557,TR-nonIFCN,EN-IFCN
+Günün Yalanları,NewsMeter,0.61494243,TR-nonIFCN,EN-IFCN
+Günün Yalanları,NewsMobile,0.6735173,TR-nonIFCN,EN-IFCN
+Günün Yalanları,PA Fact Check,0.6107186,TR-nonIFCN,EN-IFCN
+Günün Yalanları,PolitiFact,0.5942706,TR-nonIFCN,EN-IFCN
+Günün Yalanları,PressOnePH,0.6875674,TR-nonIFCN,EN-IFCN
+Günün Yalanları,RMIT ABC Fact Check,0.508877,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Science Feedback,0.44135225,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Snopes,0.66193193,TR-nonIFCN,EN-IFCN
+Günün Yalanları,THIP Media,0.37003034,TR-nonIFCN,EN-IFCN
+Günün Yalanları,The Dispatch,0.65361416,TR-nonIFCN,EN-IFCN
+Günün Yalanları,The Ferret,0.4787587,TR-nonIFCN,EN-IFCN
+Günün Yalanları,The Stage Media Liberia,0.5437753,TR-nonIFCN,EN-IFCN
+Günün Yalanları,TheJournal.ie,0.62658966,TR-nonIFCN,EN-IFCN
+Günün Yalanları,USA TODAY,0.64609396,TR-nonIFCN,EN-IFCN
+Günün Yalanları,VERA Files,0.702385,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Vishvas News,0.6416452,TR-nonIFCN,EN-IFCN
+Günün Yalanları,WebQoof,0.69212437,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Wisconsin Watch,0.22873947,TR-nonIFCN,EN-IFCN
+Günün Yalanları,annie lab,0.6471993,TR-nonIFCN,EN-IFCN
+Günün Yalanları,Doğrula,0.85619515,TR-nonIFCN,TR-IFCN
+Günün Yalanları,Doğruluk Payı,0.7233683,TR-nonIFCN,TR-IFCN
+Günün Yalanları,Teyit,0.85101795,TR-nonIFCN,TR-IFCN
+Günün Yalanları,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.86538744,TR-nonIFCN,TR-State
+Günün Yalanları,Günün Yalanları,1.0,TR-nonIFCN,TR-nonIFCN
+Günün Yalanları,Malumatfuruş,0.89426446,TR-nonIFCN,TR-nonIFCN
+Günün Yalanları,Yalansavar,0.60568464,TR-nonIFCN,TR-nonIFCN
+Malumatfuruş,AFP Fact Check,0.822821,TR-nonIFCN,EN-IFCN
+Malumatfuruş,AP News,0.5557981,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Africa Check,0.6258917,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Australian Associated Press,0.67238057,TR-nonIFCN,EN-IFCN
+Malumatfuruş,BOOM,0.70692194,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Check Your Fact,0.6564326,TR-nonIFCN,EN-IFCN
+Malumatfuruş,DFRAC_ORG,0.7109253,TR-nonIFCN,EN-IFCN
+Malumatfuruş,DigitEye India | Fact Checkers,0.64680135,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Dubawa,0.632863,TR-nonIFCN,EN-IFCN
+Malumatfuruş,FACTLY,0.7361777,TR-nonIFCN,EN-IFCN
+Malumatfuruş,FactCheck.org,0.54741585,TR-nonIFCN,EN-IFCN
+Malumatfuruş,FactCheckNI,0.29911378,TR-nonIFCN,EN-IFCN
+Malumatfuruş,FactCheckZW,0.54485613,TR-nonIFCN,EN-IFCN
+Malumatfuruş,First Check,0.4357621,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Full Fact,0.62552625,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Grass Fact Check,0.606405,TR-nonIFCN,EN-IFCN
+Malumatfuruş,India Today,0.7499563,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Lead Stories,0.5735407,TR-nonIFCN,EN-IFCN
+Malumatfuruş,MindaNews,0.6076826,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Myth Detector,0.79095757,TR-nonIFCN,EN-IFCN
+Malumatfuruş,NewsMeter,0.6503207,TR-nonIFCN,EN-IFCN
+Malumatfuruş,NewsMobile,0.72910404,TR-nonIFCN,EN-IFCN
+Malumatfuruş,PA Fact Check,0.60744476,TR-nonIFCN,EN-IFCN
+Malumatfuruş,PolitiFact,0.5577913,TR-nonIFCN,EN-IFCN
+Malumatfuruş,PressOnePH,0.6606885,TR-nonIFCN,EN-IFCN
+Malumatfuruş,RMIT ABC Fact Check,0.4717166,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Science Feedback,0.49713123,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Snopes,0.73607814,TR-nonIFCN,EN-IFCN
+Malumatfuruş,THIP Media,0.37869692,TR-nonIFCN,EN-IFCN
+Malumatfuruş,The Dispatch,0.62848663,TR-nonIFCN,EN-IFCN
+Malumatfuruş,The Ferret,0.45260507,TR-nonIFCN,EN-IFCN
+Malumatfuruş,The Stage Media Liberia,0.4726023,TR-nonIFCN,EN-IFCN
+Malumatfuruş,TheJournal.ie,0.6114758,TR-nonIFCN,EN-IFCN
+Malumatfuruş,USA TODAY,0.70617557,TR-nonIFCN,EN-IFCN
+Malumatfuruş,VERA Files,0.6593617,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Vishvas News,0.6513554,TR-nonIFCN,EN-IFCN
+Malumatfuruş,WebQoof,0.7412158,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Wisconsin Watch,0.17905949,TR-nonIFCN,EN-IFCN
+Malumatfuruş,annie lab,0.71026355,TR-nonIFCN,EN-IFCN
+Malumatfuruş,Doğrula,0.9346446,TR-nonIFCN,TR-IFCN
+Malumatfuruş,Doğruluk Payı,0.80881304,TR-nonIFCN,TR-IFCN
+Malumatfuruş,Teyit,0.922247,TR-nonIFCN,TR-IFCN
+Malumatfuruş,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.84414726,TR-nonIFCN,TR-State
+Malumatfuruş,Günün Yalanları,0.89426446,TR-nonIFCN,TR-nonIFCN
+Malumatfuruş,Malumatfuruş,1.0000002,TR-nonIFCN,TR-nonIFCN
+Malumatfuruş,Yalansavar,0.76354766,TR-nonIFCN,TR-nonIFCN
+Yalansavar,AFP Fact Check,0.6117752,TR-nonIFCN,EN-IFCN
+Yalansavar,AP News,0.58675855,TR-nonIFCN,EN-IFCN
+Yalansavar,Africa Check,0.49243194,TR-nonIFCN,EN-IFCN
+Yalansavar,Australian Associated Press,0.65426147,TR-nonIFCN,EN-IFCN
+Yalansavar,BOOM,0.4218135,TR-nonIFCN,EN-IFCN
+Yalansavar,Check Your Fact,0.48519975,TR-nonIFCN,EN-IFCN
+Yalansavar,DFRAC_ORG,0.44833732,TR-nonIFCN,EN-IFCN
+Yalansavar,DigitEye India | Fact Checkers,0.4289607,TR-nonIFCN,EN-IFCN
+Yalansavar,Dubawa,0.45275903,TR-nonIFCN,EN-IFCN
+Yalansavar,FACTLY,0.46305516,TR-nonIFCN,EN-IFCN
+Yalansavar,FactCheck.org,0.5674242,TR-nonIFCN,EN-IFCN
+Yalansavar,FactCheckNI,0.2906392,TR-nonIFCN,EN-IFCN
+Yalansavar,FactCheckZW,0.44659787,TR-nonIFCN,EN-IFCN
+Yalansavar,First Check,0.6144185,TR-nonIFCN,EN-IFCN
+Yalansavar,Full Fact,0.57729185,TR-nonIFCN,EN-IFCN
+Yalansavar,Grass Fact Check,0.5222635,TR-nonIFCN,EN-IFCN
+Yalansavar,India Today,0.48723456,TR-nonIFCN,EN-IFCN
+Yalansavar,Lead Stories,0.48233426,TR-nonIFCN,EN-IFCN
+Yalansavar,MindaNews,0.39847493,TR-nonIFCN,EN-IFCN
+Yalansavar,Myth Detector,0.61854804,TR-nonIFCN,EN-IFCN
+Yalansavar,NewsMeter,0.4208047,TR-nonIFCN,EN-IFCN
+Yalansavar,NewsMobile,0.46969396,TR-nonIFCN,EN-IFCN
+Yalansavar,PA Fact Check,0.4981708,TR-nonIFCN,EN-IFCN
+Yalansavar,PolitiFact,0.5277486,TR-nonIFCN,EN-IFCN
+Yalansavar,PressOnePH,0.47099507,TR-nonIFCN,EN-IFCN
+Yalansavar,RMIT ABC Fact Check,0.5569695,TR-nonIFCN,EN-IFCN
+Yalansavar,Science Feedback,0.6824418,TR-nonIFCN,EN-IFCN
+Yalansavar,Snopes,0.6676822,TR-nonIFCN,EN-IFCN
+Yalansavar,THIP Media,0.51185805,TR-nonIFCN,EN-IFCN
+Yalansavar,The Dispatch,0.566323,TR-nonIFCN,EN-IFCN
+Yalansavar,The Ferret,0.44326073,TR-nonIFCN,EN-IFCN
+Yalansavar,The Stage Media Liberia,0.32190293,TR-nonIFCN,EN-IFCN
+Yalansavar,TheJournal.ie,0.5917174,TR-nonIFCN,EN-IFCN
+Yalansavar,USA TODAY,0.625657,TR-nonIFCN,EN-IFCN
+Yalansavar,VERA Files,0.5048082,TR-nonIFCN,EN-IFCN
+Yalansavar,Vishvas News,0.46476787,TR-nonIFCN,EN-IFCN
+Yalansavar,WebQoof,0.47658724,TR-nonIFCN,EN-IFCN
+Yalansavar,Wisconsin Watch,0.23099265,TR-nonIFCN,EN-IFCN
+Yalansavar,annie lab,0.55363345,TR-nonIFCN,EN-IFCN
+Yalansavar,Doğrula,0.7217151,TR-nonIFCN,TR-IFCN
+Yalansavar,Doğruluk Payı,0.622608,TR-nonIFCN,TR-IFCN
+Yalansavar,Teyit,0.6618985,TR-nonIFCN,TR-IFCN
+Yalansavar,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.562542,TR-nonIFCN,TR-State
+Yalansavar,Günün Yalanları,0.60568464,TR-nonIFCN,TR-nonIFCN
+Yalansavar,Malumatfuruş,0.76354766,TR-nonIFCN,TR-nonIFCN
+Yalansavar,Yalansavar,1.0,TR-nonIFCN,TR-nonIFCN

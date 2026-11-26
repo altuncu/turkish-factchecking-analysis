@@ -1,0 +1,3 @@
+scope,metric,test,statistic,df,p_value,effect_size,effect_name,n
+all,lag_days,Kruskal-Wallis,56.04770096403147,2,6.751439402102007e-13,0.0297967575566355,epsilon_squared,1882
+episode,lag_days,Kruskal-Wallis,7.775081948855828,2,0.0204956835319024,0.0092450439344302,epsilon_squared,842

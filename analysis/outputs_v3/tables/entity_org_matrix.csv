@@ -1,0 +1,205 @@
+organisation,entity_key,share_docs,entity
+Doğrula,abd,0.1250822909809085,ABD
+Doğrula,almanya,0.0375246872942725,Almanya
+Doğrula,amerika birleşik devletleri,0.0197498354180381,Amerika Birleşik Devletleri
+Doğrula,ankara,0.0506912442396313,Ankara
+Doğrula,avrupa,0.0487162606978275,Avrupa
+Doğrula,chp,0.0480579328505595,CHP
+Doğrula,cumhuriyet,0.0401579986833443,Cumhuriyet
+Doğrula,dünya,0.0717577353522053,Dünya
+Doğrula,facebook,0.1026991441737985,Facebook
+Doğrula,filistin,0.0355497037524687,Filistin
+Doğrula,fransa,0.0467412771560237,Fransa
+Doğrula,gazze,0.0342330480579328,Gazze
+Doğrula,google,0.1612903225806451,Google
+Doğrula,hamas,0.0197498354180381,Hamas
+Doğrula,hürriyet,0.010533245556287,Hürriyet
+Doğrula,ingiltere,0.0355497037524687,İngiltere
+Doğrula,iran,0.0362080315997366,İran
+Doğrula,israil,0.0625411454904542,İsrail
+Doğrula,istanbul,0.0954575378538512,İstanbul
+Doğrula,mustafa kemal atatürk,0.0447662936142198,Mustafa Kemal Atatürk
+Doğrula,recep tayyip erdoğan,0.0789993416721527,Recep Tayyip Erdoğan
+Doğrula,reuters,0.0618828176431863,Reuters
+Doğrula,rusya,0.0585911784068466,Rusya
+Doğrula,suriye,0.032258064516129,Suriye
+Doğrula,tiktok,0.0618828176431863,TikTok
+Doğrula,twitter,0.3436471362738644,Twitter
+Doğrula,türkiye,0.2633311389071758,Türkiye
+Doğrula,youtube,0.1895984200131665,YouTube
+Doğrula,çin,0.043449637919684,Çin
+Doğrula,ınstagram,0.1007241606319947,Instagram
+Doğruluk Payı,abd,0.2072043353522473,ABD
+Doğruluk Payı,almanya,0.0481351609818297,Almanya
+Doğruluk Payı,amerika birleşik devletleri,0.0239081925406439,Amerika Birleşik Devletleri
+Doğruluk Payı,ankara,0.0388906598661141,Ankara
+Doğruluk Payı,avrupa,0.0752311125278928,Avrupa
+Doğruluk Payı,chp,0.0500478163850812,CHP
+Doğruluk Payı,cumhuriyet,0.0376155562639464,Cumhuriyet
+Doğruluk Payı,dünya,0.0940388906598661,Dünya
+Doğruluk Payı,facebook,0.1906279885240676,Facebook
+Doğruluk Payı,filistin,0.0344277972585272,Filistin
+Doğruluk Payı,fransa,0.0401657634682817,Fransa
+Doğruluk Payı,gazze,0.0408033152693656,Gazze
+Doğruluk Payı,google,0.1198597386037615,Google
+Doğruluk Payı,hamas,0.0366592285623206,Hamas
+Doğruluk Payı,hürriyet,0.0098820529167994,Hürriyet
+Doğruluk Payı,ingiltere,0.0522792476888747,İngiltere
+Doğruluk Payı,iran,0.0452661778769525,İran
+Doğruluk Payı,israil,0.0946764424609499,İsrail
+Doğruluk Payı,istanbul,0.0921262352566146,İstanbul
+Doğruluk Payı,mustafa kemal atatürk,0.035384124960153,Mustafa Kemal Atatürk
+Doğruluk Payı,recep tayyip erdoğan,0.0541919030921262,Recep Tayyip Erdoğan
+Doğruluk Payı,reuters,0.0911699075549888,Reuters
+Doğruluk Payı,rusya,0.0752311125278928,Rusya
+Doğruluk Payı,suriye,0.0369780044628626,Suriye
+Doğruluk Payı,tiktok,0.070768249920306,TikTok
+Doğruluk Payı,twitter,0.4156837743066624,Twitter
+Doğruluk Payı,türkiye,0.3009244501115715,Türkiye
+Doğruluk Payı,youtube,0.1925406439273191,YouTube
+Doğruluk Payı,çin,0.0513229199872489,Çin
+Doğruluk Payı,ınstagram,0.326426522154925,Instagram
+Günün Yalanları,abd,0.0575692963752665,ABD
+Günün Yalanları,almanya,0.0223880597014925,Almanya
+Günün Yalanları,amerika birleşik devletleri,0.0031982942430703,Amerika Birleşik Devletleri
+Günün Yalanları,ankara,0.0756929637526652,Ankara
+Günün Yalanları,avrupa,0.0255863539445629,Avrupa
+Günün Yalanları,chp,0.1215351812366737,CHP
+Günün Yalanları,cumhuriyet,0.1833688699360341,Cumhuriyet
+Günün Yalanları,dünya,0.0191897654584221,Dünya
+Günün Yalanları,facebook,0.0106609808102345,Facebook
+Günün Yalanları,filistin,0.0042643923240938,Filistin
+Günün Yalanları,fransa,0.0138592750533049,Fransa
+Günün Yalanları,gazze,0.0053304904051172,Gazze
+Günün Yalanları,google,0.0010660980810234,Google
+Günün Yalanları,hamas,0.0021321961620469,Hamas
+Günün Yalanları,hürriyet,0.0415778251599147,Hürriyet
+Günün Yalanları,ingiltere,0.0127931769722814,İngiltere
+Günün Yalanları,iran,0.0085287846481876,İran
+Günün Yalanları,israil,0.0127931769722814,İsrail
+Günün Yalanları,istanbul,0.1279317697228145,İstanbul
+Günün Yalanları,mustafa kemal atatürk,0.0245202558635394,Mustafa Kemal Atatürk
+Günün Yalanları,recep tayyip erdoğan,0.150319829424307,Recep Tayyip Erdoğan
+Günün Yalanları,reuters,0.0106609808102345,Reuters
+Günün Yalanları,rusya,0.0202558635394456,Rusya
+Günün Yalanları,suriye,0.0650319829424307,Suriye
+Günün Yalanları,tiktok,0.0021321961620469,TikTok
+Günün Yalanları,twitter,0.1663113006396588,Twitter
+Günün Yalanları,türkiye,0.2931769722814499,Türkiye
+Günün Yalanları,youtube,0.0127931769722814,YouTube
+Günün Yalanları,çin,0.0074626865671641,Çin
+Günün Yalanları,ınstagram,0.0031982942430703,Instagram
+Malumatfuruş,abd,0.2017502365184484,ABD
+Malumatfuruş,almanya,0.0522705771050141,Almanya
+Malumatfuruş,amerika birleşik devletleri,0.0276726584673604,Amerika Birleşik Devletleri
+Malumatfuruş,ankara,0.1232261116367076,Ankara
+Malumatfuruş,avrupa,0.0794701986754966,Avrupa
+Malumatfuruş,chp,0.0638599810785241,CHP
+Malumatfuruş,cumhuriyet,0.108561967833491,Cumhuriyet
+Malumatfuruş,dünya,0.1435666982024598,Dünya
+Malumatfuruş,facebook,0.0421002838221381,Facebook
+Malumatfuruş,filistin,0.0331125827814569,Filistin
+Malumatfuruş,fransa,0.0522705771050141,Fransa
+Malumatfuruş,gazze,0.0248344370860927,Gazze
+Malumatfuruş,google,0.0397350993377483,Google
+Malumatfuruş,hamas,0.0172658467360454,Hamas
+Malumatfuruş,hürriyet,0.0849101229895931,Hürriyet
+Malumatfuruş,ingiltere,0.065279091769158,İngiltere
+Malumatfuruş,iran,0.0411542100283822,İran
+Malumatfuruş,israil,0.053689687795648,İsrail
+Malumatfuruş,istanbul,0.1974929044465468,İstanbul
+Malumatfuruş,mustafa kemal atatürk,0.1177861873226111,Mustafa Kemal Atatürk
+Malumatfuruş,recep tayyip erdoğan,0.086329233680227,Recep Tayyip Erdoğan
+Malumatfuruş,reuters,0.0286187322611163,Reuters
+Malumatfuruş,rusya,0.0666982024597918,Rusya
+Malumatfuruş,suriye,0.0411542100283822,Suriye
+Malumatfuruş,tiktok,0.0295648060548722,TikTok
+Malumatfuruş,twitter,0.1218070009460737,Twitter
+Malumatfuruş,türkiye,0.336802270577105,Türkiye
+Malumatfuruş,youtube,0.0934247871333964,YouTube
+Malumatfuruş,çin,0.0565279091769158,Çin
+Malumatfuruş,ınstagram,0.043282876064333,Instagram
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,abd,0.0381981981981982,ABD
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,almanya,0.0075675675675675,Almanya
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,amerika birleşik devletleri,0.0021621621621621,Amerika Birleşik Devletleri
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,ankara,0.0126126126126126,Ankara
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,avrupa,0.0176576576576576,Avrupa
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,chp,0.0263063063063063,CHP
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,cumhuriyet,0.0172972972972972,Cumhuriyet
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,dünya,0.0129729729729729,Dünya
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,filistin,0.0965765765765765,Filistin
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,fransa,0.0061261261261261,Fransa
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,gazze,0.1542342342342342,Gazze
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,google,0.0021621621621621,Google
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,hamas,0.1754954954954955,Hamas
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,hürriyet,0.0003603603603603,Hürriyet
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,ingiltere,0.0086486486486486,İngiltere
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,iran,0.0209009009009009,İran
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,israil,0.2951351351351351,İsrail
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,istanbul,0.0396396396396396,İstanbul
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,mustafa kemal atatürk,0.0072072072072072,Mustafa Kemal Atatürk
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,recep tayyip erdoğan,0.0554954954954955,Recep Tayyip Erdoğan
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,reuters,0.0003603603603603,Reuters
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,rusya,0.0036036036036036,Rusya
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,suriye,0.0356756756756756,Suriye
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,twitter,0.0007207207207207,Twitter
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,türkiye,0.152072072072072,Türkiye
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,youtube,0.0032432432432432,YouTube
+T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,çin,0.0028828828828828,Çin
+Teyit,abd,0.1843934654153632,ABD
+Teyit,almanya,0.0436218282933611,Almanya
+Teyit,amerika birleşik devletleri,0.0728189085853319,Amerika Birleşik Devletleri
+Teyit,ankara,0.0608272506082725,Ankara
+Teyit,avrupa,0.0611748348974626,Avrupa
+Teyit,chp,0.0549183176920403,CHP
+Teyit,cumhuriyet,0.0472714633298574,Cumhuriyet
+Teyit,dünya,0.0656934306569343,Dünya
+Teyit,facebook,0.181091414668057,Facebook
+Teyit,filistin,0.029892248870351,Filistin
+Teyit,fransa,0.0465762947514772,Fransa
+Teyit,gazze,0.027285366701425,Gazze
+Teyit,google,0.1605839416058394,Google
+Teyit,hamas,0.0187695516162669,Hamas
+Teyit,hürriyet,0.0342370524852276,Hürriyet
+Teyit,ingiltere,0.0274591588460201,İngiltere
+Teyit,iran,0.0451859575947167,İran
+Teyit,israil,0.0830726451164407,İsrail
+Teyit,istanbul,0.1141814389989572,İstanbul
+Teyit,mustafa kemal atatürk,0.0364963503649635,Mustafa Kemal Atatürk
+Teyit,recep tayyip erdoğan,0.0752519986096628,Recep Tayyip Erdoğan
+Teyit,reuters,0.0363225582203684,Reuters
+Teyit,rusya,0.0583941605839416,Rusya
+Teyit,suriye,0.0528328119568995,Suriye
+Teyit,tiktok,0.0684741049704553,TikTok
+Teyit,twitter,0.235140771637122,Twitter
+Teyit,türkiye,0.3095238095238095,Türkiye
+Teyit,youtube,0.1904761904761904,YouTube
+Teyit,çin,0.0641293013555787,Çin
+Teyit,ınstagram,0.1148766075773375,Instagram
+Yalansavar,abd,0.2421052631578947,ABD
+Yalansavar,almanya,0.0684210526315789,Almanya
+Yalansavar,amerika birleşik devletleri,0.0157894736842105,Amerika Birleşik Devletleri
+Yalansavar,ankara,0.0526315789473684,Ankara
+Yalansavar,avrupa,0.1157894736842105,Avrupa
+Yalansavar,chp,0.0105263157894736,CHP
+Yalansavar,cumhuriyet,0.0368421052631578,Cumhuriyet
+Yalansavar,dünya,0.2421052631578947,Dünya
+Yalansavar,facebook,0.1,Facebook
+Yalansavar,fransa,0.0684210526315789,Fransa
+Yalansavar,google,0.1526315789473684,Google
+Yalansavar,hürriyet,0.031578947368421,Hürriyet
+Yalansavar,ingiltere,0.1368421052631579,İngiltere
+Yalansavar,iran,0.0210526315789473,İran
+Yalansavar,israil,0.0473684210526315,İsrail
+Yalansavar,istanbul,0.1,İstanbul
+Yalansavar,mustafa kemal atatürk,0.0210526315789473,Mustafa Kemal Atatürk
+Yalansavar,recep tayyip erdoğan,0.0157894736842105,Recep Tayyip Erdoğan
+Yalansavar,reuters,0.0052631578947368,Reuters
+Yalansavar,rusya,0.031578947368421,Rusya
+Yalansavar,suriye,0.0263157894736842,Suriye
+Yalansavar,tiktok,0.0052631578947368,TikTok
+Yalansavar,twitter,0.0631578947368421,Twitter
+Yalansavar,türkiye,0.3052631578947368,Türkiye
+Yalansavar,youtube,0.0684210526315789,YouTube
+Yalansavar,çin,0.031578947368421,Çin
+Yalansavar,ınstagram,0.0105263157894736,Instagram

@@ -1,0 +1,33 @@
+# Environments and editor settings
+.venv/
+.vscode/
+__pycache__/
+*.pyc
+
+# Input data (obtained from the original sources; full texts are not redistributed)
+data/
+
+# Large or regenerable pipeline artefacts
+analysis/outputs/
+analysis/outputs_v3/cache/
+analysis/outputs_v3/claim_embeddings/
+analysis/outputs_v3/logs/
+analysis/config/settings_v1_backup.json
+
+# Tables containing excerpts of report full texts (copyright)
+analysis/outputs_v3/tables/sentiment_actor_sentences.*
+analysis/outputs_v3/tables/topic_representative_docs.*
+
+# LaTeX build output
+outdir/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+
+# Internal planning notes
+Turkish Fact-Checking Platforms Analysis.md

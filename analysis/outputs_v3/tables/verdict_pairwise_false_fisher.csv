@@ -1,0 +1,7 @@
+group_a,group_b,outcome,test,statistic,p_value,cramers_v,low_expected
+EN-IFCN,TR-IFCN,false vs not false,chi-square,793.6537440203069,1.2937734838441348e-174,0.0789177293411657,False
+EN-IFCN,TR-State,false vs not false,chi-square,1402.4680752469028,6.110987459240167e-307,0.1081828145360968,False
+EN-IFCN,TR-nonIFCN,false vs not false,chi-square,1950.7930767776409,0.0,0.1267520883458432,False
+TR-IFCN,TR-State,false vs not false,chi-square,2116.0274704512867,0.0,0.4000782327477392,False
+TR-IFCN,TR-nonIFCN,false vs not false,chi-square,2857.781086462868,0.0,0.4392754674353417,False
+TR-State,TR-nonIFCN,false vs not false,chi-square,50.02042333636955,1.5215402772763505e-12,0.0832925290787153,False

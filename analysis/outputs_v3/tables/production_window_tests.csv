@@ -1,0 +1,2 @@
+metric,test,statistic,df,p_value,effect_size,effect_name,n
+n_reports,Kruskal-Wallis,188.24387350244703,2,1.3285020928071148e-41,0.0611379907445427,epsilon_squared,3080

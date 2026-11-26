@@ -1,0 +1,6 @@
+metric,test,statistic,df,p_value,effect_size,effect_name,n,cramers_v,low_expected
+polarity,ANOVA,6042.766180361639,3.0,0.0,0.1172151686142411,eta_squared,136534.0,,
+polarity,Kruskal-Wallis,15689.87097006233,3.0,0.0,0.1149163277014518,epsilon_squared,136534.0,,
+intensity,ANOVA,13975.98100863002,3.0,0.0,0.2349457934736325,eta_squared,136534.0,,
+intensity,Kruskal-Wallis,23930.12991516033,3.0,0.0,0.1752699341196658,epsilon_squared,136534.0,,
+label,chi-square,15642.883955036235,,0.0,,,,0.2393442547223113,False

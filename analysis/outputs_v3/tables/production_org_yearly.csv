@@ -1,0 +1,365 @@
+group,organisation,year,n_reports
+EN-IFCN,AFP Fact Check,2019,728
+EN-IFCN,AFP Fact Check,2020,1949
+EN-IFCN,AFP Fact Check,2021,2184
+EN-IFCN,AFP Fact Check,2022,1753
+EN-IFCN,AFP Fact Check,2023,1800
+EN-IFCN,AFP Fact Check,2024,3358
+EN-IFCN,AFP Fact Check,2025,27
+EN-IFCN,AP News,2020,1
+EN-IFCN,AP News,2021,33
+EN-IFCN,AP News,2022,51
+EN-IFCN,AP News,2023,49
+EN-IFCN,AP News,2024,48
+EN-IFCN,Africa Check,2012,12
+EN-IFCN,Africa Check,2013,82
+EN-IFCN,Africa Check,2014,126
+EN-IFCN,Africa Check,2015,129
+EN-IFCN,Africa Check,2016,153
+EN-IFCN,Africa Check,2017,179
+EN-IFCN,Africa Check,2018,189
+EN-IFCN,Africa Check,2019,788
+EN-IFCN,Africa Check,2020,1038
+EN-IFCN,Africa Check,2021,917
+EN-IFCN,Africa Check,2022,810
+EN-IFCN,Africa Check,2023,1005
+EN-IFCN,Africa Check,2024,872
+EN-IFCN,Africa Check,2025,16
+EN-IFCN,Australian Associated Press,2019,3
+EN-IFCN,Australian Associated Press,2020,212
+EN-IFCN,Australian Associated Press,2021,213
+EN-IFCN,Australian Associated Press,2022,313
+EN-IFCN,Australian Associated Press,2023,329
+EN-IFCN,Australian Associated Press,2024,404
+EN-IFCN,BOOM,2019,2
+EN-IFCN,BOOM,2020,2
+EN-IFCN,BOOM,2021,705
+EN-IFCN,BOOM,2022,724
+EN-IFCN,BOOM,2023,730
+EN-IFCN,BOOM,2024,601
+EN-IFCN,BOOM,2025,16
+EN-IFCN,Check Your Fact,2024,1679
+EN-IFCN,Check Your Fact,2025,48
+EN-IFCN,DFRAC_ORG,2021,238
+EN-IFCN,DFRAC_ORG,2022,964
+EN-IFCN,DFRAC_ORG,2023,559
+EN-IFCN,DFRAC_ORG,2024,702
+EN-IFCN,DigitEye India | Fact Checkers,2018,28
+EN-IFCN,DigitEye India | Fact Checkers,2019,78
+EN-IFCN,DigitEye India | Fact Checkers,2020,119
+EN-IFCN,DigitEye India | Fact Checkers,2021,93
+EN-IFCN,DigitEye India | Fact Checkers,2022,59
+EN-IFCN,DigitEye India | Fact Checkers,2023,133
+EN-IFCN,DigitEye India | Fact Checkers,2024,233
+EN-IFCN,Dubawa,2020,81
+EN-IFCN,Dubawa,2021,325
+EN-IFCN,Dubawa,2022,183
+EN-IFCN,Dubawa,2023,458
+EN-IFCN,Dubawa,2024,603
+EN-IFCN,Dubawa,2025,12
+EN-IFCN,FACTLY,2019,559
+EN-IFCN,FACTLY,2020,719
+EN-IFCN,FACTLY,2021,637
+EN-IFCN,FACTLY,2022,1072
+EN-IFCN,FACTLY,2023,874
+EN-IFCN,FACTLY,2024,922
+EN-IFCN,FactCheck.org,2003,6
+EN-IFCN,FactCheck.org,2004,97
+EN-IFCN,FactCheck.org,2005,38
+EN-IFCN,FactCheck.org,2006,41
+EN-IFCN,FactCheck.org,2007,7
+EN-IFCN,FactCheck.org,2008,123
+EN-IFCN,FactCheck.org,2009,189
+EN-IFCN,FactCheck.org,2010,205
+EN-IFCN,FactCheck.org,2011,170
+EN-IFCN,FactCheck.org,2012,223
+EN-IFCN,FactCheck.org,2013,137
+EN-IFCN,FactCheck.org,2014,204
+EN-IFCN,FactCheck.org,2015,234
+EN-IFCN,FactCheck.org,2016,312
+EN-IFCN,FactCheck.org,2017,266
+EN-IFCN,FactCheck.org,2018,225
+EN-IFCN,FactCheck.org,2019,207
+EN-IFCN,FactCheck.org,2020,291
+EN-IFCN,FactCheck.org,2021,269
+EN-IFCN,FactCheck.org,2022,320
+EN-IFCN,FactCheck.org,2023,292
+EN-IFCN,FactCheck.org,2024,298
+EN-IFCN,FactCheckNI,2016,26
+EN-IFCN,FactCheckNI,2017,8
+EN-IFCN,FactCheckNI,2018,22
+EN-IFCN,FactCheckNI,2019,38
+EN-IFCN,FactCheckNI,2020,28
+EN-IFCN,FactCheckNI,2021,25
+EN-IFCN,FactCheckNI,2022,32
+EN-IFCN,FactCheckNI,2023,38
+EN-IFCN,FactCheckNI,2024,41
+EN-IFCN,FactCheckZW,2022,20
+EN-IFCN,FactCheckZW,2023,72
+EN-IFCN,FactCheckZW,2024,81
+EN-IFCN,FactCheckZW,2025,3
+EN-IFCN,First Check,2020,20
+EN-IFCN,First Check,2021,47
+EN-IFCN,First Check,2022,26
+EN-IFCN,First Check,2023,51
+EN-IFCN,First Check,2024,146
+EN-IFCN,First Check,2025,14
+EN-IFCN,Full Fact,2012,1
+EN-IFCN,Full Fact,2014,5
+EN-IFCN,Full Fact,2015,142
+EN-IFCN,Full Fact,2016,296
+EN-IFCN,Full Fact,2017,301
+EN-IFCN,Full Fact,2018,254
+EN-IFCN,Full Fact,2019,419
+EN-IFCN,Full Fact,2020,493
+EN-IFCN,Full Fact,2021,603
+EN-IFCN,Full Fact,2022,604
+EN-IFCN,Full Fact,2023,755
+EN-IFCN,Full Fact,2024,659
+EN-IFCN,Full Fact,2025,1
+EN-IFCN,Grass Fact Check,2013,10
+EN-IFCN,Grass Fact Check,2014,68
+EN-IFCN,Grass Fact Check,2015,37
+EN-IFCN,Grass Fact Check,2016,2
+EN-IFCN,Grass Fact Check,2017,13
+EN-IFCN,Grass Fact Check,2018,23
+EN-IFCN,Grass Fact Check,2019,105
+EN-IFCN,Grass Fact Check,2020,87
+EN-IFCN,Grass Fact Check,2021,208
+EN-IFCN,Grass Fact Check,2022,152
+EN-IFCN,Grass Fact Check,2023,151
+EN-IFCN,Grass Fact Check,2024,67
+EN-IFCN,India Today,2019,236
+EN-IFCN,India Today,2020,637
+EN-IFCN,India Today,2021,487
+EN-IFCN,India Today,2022,639
+EN-IFCN,India Today,2023,586
+EN-IFCN,India Today,2024,343
+EN-IFCN,Lead Stories,2024,497
+EN-IFCN,MindaNews,2022,20
+EN-IFCN,MindaNews,2023,41
+EN-IFCN,MindaNews,2024,39
+EN-IFCN,Myth Detector,2020,200
+EN-IFCN,Myth Detector,2021,476
+EN-IFCN,Myth Detector,2022,351
+EN-IFCN,Myth Detector,2023,312
+EN-IFCN,Myth Detector,2024,347
+EN-IFCN,NewsMeter,2019,60
+EN-IFCN,NewsMeter,2020,738
+EN-IFCN,NewsMeter,2021,1212
+EN-IFCN,NewsMeter,2022,788
+EN-IFCN,NewsMeter,2023,879
+EN-IFCN,NewsMeter,2024,484
+EN-IFCN,NewsMobile,2015,1
+EN-IFCN,NewsMobile,2017,1
+EN-IFCN,NewsMobile,2018,115
+EN-IFCN,NewsMobile,2019,874
+EN-IFCN,NewsMobile,2020,670
+EN-IFCN,NewsMobile,2021,674
+EN-IFCN,NewsMobile,2022,1249
+EN-IFCN,NewsMobile,2023,1114
+EN-IFCN,NewsMobile,2024,1452
+EN-IFCN,NewsMobile,2025,73
+EN-IFCN,PA Fact Check,2022,3
+EN-IFCN,PA Fact Check,2023,62
+EN-IFCN,PA Fact Check,2024,180
+EN-IFCN,PA Fact Check,2025,4
+EN-IFCN,PolitiFact,2011,1262
+EN-IFCN,PolitiFact,2012,1905
+EN-IFCN,PolitiFact,2013,1409
+EN-IFCN,PolitiFact,2014,1531
+EN-IFCN,PolitiFact,2015,1262
+EN-IFCN,PolitiFact,2016,1677
+EN-IFCN,PolitiFact,2017,1217
+EN-IFCN,PolitiFact,2018,1346
+EN-IFCN,PolitiFact,2019,1279
+EN-IFCN,PolitiFact,2020,2090
+EN-IFCN,PolitiFact,2021,1568
+EN-IFCN,PolitiFact,2022,1642
+EN-IFCN,PolitiFact,2023,1280
+EN-IFCN,PolitiFact,2024,1451
+EN-IFCN,PolitiFact,2025,58
+EN-IFCN,PressOnePH,2021,7
+EN-IFCN,PressOnePH,2022,57
+EN-IFCN,PressOnePH,2023,66
+EN-IFCN,PressOnePH,2024,128
+EN-IFCN,RMIT ABC Fact Check,2021,9
+EN-IFCN,RMIT ABC Fact Check,2022,62
+EN-IFCN,RMIT ABC Fact Check,2023,53
+EN-IFCN,RMIT ABC Fact Check,2024,14
+EN-IFCN,Science Feedback,2015,22
+EN-IFCN,Science Feedback,2016,33
+EN-IFCN,Science Feedback,2017,69
+EN-IFCN,Science Feedback,2018,48
+EN-IFCN,Science Feedback,2019,114
+EN-IFCN,Science Feedback,2020,218
+EN-IFCN,Science Feedback,2021,223
+EN-IFCN,Science Feedback,2022,139
+EN-IFCN,Science Feedback,2023,155
+EN-IFCN,Science Feedback,2024,191
+EN-IFCN,Science Feedback,2025,4
+EN-IFCN,Snopes,1995,1
+EN-IFCN,Snopes,1996,17
+EN-IFCN,Snopes,1997,35
+EN-IFCN,Snopes,1998,99
+EN-IFCN,Snopes,1999,173
+EN-IFCN,Snopes,2000,340
+EN-IFCN,Snopes,2001,350
+EN-IFCN,Snopes,2002,234
+EN-IFCN,Snopes,2003,258
+EN-IFCN,Snopes,2004,180
+EN-IFCN,Snopes,2005,205
+EN-IFCN,Snopes,2006,244
+EN-IFCN,Snopes,2007,271
+EN-IFCN,Snopes,2008,278
+EN-IFCN,Snopes,2009,249
+EN-IFCN,Snopes,2010,199
+EN-IFCN,Snopes,2011,142
+EN-IFCN,Snopes,2012,261
+EN-IFCN,Snopes,2013,302
+EN-IFCN,Snopes,2014,539
+EN-IFCN,Snopes,2015,840
+EN-IFCN,Snopes,2016,2003
+EN-IFCN,Snopes,2017,1544
+EN-IFCN,Snopes,2018,1632
+EN-IFCN,Snopes,2019,1208
+EN-IFCN,Snopes,2020,1778
+EN-IFCN,Snopes,2021,2244
+EN-IFCN,Snopes,2022,1118
+EN-IFCN,Snopes,2023,1250
+EN-IFCN,Snopes,2024,1741
+EN-IFCN,Snopes,2025,57
+EN-IFCN,THIP Media,2019,3
+EN-IFCN,THIP Media,2020,58
+EN-IFCN,THIP Media,2021,253
+EN-IFCN,THIP Media,2022,458
+EN-IFCN,THIP Media,2023,458
+EN-IFCN,THIP Media,2024,603
+EN-IFCN,THIP Media,2025,1
+EN-IFCN,The Dispatch,2019,6
+EN-IFCN,The Dispatch,2020,218
+EN-IFCN,The Dispatch,2021,179
+EN-IFCN,The Dispatch,2022,157
+EN-IFCN,The Dispatch,2023,102
+EN-IFCN,The Dispatch,2024,240
+EN-IFCN,The Ferret,2017,2
+EN-IFCN,The Ferret,2018,2
+EN-IFCN,The Ferret,2020,6
+EN-IFCN,The Ferret,2021,29
+EN-IFCN,The Ferret,2022,19
+EN-IFCN,The Ferret,2023,36
+EN-IFCN,The Ferret,2024,28
+EN-IFCN,The Ferret,2025,2
+EN-IFCN,The Stage Media Liberia,2021,15
+EN-IFCN,The Stage Media Liberia,2022,20
+EN-IFCN,The Stage Media Liberia,2023,72
+EN-IFCN,The Stage Media Liberia,2024,90
+EN-IFCN,TheJournal.ie,2016,96
+EN-IFCN,TheJournal.ie,2017,46
+EN-IFCN,TheJournal.ie,2018,39
+EN-IFCN,TheJournal.ie,2019,46
+EN-IFCN,TheJournal.ie,2020,164
+EN-IFCN,TheJournal.ie,2021,88
+EN-IFCN,TheJournal.ie,2022,81
+EN-IFCN,TheJournal.ie,2023,114
+EN-IFCN,TheJournal.ie,2024,154
+EN-IFCN,USA TODAY,2024,87
+EN-IFCN,USA TODAY,2025,9
+EN-IFCN,VERA Files,2016,54
+EN-IFCN,VERA Files,2017,132
+EN-IFCN,VERA Files,2018,220
+EN-IFCN,VERA Files,2019,171
+EN-IFCN,VERA Files,2020,411
+EN-IFCN,VERA Files,2021,441
+EN-IFCN,VERA Files,2022,495
+EN-IFCN,VERA Files,2023,492
+EN-IFCN,VERA Files,2024,463
+EN-IFCN,Vishvas News,2019,168
+EN-IFCN,Vishvas News,2020,462
+EN-IFCN,Vishvas News,2021,336
+EN-IFCN,Vishvas News,2022,333
+EN-IFCN,Vishvas News,2023,255
+EN-IFCN,Vishvas News,2024,231
+EN-IFCN,Vishvas News,2025,1
+EN-IFCN,WebQoof,2018,167
+EN-IFCN,WebQoof,2019,800
+EN-IFCN,WebQoof,2020,946
+EN-IFCN,WebQoof,2021,858
+EN-IFCN,WebQoof,2022,916
+EN-IFCN,WebQoof,2023,1048
+EN-IFCN,WebQoof,2024,1249
+EN-IFCN,WebQoof,2025,1
+EN-IFCN,Wisconsin Watch,2022,131
+EN-IFCN,Wisconsin Watch,2023,243
+EN-IFCN,Wisconsin Watch,2024,163
+EN-IFCN,annie lab,2019,13
+EN-IFCN,annie lab,2020,61
+EN-IFCN,annie lab,2021,60
+EN-IFCN,annie lab,2022,70
+EN-IFCN,annie lab,2023,63
+EN-IFCN,annie lab,2024,55
+EN-IFCN,annie lab,2025,1
+TR-IFCN,Doğrula,2021,321
+TR-IFCN,Doğrula,2022,472
+TR-IFCN,Doğrula,2023,423
+TR-IFCN,Doğrula,2024,142
+TR-IFCN,Doğrula,2025,137
+TR-IFCN,Doğrula,2026,23
+TR-IFCN,Doğruluk Payı,2020,32
+TR-IFCN,Doğruluk Payı,2021,587
+TR-IFCN,Doğruluk Payı,2022,603
+TR-IFCN,Doğruluk Payı,2023,624
+TR-IFCN,Doğruluk Payı,2024,588
+TR-IFCN,Doğruluk Payı,2025,586
+TR-IFCN,Doğruluk Payı,2026,117
+TR-IFCN,Teyit,2015,3
+TR-IFCN,Teyit,2016,108
+TR-IFCN,Teyit,2017,271
+TR-IFCN,Teyit,2018,342
+TR-IFCN,Teyit,2019,509
+TR-IFCN,Teyit,2020,825
+TR-IFCN,Teyit,2021,630
+TR-IFCN,Teyit,2022,689
+TR-IFCN,Teyit,2023,999
+TR-IFCN,Teyit,2024,798
+TR-IFCN,Teyit,2025,426
+TR-IFCN,Teyit,2026,154
+TR-nonIFCN,Günün Yalanları,2013,1
+TR-nonIFCN,Günün Yalanları,2014,1
+TR-nonIFCN,Günün Yalanları,2015,175
+TR-nonIFCN,Günün Yalanları,2016,289
+TR-nonIFCN,Günün Yalanları,2017,95
+TR-nonIFCN,Günün Yalanları,2018,84
+TR-nonIFCN,Günün Yalanları,2019,64
+TR-nonIFCN,Günün Yalanları,2020,183
+TR-nonIFCN,Günün Yalanları,2021,41
+TR-nonIFCN,Günün Yalanları,2022,5
+TR-nonIFCN,Malumatfuruş,2015,58
+TR-nonIFCN,Malumatfuruş,2016,105
+TR-nonIFCN,Malumatfuruş,2017,64
+TR-nonIFCN,Malumatfuruş,2018,98
+TR-nonIFCN,Malumatfuruş,2019,310
+TR-nonIFCN,Malumatfuruş,2020,590
+TR-nonIFCN,Malumatfuruş,2021,641
+TR-nonIFCN,Malumatfuruş,2022,785
+TR-nonIFCN,Malumatfuruş,2023,728
+TR-nonIFCN,Malumatfuruş,2024,450
+TR-nonIFCN,Malumatfuruş,2025,343
+TR-nonIFCN,Malumatfuruş,2026,56
+TR-nonIFCN,Yalansavar,2009,1
+TR-nonIFCN,Yalansavar,2010,3
+TR-nonIFCN,Yalansavar,2011,11
+TR-nonIFCN,Yalansavar,2012,59
+TR-nonIFCN,Yalansavar,2013,20
+TR-nonIFCN,Yalansavar,2014,18
+TR-nonIFCN,Yalansavar,2015,16
+TR-nonIFCN,Yalansavar,2016,19
+TR-nonIFCN,Yalansavar,2017,12
+TR-nonIFCN,Yalansavar,2018,8
+TR-nonIFCN,Yalansavar,2019,6
+TR-nonIFCN,Yalansavar,2020,11
+TR-nonIFCN,Yalansavar,2021,2
+TR-nonIFCN,Yalansavar,2022,1
+TR-nonIFCN,Yalansavar,2023,1
+TR-nonIFCN,Yalansavar,2024,1
+TR-nonIFCN,Yalansavar,2025,1

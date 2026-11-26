@@ -1,0 +1,3722 @@
+cluster,node,group,day,lag_days,is_first,first_credit,episode
+1997,EN-IFCN,EN-IFCN,1999-11-16,0,True,1.0,False
+2533,EN-IFCN,EN-IFCN,2000-02-08,0,True,1.0,False
+10831,EN-IFCN,EN-IFCN,2007-07-05,0,True,1.0,False
+846,EN-IFCN,EN-IFCN,2010-02-22,0,True,1.0,False
+699,Yalansavar,TR-nonIFCN,2011-05-05,0,True,1.0,False
+7297,Yalansavar,TR-nonIFCN,2012-02-04,0,True,1.0,False
+15329,Yalansavar,TR-nonIFCN,2012-09-03,0,True,1.0,False
+1834,EN-IFCN,EN-IFCN,2012-12-29,0,True,1.0,False
+2960,EN-IFCN,EN-IFCN,2013-05-06,0,True,1.0,False
+11630,EN-IFCN,EN-IFCN,2015-05-06,0,True,1.0,False
+5282,Günün Yalanları,TR-nonIFCN,2015-08-07,0,True,1.0,False
+15571,Teyit,TR-IFCN,2015-09-29,0,True,1.0,False
+2623,EN-IFCN,EN-IFCN,2015-10-06,0,True,1.0,False
+7297,Malumatfuruş,TR-nonIFCN,2015-10-27,1361,False,0.0,False
+2659,Malumatfuruş,TR-nonIFCN,2015-11-03,0,True,1.0,False
+5046,Günün Yalanları,TR-nonIFCN,2015-11-19,0,True,1.0,False
+82,EN-IFCN,EN-IFCN,2015-11-19,0,True,1.0,False
+828,Malumatfuruş,TR-nonIFCN,2015-11-28,0,True,1.0,False
+2134,Malumatfuruş,TR-nonIFCN,2015-12-24,0,True,1.0,False
+2201,EN-IFCN,EN-IFCN,2016-01-03,0,True,1.0,False
+14851,Günün Yalanları,TR-nonIFCN,2016-01-26,0,True,1.0,False
+5137,Günün Yalanları,TR-nonIFCN,2016-04-08,0,True,1.0,False
+5185,Günün Yalanları,TR-nonIFCN,2016-06-28,0,True,1.0,False
+5020,Günün Yalanları,TR-nonIFCN,2016-06-30,0,True,1.0,False
+15330,Günün Yalanları,TR-nonIFCN,2016-07-11,0,True,1.0,False
+8462,EN-IFCN,EN-IFCN,2016-08-01,0,True,1.0,False
+2797,Günün Yalanları,TR-nonIFCN,2016-08-10,0,True,1.0,False
+15558,Teyit,TR-IFCN,2016-08-11,0,True,1.0,False
+15566,Teyit,TR-IFCN,2016-08-28,0,True,1.0,False
+14851,Malumatfuruş,TR-nonIFCN,2016-11-01,280,False,0.0,False
+222,Malumatfuruş,TR-nonIFCN,2016-11-14,0,True,1.0,False
+2533,Teyit,TR-IFCN,2016-11-24,6134,False,0.0,False
+15475,Teyit,TR-IFCN,2016-12-29,0,True,1.0,False
+727,Malumatfuruş,TR-nonIFCN,2016-12-30,0,True,1.0,False
+1075,Teyit,TR-IFCN,2017-01-11,0,True,1.0,False
+965,Teyit,TR-IFCN,2017-02-03,0,True,1.0,False
+5273,Günün Yalanları,TR-nonIFCN,2017-02-06,0,True,1.0,False
+5266,Günün Yalanları,TR-nonIFCN,2017-02-06,0,True,1.0,False
+4768,Günün Yalanları,TR-nonIFCN,2017-02-28,0,True,1.0,False
+3149,Teyit,TR-IFCN,2017-03-01,0,True,1.0,False
+15409,Teyit,TR-IFCN,2017-03-02,0,True,1.0,True
+9439,EN-IFCN,EN-IFCN,2017-03-02,0,True,1.0,False
+15409,Günün Yalanları,TR-nonIFCN,2017-03-03,1,False,0.0,True
+15416,Teyit,TR-IFCN,2017-03-06,0,True,1.0,False
+15475,Malumatfuruş,TR-nonIFCN,2017-03-10,71,False,0.0,False
+1075,Malumatfuruş,TR-nonIFCN,2017-03-11,59,False,0.0,False
+1757,Malumatfuruş,TR-nonIFCN,2017-03-14,0,True,1.0,False
+2533,Malumatfuruş,TR-nonIFCN,2017-03-17,6247,False,0.0,False
+1149,Malumatfuruş,TR-nonIFCN,2017-03-18,0,True,1.0,False
+15396,Teyit,TR-IFCN,2017-03-21,0,True,1.0,False
+13813,EN-IFCN,EN-IFCN,2017-04-05,0,True,1.0,False
+15357,Teyit,TR-IFCN,2017-04-25,0,True,1.0,False
+7050,EN-IFCN,EN-IFCN,2017-05-01,0,True,1.0,False
+1994,EN-IFCN,EN-IFCN,2017-05-09,0,True,1.0,False
+2063,EN-IFCN,EN-IFCN,2017-05-16,0,True,1.0,False
+3309,Teyit,TR-IFCN,2017-05-23,0,True,1.0,False
+1784,Teyit,TR-IFCN,2017-05-25,0,True,1.0,False
+1781,Teyit,TR-IFCN,2017-06-05,0,True,1.0,False
+15330,Teyit,TR-IFCN,2017-06-09,333,False,0.0,False
+15270,EN-IFCN,EN-IFCN,2017-06-14,0,True,1.0,False
+15329,Teyit,TR-IFCN,2017-06-14,1745,False,0.0,False
+242,Teyit,TR-IFCN,2017-06-24,0,True,1.0,False
+15300,Teyit,TR-IFCN,2017-07-19,0,True,1.0,False
+1625,Teyit,TR-IFCN,2017-07-20,0,True,1.0,False
+211,Teyit,TR-IFCN,2017-08-08,0,True,1.0,False
+15285,Teyit,TR-IFCN,2017-08-18,0,True,1.0,True
+978,Teyit,TR-IFCN,2017-08-22,0,True,1.0,False
+1058,Teyit,TR-IFCN,2017-08-24,0,True,1.0,False
+15270,Teyit,TR-IFCN,2017-08-28,75,False,0.0,False
+4943,Günün Yalanları,TR-nonIFCN,2017-08-30,0,True,1.0,False
+5300,Günün Yalanları,TR-nonIFCN,2017-09-07,0,True,1.0,False
+13273,Günün Yalanları,TR-nonIFCN,2017-09-07,0,True,1.0,False
+15285,Günün Yalanları,TR-nonIFCN,2017-09-08,21,False,0.0,True
+15251,Teyit,TR-IFCN,2017-09-22,0,True,1.0,False
+15255,Teyit,TR-IFCN,2017-10-02,0,True,1.0,False
+749,Teyit,TR-IFCN,2017-12-04,0,True,1.0,False
+367,Teyit,TR-IFCN,2017-12-18,0,True,1.0,False
+15188,Teyit,TR-IFCN,2017-12-26,0,True,1.0,False
+727,Teyit,TR-IFCN,2017-12-29,364,False,0.0,False
+15189,Teyit,TR-IFCN,2018-01-03,0,True,1.0,False
+15177,Teyit,TR-IFCN,2018-02-03,0,True,1.0,False
+15163,Teyit,TR-IFCN,2018-02-06,0,True,1.0,False
+297,Teyit,TR-IFCN,2018-02-07,0,True,1.0,False
+10748,EN-IFCN,EN-IFCN,2018-02-07,0,True,1.0,False
+882,Teyit,TR-IFCN,2018-02-13,0,True,1.0,False
+3345,Teyit,TR-IFCN,2018-02-15,0,True,1.0,False
+1020,Malumatfuruş,TR-nonIFCN,2018-02-18,0,True,1.0,False
+7423,Malumatfuruş,TR-nonIFCN,2018-02-26,0,True,1.0,False
+15147,EN-IFCN,EN-IFCN,2018-03-14,0,True,1.0,True
+15147,Teyit,TR-IFCN,2018-03-15,1,False,0.0,True
+315,Teyit,TR-IFCN,2018-03-17,0,True,1.0,False
+15136,EN-IFCN,EN-IFCN,2018-03-26,0,True,1.0,True
+15136,Teyit,TR-IFCN,2018-03-29,3,False,0.0,True
+15121,Teyit,TR-IFCN,2018-03-30,0,True,1.0,False
+15124,EN-IFCN,EN-IFCN,2018-04-04,0,True,1.0,True
+15124,Teyit,TR-IFCN,2018-04-10,6,False,0.0,True
+15125,Teyit,TR-IFCN,2018-04-11,0,True,1.0,False
+1023,Teyit,TR-IFCN,2018-05-07,0,True,1.0,False
+15089,Teyit,TR-IFCN,2018-05-09,0,True,1.0,False
+15096,Teyit,TR-IFCN,2018-05-14,0,True,1.0,False
+15079,Teyit,TR-IFCN,2018-05-17,0,True,1.0,False
+4648,Teyit,TR-IFCN,2018-05-22,0,True,1.0,False
+15069,Teyit,TR-IFCN,2018-05-25,0,True,1.0,False
+3360,Teyit,TR-IFCN,2018-06-04,0,True,1.0,False
+15050,Teyit,TR-IFCN,2018-06-11,0,True,1.0,False
+15022,Teyit,TR-IFCN,2018-07-02,0,True,1.0,False
+141,Teyit,TR-IFCN,2018-07-02,0,True,1.0,False
+15013,Günün Yalanları,TR-nonIFCN,2018-07-11,0,True,1.0,True
+15009,Teyit,TR-IFCN,2018-07-11,0,True,1.0,False
+15013,Teyit,TR-IFCN,2018-07-12,1,False,0.0,True
+15016,Teyit,TR-IFCN,2018-07-16,0,True,1.0,True
+15018,Teyit,TR-IFCN,2018-07-17,0,True,1.0,False
+15016,EN-IFCN,EN-IFCN,2018-07-19,3,False,0.0,True
+15002,Teyit,TR-IFCN,2018-07-19,0,True,1.0,False
+15002,Günün Yalanları,TR-nonIFCN,2018-07-20,1,False,0.0,False
+5185,Malumatfuruş,TR-nonIFCN,2018-07-26,758,False,0.0,False
+14998,EN-IFCN,EN-IFCN,2018-07-27,0,True,1.0,False
+14993,Teyit,TR-IFCN,2018-07-31,0,True,1.0,False
+14998,Teyit,TR-IFCN,2018-08-02,6,False,0.0,False
+1026,Teyit,TR-IFCN,2018-08-03,0,True,1.0,False
+4117,Teyit,TR-IFCN,2018-08-06,0,True,1.0,False
+14986,Teyit,TR-IFCN,2018-08-07,0,True,1.0,False
+565,Teyit,TR-IFCN,2018-08-28,0,True,1.0,False
+14953,Teyit,TR-IFCN,2018-08-29,0,True,1.0,False
+1757,Teyit,TR-IFCN,2018-09-05,540,False,0.0,False
+14941,Teyit,TR-IFCN,2018-09-11,0,True,1.0,False
+14933,Teyit,TR-IFCN,2018-09-19,0,True,1.0,False
+4903,Günün Yalanları,TR-nonIFCN,2018-09-27,0,True,1.0,False
+14906,Teyit,TR-IFCN,2018-11-03,0,True,1.0,False
+1318,Teyit,TR-IFCN,2018-11-07,0,True,1.0,False
+14893,Teyit,TR-IFCN,2018-11-08,0,True,1.0,False
+4903,Malumatfuruş,TR-nonIFCN,2018-11-11,45,False,0.0,False
+14906,Günün Yalanları,TR-nonIFCN,2018-11-13,10,False,0.0,False
+14895,Teyit,TR-IFCN,2018-11-13,0,True,1.0,False
+4894,Günün Yalanları,TR-nonIFCN,2018-11-24,0,True,1.0,False
+14871,Teyit,TR-IFCN,2018-12-05,0,True,1.0,False
+14877,Teyit,TR-IFCN,2018-12-10,0,True,1.0,False
+14853,Teyit,TR-IFCN,2018-12-24,0,True,1.0,False
+14851,Teyit,TR-IFCN,2018-12-28,1067,False,0.0,False
+2401,Malumatfuruş,TR-nonIFCN,2019-01-03,0,True,1.0,False
+3291,Teyit,TR-IFCN,2019-01-07,0,True,1.0,False
+14839,Teyit,TR-IFCN,2019-01-15,0,True,1.0,True
+301,Teyit,TR-IFCN,2019-01-16,0,True,1.0,False
+14839,Günün Yalanları,TR-nonIFCN,2019-01-20,5,False,0.0,True
+2499,Teyit,TR-IFCN,2019-01-22,0,True,1.0,False
+4535,Teyit,TR-IFCN,2019-01-28,0,True,1.0,False
+11,Teyit,TR-IFCN,2019-01-28,0,True,1.0,False
+14803,Teyit,TR-IFCN,2019-01-30,0,True,1.0,False
+176,Teyit,TR-IFCN,2019-01-31,0,True,1.0,False
+5,Teyit,TR-IFCN,2019-02-04,0,True,1.0,False
+19,Teyit,TR-IFCN,2019-02-07,0,True,1.0,False
+14809,Teyit,TR-IFCN,2019-02-07,0,True,1.0,False
+224,Teyit,TR-IFCN,2019-02-12,0,True,1.0,False
+4054,Teyit,TR-IFCN,2019-02-13,0,True,1.0,False
+1053,Teyit,TR-IFCN,2019-02-18,0,True,1.0,False
+15416,Günün Yalanları,TR-nonIFCN,2019-02-18,714,False,0.0,False
+15251,EN-IFCN,EN-IFCN,2019-02-27,523,False,0.0,False
+410,Teyit,TR-IFCN,2019-03-08,0,True,1.0,False
+1927,EN-IFCN,EN-IFCN,2019-03-22,0,True,1.0,False
+149,Teyit,TR-IFCN,2019-03-25,0,True,1.0,False
+253,Teyit,TR-IFCN,2019-03-31,0,True,1.0,False
+5892,EN-IFCN,EN-IFCN,2019-04-01,0,True,1.0,False
+232,Teyit,TR-IFCN,2019-04-03,0,True,1.0,False
+2342,Malumatfuruş,TR-nonIFCN,2019-04-08,0,True,1.0,False
+13713,Malumatfuruş,TR-nonIFCN,2019-04-10,0,True,1.0,False
+3435,Teyit,TR-IFCN,2019-04-10,0,True,1.0,False
+547,Teyit,TR-IFCN,2019-04-10,0,True,1.0,False
+1371,Teyit,TR-IFCN,2019-04-18,0,True,1.0,False
+1042,Teyit,TR-IFCN,2019-04-26,0,True,1.0,False
+742,Teyit,TR-IFCN,2019-05-06,0,True,1.0,False
+14871,Malumatfuruş,TR-nonIFCN,2019-05-19,165,False,0.0,False
+1263,EN-IFCN,EN-IFCN,2019-05-24,0,True,1.0,False
+589,Teyit,TR-IFCN,2019-05-24,0,True,1.0,False
+12621,Malumatfuruş,TR-nonIFCN,2019-05-25,0,True,1.0,False
+1888,Teyit,TR-IFCN,2019-05-27,0,True,1.0,False
+2968,Teyit,TR-IFCN,2019-05-29,0,True,1.0,False
+1048,Teyit,TR-IFCN,2019-06-05,0,True,1.0,False
+14087,EN-IFCN,EN-IFCN,2019-06-06,0,True,1.0,False
+1927,Malumatfuruş,TR-nonIFCN,2019-06-07,77,False,0.0,False
+14634,Teyit,TR-IFCN,2019-06-14,0,True,1.0,False
+428,Teyit,TR-IFCN,2019-06-17,0,True,1.0,False
+2322,EN-IFCN,EN-IFCN,2019-06-18,0,True,1.0,False
+524,Teyit,TR-IFCN,2019-06-28,0,True,1.0,False
+14611,Teyit,TR-IFCN,2019-06-28,0,True,1.0,False
+1258,Teyit,TR-IFCN,2019-06-30,0,True,1.0,False
+14600,Günün Yalanları,TR-nonIFCN,2019-07-02,0,True,0.5,True
+14605,Teyit,TR-IFCN,2019-07-02,0,True,1.0,True
+14600,Teyit,TR-IFCN,2019-07-02,0,True,0.5,True
+611,Teyit,TR-IFCN,2019-07-03,0,True,1.0,False
+14605,Malumatfuruş,TR-nonIFCN,2019-07-03,1,False,0.0,True
+5282,Malumatfuruş,TR-nonIFCN,2019-07-08,1431,False,0.0,False
+5137,Teyit,TR-IFCN,2019-07-11,1189,False,0.0,False
+5046,Malumatfuruş,TR-nonIFCN,2019-07-12,1331,False,0.0,False
+2887,Teyit,TR-IFCN,2019-07-16,0,True,1.0,False
+4773,Günün Yalanları,TR-nonIFCN,2019-07-24,0,True,1.0,False
+3071,Teyit,TR-IFCN,2019-07-25,0,True,1.0,False
+1880,Malumatfuruş,TR-nonIFCN,2019-07-29,0,True,1.0,False
+15566,Malumatfuruş,TR-nonIFCN,2019-08-29,1096,False,0.0,False
+13880,Günün Yalanları,TR-nonIFCN,2019-09-03,0,True,1.0,False
+744,Teyit,TR-IFCN,2019-09-11,0,True,1.0,False
+1814,Teyit,TR-IFCN,2019-09-11,0,True,1.0,False
+14,Teyit,TR-IFCN,2019-09-16,0,True,1.0,False
+14529,Günün Yalanları,TR-nonIFCN,2019-09-17,0,True,0.5,True
+14529,Teyit,TR-IFCN,2019-09-17,0,True,0.5,True
+3435,Malumatfuruş,TR-nonIFCN,2019-09-19,162,False,0.0,False
+13278,EN-IFCN,EN-IFCN,2019-10-03,0,True,1.0,False
+3229,Teyit,TR-IFCN,2019-10-07,0,True,1.0,False
+14498,Teyit,TR-IFCN,2019-10-07,0,True,1.0,False
+774,Teyit,TR-IFCN,2019-10-09,0,True,1.0,False
+1720,Teyit,TR-IFCN,2019-10-11,0,True,1.0,False
+14474,Teyit,TR-IFCN,2019-10-11,0,True,1.0,False
+14466,Teyit,TR-IFCN,2019-10-16,0,True,1.0,True
+4079,EN-IFCN,EN-IFCN,2019-10-16,0,True,1.0,False
+13710,Malumatfuruş,TR-nonIFCN,2019-10-17,0,True,1.0,False
+100,Teyit,TR-IFCN,2019-10-18,0,True,1.0,False
+13710,Günün Yalanları,TR-nonIFCN,2019-10-22,5,False,0.0,False
+12899,Günün Yalanları,TR-nonIFCN,2019-10-23,0,True,1.0,False
+14414,EN-IFCN,EN-IFCN,2019-10-28,0,True,1.0,True
+14450,Malumatfuruş,TR-nonIFCN,2019-10-29,0,True,0.5,True
+14450,Teyit,TR-IFCN,2019-10-29,0,True,0.5,True
+12287,EN-IFCN,EN-IFCN,2019-10-31,0,True,1.0,False
+14466,EN-IFCN,EN-IFCN,2019-10-31,15,False,0.0,True
+3837,Teyit,TR-IFCN,2019-11-05,0,True,1.0,False
+14414,Teyit,TR-IFCN,2019-11-09,12,False,0.0,True
+14409,Malumatfuruş,TR-nonIFCN,2019-11-12,0,True,1.0,False
+14412,Teyit,TR-IFCN,2019-11-13,0,True,1.0,False
+15416,Malumatfuruş,TR-nonIFCN,2019-11-15,984,False,0.0,False
+5266,Malumatfuruş,TR-nonIFCN,2019-11-16,1013,False,0.0,False
+14406,Teyit,TR-IFCN,2019-11-19,0,True,1.0,False
+11589,Malumatfuruş,TR-nonIFCN,2019-11-20,0,True,1.0,False
+14409,Teyit,TR-IFCN,2019-11-22,10,False,0.0,False
+325,Malumatfuruş,TR-nonIFCN,2019-11-24,0,True,1.0,False
+14393,Malumatfuruş,TR-nonIFCN,2019-11-25,0,True,1.0,True
+14393,Teyit,TR-IFCN,2019-11-26,1,False,0.0,True
+10034,Teyit,TR-IFCN,2019-11-27,0,True,1.0,False
+14953,EN-IFCN,EN-IFCN,2019-11-28,456,False,0.0,False
+14386,Malumatfuruş,TR-nonIFCN,2019-11-29,0,True,0.5,True
+14386,Teyit,TR-IFCN,2019-11-29,0,True,0.5,True
+14385,Teyit,TR-IFCN,2019-11-30,0,True,1.0,False
+252,Teyit,TR-IFCN,2019-11-30,0,True,1.0,False
+14385,Malumatfuruş,TR-nonIFCN,2019-12-02,2,False,0.0,False
+7050,Malumatfuruş,TR-nonIFCN,2019-12-04,947,False,0.0,False
+4020,Teyit,TR-IFCN,2019-12-06,0,True,1.0,False
+14376,Teyit,TR-IFCN,2019-12-08,0,True,1.0,True
+13645,Malumatfuruş,TR-nonIFCN,2019-12-12,0,True,1.0,False
+15002,Malumatfuruş,TR-nonIFCN,2019-12-15,514,False,0.0,False
+14370,Teyit,TR-IFCN,2019-12-18,0,True,1.0,False
+13829,Günün Yalanları,TR-nonIFCN,2019-12-18,0,True,1.0,False
+252,Malumatfuruş,TR-nonIFCN,2019-12-19,19,False,0.0,False
+685,Teyit,TR-IFCN,2019-12-21,0,True,1.0,False
+13340,Günün Yalanları,TR-nonIFCN,2019-12-25,0,True,1.0,False
+14376,Malumatfuruş,TR-nonIFCN,2019-12-30,22,False,0.0,True
+14338,EN-IFCN,EN-IFCN,2020-01-06,0,True,0.3333333333333333,True
+14338,Malumatfuruş,TR-nonIFCN,2020-01-06,0,True,0.3333333333333333,True
+14332,Malumatfuruş,TR-nonIFCN,2020-01-06,0,True,0.5,True
+14338,Teyit,TR-IFCN,2020-01-06,0,True,0.3333333333333333,True
+7672,EN-IFCN,EN-IFCN,2020-01-06,0,True,1.0,True
+14332,Teyit,TR-IFCN,2020-01-06,0,True,0.5,True
+7672,Malumatfuruş,TR-nonIFCN,2020-01-08,2,False,0.0,True
+7862,EN-IFCN,EN-IFCN,2020-01-16,0,True,1.0,False
+706,Teyit,TR-IFCN,2020-01-20,0,True,1.0,False
+13340,Malumatfuruş,TR-nonIFCN,2020-01-21,27,False,0.0,False
+400,Teyit,TR-IFCN,2020-01-26,0,True,1.0,False
+7985,EN-IFCN,EN-IFCN,2020-01-27,0,True,1.0,False
+10310,EN-IFCN,EN-IFCN,2020-01-28,0,True,1.0,False
+14283,EN-IFCN,EN-IFCN,2020-01-28,0,True,1.0,True
+11666,Malumatfuruş,TR-nonIFCN,2020-01-29,0,True,1.0,False
+14283,Teyit,TR-IFCN,2020-01-29,1,False,0.0,True
+14287,Teyit,TR-IFCN,2020-01-29,0,True,0.5,True
+14287,Malumatfuruş,TR-nonIFCN,2020-01-29,0,True,0.5,True
+394,Malumatfuruş,TR-nonIFCN,2020-02-03,0,True,1.0,False
+7007,Malumatfuruş,TR-nonIFCN,2020-02-10,0,True,1.0,True
+14074,EN-IFCN,EN-IFCN,2020-02-10,0,True,1.0,False
+1779,Teyit,TR-IFCN,2020-02-17,0,True,1.0,False
+1434,Teyit,TR-IFCN,2020-02-17,0,True,1.0,False
+7007,EN-IFCN,EN-IFCN,2020-02-18,8,False,0.0,True
+125,Malumatfuruş,TR-nonIFCN,2020-02-19,0,True,1.0,False
+214,Teyit,TR-IFCN,2020-02-24,0,True,1.0,False
+14213,Teyit,TR-IFCN,2020-02-25,0,True,1.0,False
+6800,EN-IFCN,EN-IFCN,2020-02-28,0,True,1.0,False
+14993,Malumatfuruş,TR-nonIFCN,2020-03-01,579,False,0.0,False
+14064,EN-IFCN,EN-IFCN,2020-03-03,0,True,1.0,False
+13560,EN-IFCN,EN-IFCN,2020-03-05,0,True,1.0,False
+13041,Malumatfuruş,TR-nonIFCN,2020-03-12,0,True,1.0,False
+1279,Teyit,TR-IFCN,2020-03-18,0,True,1.0,False
+7423,Günün Yalanları,TR-nonIFCN,2020-03-18,751,False,0.0,False
+1538,EN-IFCN,EN-IFCN,2020-03-19,0,True,1.0,False
+14164,Malumatfuruş,TR-nonIFCN,2020-03-21,0,True,1.0,True
+14164,Teyit,TR-IFCN,2020-03-22,1,False,0.0,True
+7727,EN-IFCN,EN-IFCN,2020-03-24,0,True,1.0,True
+14159,Teyit,TR-IFCN,2020-03-25,0,True,1.0,True
+14143,Teyit,TR-IFCN,2020-03-26,0,True,1.0,False
+14159,EN-IFCN,EN-IFCN,2020-03-26,1,False,0.0,True
+7727,Malumatfuruş,TR-nonIFCN,2020-03-27,3,False,0.0,True
+1538,Teyit,TR-IFCN,2020-03-28,9,False,0.0,False
+14137,Teyit,TR-IFCN,2020-03-31,0,True,1.0,True
+14139,Teyit,TR-IFCN,2020-04-01,0,True,1.0,True
+227,Teyit,TR-IFCN,2020-04-03,0,True,1.0,False
+14139,Malumatfuruş,TR-nonIFCN,2020-04-05,4,False,0.0,True
+14137,EN-IFCN,EN-IFCN,2020-04-07,7,False,0.0,True
+14117,Teyit,TR-IFCN,2020-04-09,0,True,0.5,True
+14117,Malumatfuruş,TR-nonIFCN,2020-04-09,0,True,0.5,True
+7746,EN-IFCN,EN-IFCN,2020-04-10,0,True,1.0,True
+7746,Malumatfuruş,TR-nonIFCN,2020-04-11,1,False,0.0,True
+14120,Teyit,TR-IFCN,2020-04-11,0,True,1.0,True
+14120,Malumatfuruş,TR-nonIFCN,2020-04-13,2,False,0.0,True
+1498,Teyit,TR-IFCN,2020-04-14,0,True,1.0,False
+14094,Malumatfuruş,TR-nonIFCN,2020-04-15,0,True,1.0,True
+14095,Teyit,TR-IFCN,2020-04-17,0,True,1.0,False
+14094,Teyit,TR-IFCN,2020-04-20,5,False,0.0,True
+14102,Malumatfuruş,TR-nonIFCN,2020-04-20,0,True,1.0,True
+14102,Teyit,TR-IFCN,2020-04-21,1,False,0.0,True
+899,Teyit,TR-IFCN,2020-04-21,0,True,1.0,False
+10499,Malumatfuruş,TR-nonIFCN,2020-04-22,0,True,1.0,False
+14087,Teyit,TR-IFCN,2020-04-23,322,False,0.0,False
+14074,Malumatfuruş,TR-nonIFCN,2020-04-26,76,False,0.0,False
+14809,Malumatfuruş,TR-nonIFCN,2020-04-27,445,False,0.0,False
+1627,Malumatfuruş,TR-nonIFCN,2020-04-27,0,True,1.0,False
+14143,EN-IFCN,EN-IFCN,2020-04-28,33,False,0.0,False
+14074,Teyit,TR-IFCN,2020-04-29,79,False,0.0,False
+14064,Teyit,TR-IFCN,2020-05-06,64,False,0.0,False
+14072,Teyit,TR-IFCN,2020-05-08,0,True,1.0,False
+414,Teyit,TR-IFCN,2020-05-12,0,True,1.0,False
+390,Teyit,TR-IFCN,2020-05-13,0,True,1.0,False
+13685,Malumatfuruş,TR-nonIFCN,2020-05-14,0,True,1.0,False
+14047,Teyit,TR-IFCN,2020-05-15,0,True,1.0,False
+5937,EN-IFCN,EN-IFCN,2020-05-19,0,True,1.0,False
+14033,Teyit,TR-IFCN,2020-05-20,0,True,1.0,False
+14023,Teyit,TR-IFCN,2020-05-22,0,True,1.0,False
+2397,Teyit,TR-IFCN,2020-06-02,0,True,0.5,False
+2397,EN-IFCN,EN-IFCN,2020-06-02,0,True,0.5,False
+3859,Teyit,TR-IFCN,2020-06-02,0,True,1.0,False
+13513,EN-IFCN,EN-IFCN,2020-06-03,0,True,1.0,False
+508,Malumatfuruş,TR-nonIFCN,2020-06-03,0,True,1.0,False
+502,Malumatfuruş,TR-nonIFCN,2020-06-05,0,True,1.0,False
+12947,Malumatfuruş,TR-nonIFCN,2020-06-06,0,True,1.0,False
+13995,Teyit,TR-IFCN,2020-06-06,0,True,1.0,False
+14000,Malumatfuruş,TR-nonIFCN,2020-06-07,0,True,1.0,True
+14000,Teyit,TR-IFCN,2020-06-08,1,False,0.0,True
+1663,Malumatfuruş,TR-nonIFCN,2020-06-10,0,True,1.0,False
+13308,Malumatfuruş,TR-nonIFCN,2020-06-14,0,True,1.0,False
+2192,Teyit,TR-IFCN,2020-06-22,0,True,1.0,False
+3663,Teyit,TR-IFCN,2020-06-27,0,True,1.0,False
+1279,EN-IFCN,EN-IFCN,2020-06-29,103,False,0.0,False
+1653,EN-IFCN,EN-IFCN,2020-06-30,0,True,1.0,False
+9028,EN-IFCN,EN-IFCN,2020-07-01,0,True,1.0,False
+1690,Malumatfuruş,TR-nonIFCN,2020-07-01,0,True,1.0,False
+1053,Malumatfuruş,TR-nonIFCN,2020-07-02,500,False,0.0,False
+83,Teyit,TR-IFCN,2020-07-06,0,True,1.0,False
+13103,Malumatfuruş,TR-nonIFCN,2020-07-06,0,True,1.0,False
+7824,EN-IFCN,EN-IFCN,2020-07-07,0,True,1.0,True
+14634,Günün Yalanları,TR-nonIFCN,2020-07-08,390,False,0.0,False
+3724,Teyit,TR-IFCN,2020-07-09,0,True,1.0,False
+1971,Teyit,TR-IFCN,2020-07-09,0,True,1.0,False
+7824,Malumatfuruş,TR-nonIFCN,2020-07-12,5,False,0.0,True
+1633,EN-IFCN,EN-IFCN,2020-07-16,0,True,1.0,False
+2206,Teyit,TR-IFCN,2020-07-17,0,True,1.0,False
+1559,EN-IFCN,EN-IFCN,2020-07-17,0,True,1.0,False
+13901,Teyit,TR-IFCN,2020-07-19,0,True,1.0,False
+13903,Teyit,TR-IFCN,2020-07-20,0,True,1.0,False
+1210,Teyit,TR-IFCN,2020-07-23,0,True,1.0,False
+13893,Teyit,TR-IFCN,2020-07-23,0,True,1.0,False
+193,Teyit,TR-IFCN,2020-07-27,0,True,1.0,False
+603,Teyit,TR-IFCN,2020-07-27,0,True,1.0,False
+1149,Teyit,TR-IFCN,2020-07-27,1227,False,0.0,False
+13880,Teyit,TR-IFCN,2020-07-27,328,False,0.0,False
+11438,Malumatfuruş,TR-nonIFCN,2020-08-01,0,True,1.0,False
+13832,Malumatfuruş,TR-nonIFCN,2020-08-03,0,True,1.0,True
+13847,Teyit,TR-IFCN,2020-08-04,0,True,1.0,True
+13847,EN-IFCN,EN-IFCN,2020-08-05,1,False,0.0,True
+13839,Teyit,TR-IFCN,2020-08-06,0,True,1.0,True
+13837,Teyit,TR-IFCN,2020-08-06,0,True,1.0,True
+307,Teyit,TR-IFCN,2020-08-06,0,True,1.0,False
+13839,Malumatfuruş,TR-nonIFCN,2020-08-07,1,False,0.0,True
+13839,EN-IFCN,EN-IFCN,2020-08-07,1,False,0.0,True
+13837,Günün Yalanları,TR-nonIFCN,2020-08-08,2,False,0.0,True
+13802,Günün Yalanları,TR-nonIFCN,2020-08-10,0,True,1.0,True
+1070,Günün Yalanları,TR-nonIFCN,2020-08-10,0,True,1.0,False
+13840,Teyit,TR-IFCN,2020-08-10,0,True,1.0,False
+2112,Teyit,TR-IFCN,2020-08-11,0,True,1.0,False
+13829,Teyit,TR-IFCN,2020-08-12,238,False,0.0,False
+13832,Teyit,TR-IFCN,2020-08-14,11,False,0.0,True
+13821,Teyit,TR-IFCN,2020-08-14,0,True,1.0,True
+985,Teyit,TR-IFCN,2020-08-14,0,True,1.0,False
+2112,EN-IFCN,EN-IFCN,2020-08-14,3,False,0.0,False
+13823,Teyit,TR-IFCN,2020-08-15,0,True,1.0,False
+14023,EN-IFCN,EN-IFCN,2020-08-17,87,False,0.0,False
+1486,Teyit,TR-IFCN,2020-08-17,0,True,1.0,False
+443,EN-IFCN,EN-IFCN,2020-08-18,0,True,1.0,False
+2303,Teyit,TR-IFCN,2020-08-18,0,True,1.0,False
+13813,Teyit,TR-IFCN,2020-08-19,1232,False,0.0,False
+13812,Malumatfuruş,TR-nonIFCN,2020-08-19,0,True,1.0,True
+14803,Malumatfuruş,TR-nonIFCN,2020-08-19,567,False,0.0,False
+1666,EN-IFCN,EN-IFCN,2020-08-20,0,True,1.0,False
+13812,Teyit,TR-IFCN,2020-08-20,1,False,0.0,True
+13802,Teyit,TR-IFCN,2020-08-25,15,False,0.0,True
+7862,Malumatfuruş,TR-nonIFCN,2020-08-26,223,False,0.0,False
+13821,Malumatfuruş,TR-nonIFCN,2020-09-05,22,False,0.0,True
+1314,Teyit,TR-IFCN,2020-09-19,0,True,1.0,False
+15188,Malumatfuruş,TR-nonIFCN,2020-09-21,1000,False,0.0,False
+1319,Malumatfuruş,TR-nonIFCN,2020-09-23,0,True,1.0,False
+1395,EN-IFCN,EN-IFCN,2020-09-24,0,True,1.0,False
+1068,Teyit,TR-IFCN,2020-09-25,0,True,1.0,False
+13840,EN-IFCN,EN-IFCN,2020-09-30,51,False,0.0,False
+1617,EN-IFCN,EN-IFCN,2020-10-01,0,True,1.0,False
+13710,Teyit,TR-IFCN,2020-10-03,352,False,0.0,False
+13709,Teyit,TR-IFCN,2020-10-03,0,True,1.0,False
+13713,Teyit,TR-IFCN,2020-10-06,545,False,0.0,False
+13701,Günün Yalanları,TR-nonIFCN,2020-10-08,0,True,1.0,True
+13701,Teyit,TR-IFCN,2020-10-09,1,False,0.0,True
+13685,Teyit,TR-IFCN,2020-10-11,150,False,0.0,False
+80,Malumatfuruş,TR-nonIFCN,2020-10-14,0,True,1.0,False
+9433,Teyit,TR-IFCN,2020-10-14,0,True,1.0,False
+12261,Malumatfuruş,TR-nonIFCN,2020-10-16,0,True,1.0,False
+738,Teyit,TR-IFCN,2020-10-16,0,True,1.0,False
+8388,Günün Yalanları,TR-nonIFCN,2020-10-16,0,True,1.0,False
+342,Teyit,TR-IFCN,2020-10-22,0,True,1.0,False
+10972,EN-IFCN,EN-IFCN,2020-10-24,0,True,1.0,False
+13656,Teyit,TR-IFCN,2020-10-25,0,True,1.0,False
+13661,Teyit,TR-IFCN,2020-10-25,0,True,1.0,False
+13663,Teyit,TR-IFCN,2020-10-26,0,True,1.0,False
+3309,Malumatfuruş,TR-nonIFCN,2020-10-26,1252,False,0.0,False
+13645,Teyit,TR-IFCN,2020-10-27,320,False,0.0,False
+466,EN-IFCN,EN-IFCN,2020-10-28,0,True,1.0,False
+10972,Malumatfuruş,TR-nonIFCN,2020-10-28,4,False,0.0,False
+7921,Malumatfuruş,TR-nonIFCN,2020-10-29,0,True,1.0,False
+10084,Malumatfuruş,TR-nonIFCN,2020-11-08,0,True,1.0,False
+13616,Teyit,TR-IFCN,2020-11-09,0,True,0.5,True
+13616,Malumatfuruş,TR-nonIFCN,2020-11-09,0,True,0.5,True
+13610,Günün Yalanları,TR-nonIFCN,2020-11-10,0,True,1.0,True
+13610,Teyit,TR-IFCN,2020-11-11,1,False,0.0,True
+883,Malumatfuruş,TR-nonIFCN,2020-11-16,0,True,1.0,False
+13603,Teyit,TR-IFCN,2020-11-19,0,True,1.0,False
+125,Teyit,TR-IFCN,2020-11-20,275,False,0.0,False
+13591,Teyit,TR-IFCN,2020-11-20,0,True,1.0,False
+2107,Teyit,TR-IFCN,2020-11-21,0,True,1.0,False
+846,Malumatfuruş,TR-nonIFCN,2020-11-22,3926,False,0.0,False
+2213,EN-IFCN,EN-IFCN,2020-11-24,0,True,1.0,False
+12914,EN-IFCN,EN-IFCN,2020-11-24,0,True,1.0,False
+10645,Malumatfuruş,TR-nonIFCN,2020-11-28,0,True,1.0,False
+13574,Malumatfuruş,TR-nonIFCN,2020-11-29,0,True,1.0,True
+1709,Teyit,TR-IFCN,2020-11-30,0,True,1.0,False
+13574,EN-IFCN,EN-IFCN,2020-12-02,3,False,0.0,True
+13574,Teyit,TR-IFCN,2020-12-03,4,False,0.0,True
+13560,Teyit,TR-IFCN,2020-12-08,278,False,0.0,False
+1538,Doğruluk Payı,TR-IFCN,2020-12-08,264,False,0.0,False
+1970,EN-IFCN,EN-IFCN,2020-12-10,0,True,1.0,False
+1627,Teyit,TR-IFCN,2020-12-10,227,False,0.0,False
+13549,Teyit,TR-IFCN,2020-12-11,0,True,1.0,False
+12917,EN-IFCN,EN-IFCN,2020-12-12,0,True,1.0,False
+475,Malumatfuruş,TR-nonIFCN,2020-12-13,0,True,1.0,False
+1549,Doğruluk Payı,TR-IFCN,2020-12-16,0,True,1.0,True
+490,Doğruluk Payı,TR-IFCN,2020-12-16,0,True,1.0,False
+1555,Teyit,TR-IFCN,2020-12-17,0,True,1.0,True
+13541,Teyit,TR-IFCN,2020-12-21,0,True,1.0,False
+699,Teyit,TR-IFCN,2020-12-21,3518,False,0.0,False
+12301,Malumatfuruş,TR-nonIFCN,2020-12-21,0,True,1.0,False
+1555,Doğruluk Payı,TR-IFCN,2020-12-22,5,False,0.0,True
+7985,Malumatfuruş,TR-nonIFCN,2020-12-22,330,False,0.0,False
+603,Doğruluk Payı,TR-IFCN,2020-12-23,149,False,0.0,False
+9182,EN-IFCN,EN-IFCN,2020-12-23,0,True,1.0,False
+1559,Doğruluk Payı,TR-IFCN,2020-12-24,160,False,0.0,False
+1549,Teyit,TR-IFCN,2020-12-25,9,False,0.0,True
+1569,Malumatfuruş,TR-nonIFCN,2020-12-31,0,True,0.5,True
+1569,Teyit,TR-IFCN,2020-12-31,0,True,0.5,True
+1590,Teyit,TR-IFCN,2021-01-01,0,True,1.0,False
+430,Malumatfuruş,TR-nonIFCN,2021-01-04,0,True,1.0,False
+13510,Teyit,TR-IFCN,2021-01-05,0,True,0.5,True
+13510,Malumatfuruş,TR-nonIFCN,2021-01-05,0,True,0.5,True
+6800,Malumatfuruş,TR-nonIFCN,2021-01-06,313,False,0.0,False
+13513,Teyit,TR-IFCN,2021-01-07,218,False,0.0,False
+13500,Teyit,TR-IFCN,2021-01-07,0,True,1.0,True
+1569,Doğruluk Payı,TR-IFCN,2021-01-08,8,False,0.0,True
+15050,Malumatfuruş,TR-nonIFCN,2021-01-10,944,False,0.0,False
+15329,Malumatfuruş,TR-nonIFCN,2021-01-11,3052,False,0.0,False
+13500,EN-IFCN,EN-IFCN,2021-01-11,4,False,0.0,True
+1579,Doğruluk Payı,TR-IFCN,2021-01-12,0,True,1.0,True
+1590,Doğruluk Payı,TR-IFCN,2021-01-14,13,False,0.0,False
+12159,Malumatfuruş,TR-nonIFCN,2021-01-16,0,True,1.0,False
+1579,Teyit,TR-IFCN,2021-01-17,5,False,0.0,True
+14213,EN-IFCN,EN-IFCN,2021-01-18,328,False,0.0,False
+14095,EN-IFCN,EN-IFCN,2021-01-18,276,False,0.0,False
+342,Doğruluk Payı,TR-IFCN,2021-01-19,89,False,0.0,False
+1592,Doğruluk Payı,TR-IFCN,2021-01-19,0,True,1.0,True
+1593,Teyit,TR-IFCN,2021-01-19,0,True,1.0,True
+2131,EN-IFCN,EN-IFCN,2021-01-20,0,True,1.0,False
+1600,EN-IFCN,EN-IFCN,2021-01-20,0,True,1.0,True
+1592,Teyit,TR-IFCN,2021-01-20,1,False,0.0,True
+1593,Doğruluk Payı,TR-IFCN,2021-01-20,1,False,0.0,True
+2131,Malumatfuruş,TR-nonIFCN,2021-01-21,1,False,0.0,False
+917,Teyit,TR-IFCN,2021-01-21,0,True,1.0,False
+1600,Teyit,TR-IFCN,2021-01-21,1,False,0.0,True
+13470,EN-IFCN,EN-IFCN,2021-01-21,0,True,1.0,True
+1600,Malumatfuruş,TR-nonIFCN,2021-01-21,1,False,0.0,True
+1600,Doğruluk Payı,TR-IFCN,2021-01-22,2,False,0.0,True
+13470,Teyit,TR-IFCN,2021-01-22,1,False,0.0,True
+1606,Doğruluk Payı,TR-IFCN,2021-01-22,0,True,1.0,False
+1022,Teyit,TR-IFCN,2021-01-25,0,True,1.0,False
+2529,Malumatfuruş,TR-nonIFCN,2021-01-25,0,True,1.0,False
+181,Malumatfuruş,TR-nonIFCN,2021-01-26,0,True,1.0,False
+14895,Malumatfuruş,TR-nonIFCN,2021-01-27,806,False,0.0,False
+210,Doğruluk Payı,TR-IFCN,2021-01-27,0,True,1.0,False
+13457,Teyit,TR-IFCN,2021-01-28,0,True,1.0,False
+8027,Malumatfuruş,TR-nonIFCN,2021-01-28,0,True,1.0,False
+1195,Teyit,TR-IFCN,2021-01-30,0,True,1.0,False
+1042,Malumatfuruş,TR-nonIFCN,2021-01-30,645,False,0.0,False
+12377,Malumatfuruş,TR-nonIFCN,2021-01-31,0,True,1.0,False
+13446,Teyit,TR-IFCN,2021-02-03,0,True,0.5,True
+13446,Malumatfuruş,TR-nonIFCN,2021-02-03,0,True,0.5,True
+13661,EN-IFCN,EN-IFCN,2021-02-03,101,False,0.0,False
+322,EN-IFCN,EN-IFCN,2021-02-03,0,True,1.0,False
+1617,Doğruluk Payı,TR-IFCN,2021-02-04,126,False,0.0,False
+702,Teyit,TR-IFCN,2021-02-04,0,True,1.0,False
+1627,Doğruluk Payı,TR-IFCN,2021-02-08,287,False,0.0,False
+9149,EN-IFCN,EN-IFCN,2021-02-10,0,True,1.0,False
+13398,Malumatfuruş,TR-nonIFCN,2021-02-10,0,True,1.0,False
+13373,Malumatfuruş,TR-nonIFCN,2021-02-10,0,True,1.0,False
+12269,Malumatfuruş,TR-nonIFCN,2021-02-10,0,True,1.0,False
+1625,Doğruluk Payı,TR-IFCN,2021-02-10,1301,False,0.0,False
+1828,EN-IFCN,EN-IFCN,2021-02-11,0,True,1.0,False
+1726,EN-IFCN,EN-IFCN,2021-02-11,0,True,1.0,False
+13549,EN-IFCN,EN-IFCN,2021-02-12,63,False,0.0,False
+1343,Malumatfuruş,TR-nonIFCN,2021-02-12,0,True,1.0,False
+13430,Teyit,TR-IFCN,2021-02-14,0,True,1.0,False
+622,Teyit,TR-IFCN,2021-02-15,0,True,1.0,False
+696,Doğruluk Payı,TR-IFCN,2021-02-15,0,True,1.0,False
+12997,Malumatfuruş,TR-nonIFCN,2021-02-15,0,True,1.0,False
+1637,Doğruluk Payı,TR-IFCN,2021-02-16,0,True,1.0,True
+917,Malumatfuruş,TR-nonIFCN,2021-02-16,26,False,0.0,False
+1633,Doğruluk Payı,TR-IFCN,2021-02-16,215,False,0.0,False
+946,EN-IFCN,EN-IFCN,2021-02-16,0,True,1.0,False
+1058,Malumatfuruş,TR-nonIFCN,2021-02-17,1273,False,0.0,False
+1646,Doğruluk Payı,TR-IFCN,2021-02-17,0,True,1.0,False
+5137,Doğruluk Payı,TR-IFCN,2021-02-19,1778,False,0.0,False
+13419,Malumatfuruş,TR-nonIFCN,2021-02-20,0,True,1.0,True
+1653,Doğruluk Payı,TR-IFCN,2021-02-20,235,False,0.0,False
+12856,EN-IFCN,EN-IFCN,2021-02-22,0,True,1.0,False
+13415,Teyit,TR-IFCN,2021-02-22,0,True,1.0,True
+13419,Teyit,TR-IFCN,2021-02-23,3,False,0.0,True
+1637,Teyit,TR-IFCN,2021-02-24,8,False,0.0,True
+13398,EN-IFCN,EN-IFCN,2021-02-25,15,False,0.0,False
+1658,Doğruluk Payı,TR-IFCN,2021-02-25,0,True,1.0,False
+10843,EN-IFCN,EN-IFCN,2021-02-26,0,True,1.0,False
+1663,Doğruluk Payı,TR-IFCN,2021-02-26,261,False,0.0,False
+1664,Doğruluk Payı,TR-IFCN,2021-02-26,0,True,0.5,True
+803,Teyit,TR-IFCN,2021-02-26,0,True,1.0,False
+1664,Malumatfuruş,TR-nonIFCN,2021-02-26,0,True,0.5,True
+13415,EN-IFCN,EN-IFCN,2021-02-27,5,False,0.0,True
+13398,Teyit,TR-IFCN,2021-02-27,17,False,0.0,False
+1666,Doğruluk Payı,TR-IFCN,2021-03-01,193,False,0.0,False
+1668,Doğruluk Payı,TR-IFCN,2021-03-01,0,True,1.0,True
+210,Teyit,TR-IFCN,2021-03-02,34,False,0.0,False
+803,Malumatfuruş,TR-nonIFCN,2021-03-02,4,False,0.0,False
+1023,Malumatfuruş,TR-nonIFCN,2021-03-03,1031,False,0.0,False
+1438,EN-IFCN,EN-IFCN,2021-03-03,0,True,1.0,False
+803,EN-IFCN,EN-IFCN,2021-03-03,5,False,0.0,False
+1678,Teyit,TR-IFCN,2021-03-03,0,True,1.0,True
+1671,Doğruluk Payı,TR-IFCN,2021-03-04,0,True,1.0,False
+5940,EN-IFCN,EN-IFCN,2021-03-04,0,True,1.0,False
+1676,Doğruluk Payı,TR-IFCN,2021-03-04,0,True,1.0,True
+13385,Teyit,TR-IFCN,2021-03-05,0,True,1.0,False
+1668,Teyit,TR-IFCN,2021-03-05,4,False,0.0,True
+1672,Doğruluk Payı,TR-IFCN,2021-03-05,0,True,1.0,False
+1676,Teyit,TR-IFCN,2021-03-08,4,False,0.0,True
+1678,Doğruluk Payı,TR-IFCN,2021-03-09,6,False,0.0,True
+8127,Malumatfuruş,TR-nonIFCN,2021-03-10,0,True,1.0,False
+13362,Malumatfuruş,TR-nonIFCN,2021-03-10,0,True,1.0,True
+1680,Doğruluk Payı,TR-IFCN,2021-03-11,0,True,1.0,False
+1682,Doğruluk Payı,TR-IFCN,2021-03-16,0,True,1.0,False
+401,EN-IFCN,EN-IFCN,2021-03-17,0,True,1.0,False
+1691,Doğruluk Payı,TR-IFCN,2021-03-18,0,True,1.0,True
+1690,Doğruluk Payı,TR-IFCN,2021-03-19,261,False,0.0,False
+1691,Teyit,TR-IFCN,2021-03-20,2,False,0.0,True
+1696,Doğruluk Payı,TR-IFCN,2021-03-23,0,True,1.0,False
+13373,Teyit,TR-IFCN,2021-03-24,42,False,0.0,False
+1702,Doğruluk Payı,TR-IFCN,2021-03-24,0,True,1.0,False
+13217,EN-IFCN,EN-IFCN,2021-03-25,0,True,1.0,False
+1715,Teyit,TR-IFCN,2021-03-25,0,True,1.0,True
+1703,Doğruluk Payı,TR-IFCN,2021-03-25,0,True,1.0,True
+1698,Doğruluk Payı,TR-IFCN,2021-03-25,0,True,1.0,True
+1710,Doğruluk Payı,TR-IFCN,2021-03-29,0,True,1.0,True
+13362,Teyit,TR-IFCN,2021-03-30,20,False,0.0,True
+1715,Doğruluk Payı,TR-IFCN,2021-03-31,6,False,0.0,True
+1703,Teyit,TR-IFCN,2021-03-31,6,False,0.0,True
+1709,Doğruluk Payı,TR-IFCN,2021-03-31,121,False,0.0,False
+1716,Doğruluk Payı,TR-IFCN,2021-04-01,0,True,1.0,True
+1137,Teyit,TR-IFCN,2021-04-05,0,True,1.0,False
+1716,Malumatfuruş,TR-nonIFCN,2021-04-08,7,False,0.0,True
+1720,Doğruluk Payı,TR-IFCN,2021-04-09,546,False,0.0,False
+1726,Doğruluk Payı,TR-IFCN,2021-04-09,57,False,0.0,False
+1070,Malumatfuruş,TR-nonIFCN,2021-04-11,244,False,0.0,False
+13340,Teyit,TR-IFCN,2021-04-12,474,False,0.0,False
+15125,Malumatfuruş,TR-nonIFCN,2021-04-14,1099,False,0.0,False
+9182,Malumatfuruş,TR-nonIFCN,2021-04-15,113,False,0.0,False
+603,Malumatfuruş,TR-nonIFCN,2021-04-15,262,False,0.0,False
+1731,Doğruluk Payı,TR-IFCN,2021-04-15,0,True,1.0,True
+1606,Malumatfuruş,TR-nonIFCN,2021-04-15,83,False,0.0,False
+8127,EN-IFCN,EN-IFCN,2021-04-16,37,False,0.0,False
+1710,Teyit,TR-IFCN,2021-04-17,19,False,0.0,True
+15396,Malumatfuruş,TR-nonIFCN,2021-04-17,1488,False,0.0,False
+12560,Malumatfuruş,TR-nonIFCN,2021-04-18,0,True,1.0,False
+1698,Teyit,TR-IFCN,2021-04-20,26,False,0.0,True
+13318,Malumatfuruş,TR-nonIFCN,2021-04-23,0,True,1.0,True
+1758,Teyit,TR-IFCN,2021-04-24,0,True,1.0,True
+13318,Teyit,TR-IFCN,2021-04-25,2,False,0.0,True
+13305,Malumatfuruş,TR-nonIFCN,2021-04-26,0,True,1.0,True
+1731,Teyit,TR-IFCN,2021-04-27,12,False,0.0,True
+13321,Teyit,TR-IFCN,2021-04-27,0,True,0.5,True
+13321,Malumatfuruş,TR-nonIFCN,2021-04-27,0,True,0.5,True
+13308,Teyit,TR-IFCN,2021-04-27,317,False,0.0,False
+1511,Doğrula,TR-IFCN,2021-04-28,0,True,1.0,True
+13305,Teyit,TR-IFCN,2021-04-28,2,False,0.0,True
+1758,Doğruluk Payı,TR-IFCN,2021-04-28,4,False,0.0,True
+229,Doğruluk Payı,TR-IFCN,2021-04-28,0,True,1.0,False
+14213,Malumatfuruş,TR-nonIFCN,2021-04-29,429,False,0.0,False
+3332,Malumatfuruş,TR-nonIFCN,2021-04-29,0,True,1.0,False
+1756,Doğruluk Payı,TR-IFCN,2021-04-29,0,True,1.0,False
+1757,Doğruluk Payı,TR-IFCN,2021-04-30,1508,False,0.0,False
+11424,EN-IFCN,EN-IFCN,2021-04-30,0,True,1.0,False
+1759,Doğruluk Payı,TR-IFCN,2021-04-30,0,True,1.0,False
+13278,Malumatfuruş,TR-nonIFCN,2021-05-01,576,False,0.0,False
+1511,Teyit,TR-IFCN,2021-05-01,3,False,0.0,True
+1762,Teyit,TR-IFCN,2021-05-02,0,True,1.0,True
+1702,Teyit,TR-IFCN,2021-05-03,40,False,0.0,False
+1762,Doğruluk Payı,TR-IFCN,2021-05-04,2,False,0.0,True
+2029,EN-IFCN,EN-IFCN,2021-05-04,0,True,1.0,False
+13210,EN-IFCN,EN-IFCN,2021-05-07,0,True,1.0,False
+14033,Malumatfuruş,TR-nonIFCN,2021-05-09,354,False,0.0,False
+1498,Doğrula,TR-IFCN,2021-05-10,391,False,0.0,False
+1779,Doğruluk Payı,TR-IFCN,2021-05-10,448,False,0.0,False
+13291,Teyit,TR-IFCN,2021-05-11,0,True,0.5,True
+13291,Malumatfuruş,TR-nonIFCN,2021-05-11,0,True,0.5,True
+12742,Malumatfuruş,TR-nonIFCN,2021-05-11,0,True,1.0,False
+13290,Teyit,TR-IFCN,2021-05-11,0,True,1.0,True
+206,Malumatfuruş,TR-nonIFCN,2021-05-12,0,True,1.0,False
+370,EN-IFCN,EN-IFCN,2021-05-13,0,True,1.0,False
+13278,Teyit,TR-IFCN,2021-05-16,591,False,0.0,False
+3303,EN-IFCN,EN-IFCN,2021-05-17,0,True,1.0,False
+1482,Teyit,TR-IFCN,2021-05-18,0,True,0.3333333333333333,True
+1983,EN-IFCN,EN-IFCN,2021-05-18,0,True,1.0,False
+1482,Doğruluk Payı,TR-IFCN,2021-05-18,0,True,0.3333333333333333,True
+1482,Doğrula,TR-IFCN,2021-05-18,0,True,0.3333333333333333,True
+799,EN-IFCN,EN-IFCN,2021-05-19,0,True,1.0,False
+3448,Malumatfuruş,TR-nonIFCN,2021-05-20,0,True,1.0,False
+13290,EN-IFCN,EN-IFCN,2021-05-20,9,False,0.0,True
+1784,Doğruluk Payı,TR-IFCN,2021-05-20,1456,False,0.0,False
+1783,Doğruluk Payı,TR-IFCN,2021-05-20,0,True,1.0,False
+1781,Doğruluk Payı,TR-IFCN,2021-05-20,1445,False,0.0,False
+13656,Malumatfuruş,TR-nonIFCN,2021-05-21,208,False,0.0,False
+1786,Doğruluk Payı,TR-IFCN,2021-05-21,0,True,1.0,False
+13273,Teyit,TR-IFCN,2021-05-23,1354,False,0.0,False
+8406,EN-IFCN,EN-IFCN,2021-05-24,0,True,1.0,False
+1486,Doğrula,TR-IFCN,2021-05-24,280,False,0.0,False
+13276,Teyit,TR-IFCN,2021-05-25,0,True,1.0,False
+5570,Günün Yalanları,TR-nonIFCN,2021-05-25,0,True,1.0,False
+799,Doğruluk Payı,TR-IFCN,2021-05-25,6,False,0.0,False
+1488,Teyit,TR-IFCN,2021-05-25,0,True,0.5,True
+1488,Doğrula,TR-IFCN,2021-05-25,0,True,0.5,True
+1799,Doğruluk Payı,TR-IFCN,2021-05-26,0,True,1.0,True
+1799,Teyit,TR-IFCN,2021-05-27,1,False,0.0,True
+1666,Teyit,TR-IFCN,2021-05-27,280,False,0.0,False
+2650,EN-IFCN,EN-IFCN,2021-05-28,0,True,1.0,False
+13259,Teyit,TR-IFCN,2021-05-28,0,True,1.0,False
+1590,Malumatfuruş,TR-nonIFCN,2021-05-31,150,False,0.0,False
+2135,Teyit,TR-IFCN,2021-05-31,0,True,1.0,False
+1814,Doğruluk Payı,TR-IFCN,2021-06-02,630,False,0.0,False
+1475,Doğrula,TR-IFCN,2021-06-02,0,True,1.0,True
+1475,Teyit,TR-IFCN,2021-06-03,1,False,0.0,True
+14072,EN-IFCN,EN-IFCN,2021-06-04,392,False,0.0,False
+1195,Doğruluk Payı,TR-IFCN,2021-06-07,128,False,0.0,False
+388,EN-IFCN,EN-IFCN,2021-06-07,0,True,1.0,False
+898,EN-IFCN,EN-IFCN,2021-06-09,0,True,1.0,False
+1820,Doğruluk Payı,TR-IFCN,2021-06-11,0,True,1.0,True
+1822,Doğruluk Payı,TR-IFCN,2021-06-11,0,True,1.0,False
+13229,Malumatfuruş,TR-nonIFCN,2021-06-12,0,True,1.0,True
+1462,Doğrula,TR-IFCN,2021-06-14,0,True,1.0,True
+1820,Teyit,TR-IFCN,2021-06-15,4,False,0.0,True
+1828,Doğruluk Payı,TR-IFCN,2021-06-15,124,False,0.0,False
+1825,Doğruluk Payı,TR-IFCN,2021-06-15,0,True,1.0,False
+1853,Teyit,TR-IFCN,2021-06-15,0,True,1.0,True
+1834,Doğruluk Payı,TR-IFCN,2021-06-17,3092,False,0.0,False
+2372,Teyit,TR-IFCN,2021-06-17,0,True,1.0,False
+1833,Teyit,TR-IFCN,2021-06-18,0,True,1.0,True
+1859,Teyit,TR-IFCN,2021-06-20,0,True,1.0,True
+8027,EN-IFCN,EN-IFCN,2021-06-21,144,False,0.0,False
+1786,Teyit,TR-IFCN,2021-06-22,32,False,0.0,False
+13229,Teyit,TR-IFCN,2021-06-22,10,False,0.0,True
+13236,Teyit,TR-IFCN,2021-06-22,0,True,1.0,False
+11020,EN-IFCN,EN-IFCN,2021-06-23,0,True,1.0,False
+1837,Doğruluk Payı,TR-IFCN,2021-06-23,0,True,1.0,True
+1462,Teyit,TR-IFCN,2021-06-24,10,False,0.0,True
+1837,Teyit,TR-IFCN,2021-06-24,1,False,0.0,True
+1833,Doğruluk Payı,TR-IFCN,2021-06-24,6,False,0.0,True
+1459,Teyit,TR-IFCN,2021-06-25,0,True,0.3333333333333333,True
+1438,Doğrula,TR-IFCN,2021-06-25,114,False,0.0,False
+1666,Doğrula,TR-IFCN,2021-06-25,309,False,0.0,False
+1459,Doğruluk Payı,TR-IFCN,2021-06-25,0,True,0.3333333333333333,True
+1459,Doğrula,TR-IFCN,2021-06-25,0,True,0.3333333333333333,True
+1842,Doğruluk Payı,TR-IFCN,2021-06-25,0,True,1.0,True
+12265,Malumatfuruş,TR-nonIFCN,2021-06-25,0,True,1.0,False
+1438,Malumatfuruş,TR-nonIFCN,2021-06-26,115,False,0.0,False
+2226,EN-IFCN,EN-IFCN,2021-06-26,0,True,1.0,False
+1438,Teyit,TR-IFCN,2021-06-26,115,False,0.0,False
+13210,Teyit,TR-IFCN,2021-06-26,50,False,0.0,False
+1842,Teyit,TR-IFCN,2021-06-26,1,False,0.0,True
+13217,Teyit,TR-IFCN,2021-06-28,95,False,0.0,False
+1853,Doğruluk Payı,TR-IFCN,2021-06-28,13,False,0.0,True
+193,Doğruluk Payı,TR-IFCN,2021-06-28,336,False,0.0,False
+1849,Doğruluk Payı,TR-IFCN,2021-06-29,0,True,1.0,True
+13180,EN-IFCN,EN-IFCN,2021-06-30,0,True,1.0,True
+1849,Teyit,TR-IFCN,2021-07-01,2,False,0.0,True
+13190,Malumatfuruş,TR-nonIFCN,2021-07-01,0,True,1.0,True
+782,Teyit,TR-IFCN,2021-07-02,0,True,1.0,False
+1446,Doğrula,TR-IFCN,2021-07-02,0,True,1.0,True
+1856,Teyit,TR-IFCN,2021-07-03,0,True,1.0,True
+13190,Teyit,TR-IFCN,2021-07-05,4,False,0.0,True
+1859,Doğruluk Payı,TR-IFCN,2021-07-05,15,False,0.0,True
+13180,Malumatfuruş,TR-nonIFCN,2021-07-06,6,False,0.0,True
+1856,Doğruluk Payı,TR-IFCN,2021-07-06,3,False,0.0,True
+1876,Malumatfuruş,TR-nonIFCN,2021-07-07,0,True,1.0,True
+1862,Doğruluk Payı,TR-IFCN,2021-07-07,0,True,1.0,False
+1877,EN-IFCN,EN-IFCN,2021-07-08,0,True,1.0,True
+13180,Doğruluk Payı,TR-IFCN,2021-07-08,8,False,0.0,True
+1867,Doğruluk Payı,TR-IFCN,2021-07-08,0,True,1.0,False
+1433,Doğrula,TR-IFCN,2021-07-08,0,True,1.0,False
+828,Doğruluk Payı,TR-IFCN,2021-07-08,2049,False,0.0,False
+1446,Teyit,TR-IFCN,2021-07-08,6,False,0.0,True
+13180,Teyit,TR-IFCN,2021-07-09,9,False,0.0,True
+1434,Doğrula,TR-IFCN,2021-07-09,508,False,0.0,False
+1859,Malumatfuruş,TR-nonIFCN,2021-07-09,19,False,0.0,True
+1433,Malumatfuruş,TR-nonIFCN,2021-07-11,3,False,0.0,False
+15009,Malumatfuruş,TR-nonIFCN,2021-07-12,1097,False,0.0,False
+1421,Teyit,TR-IFCN,2021-07-12,0,True,1.0,False
+1877,Doğruluk Payı,TR-IFCN,2021-07-12,4,False,0.0,True
+12360,EN-IFCN,EN-IFCN,2021-07-13,0,True,1.0,False
+1971,EN-IFCN,EN-IFCN,2021-07-13,369,False,0.0,False
+2469,EN-IFCN,EN-IFCN,2021-07-13,0,True,1.0,False
+1876,Doğruluk Payı,TR-IFCN,2021-07-13,6,False,0.0,True
+1876,Teyit,TR-IFCN,2021-07-14,7,False,0.0,True
+1885,Doğruluk Payı,TR-IFCN,2021-07-14,0,True,1.0,False
+1880,Doğruluk Payı,TR-IFCN,2021-07-14,716,False,0.0,False
+13170,Malumatfuruş,TR-nonIFCN,2021-07-17,0,True,0.5,True
+13170,Teyit,TR-IFCN,2021-07-17,0,True,0.5,True
+8388,Doğrula,TR-IFCN,2021-07-18,275,False,0.0,False
+1421,Doğrula,TR-IFCN,2021-07-19,7,False,0.0,False
+1898,EN-IFCN,EN-IFCN,2021-07-21,0,True,1.0,True
+13167,Teyit,TR-IFCN,2021-07-25,0,True,1.0,True
+2169,Malumatfuruş,TR-nonIFCN,2021-07-26,0,True,1.0,False
+1425,Doğrula,TR-IFCN,2021-07-26,0,True,1.0,True
+13591,EN-IFCN,EN-IFCN,2021-07-26,248,False,0.0,False
+176,Doğrula,TR-IFCN,2021-07-26,907,False,0.0,False
+1186,EN-IFCN,EN-IFCN,2021-07-27,0,True,1.0,False
+1888,Doğruluk Payı,TR-IFCN,2021-07-27,792,False,0.0,False
+1425,Doğruluk Payı,TR-IFCN,2021-07-27,1,False,0.0,True
+13152,Teyit,TR-IFCN,2021-07-27,0,True,1.0,False
+1898,Doğruluk Payı,TR-IFCN,2021-07-28,7,False,0.0,True
+1322,Teyit,TR-IFCN,2021-07-28,0,True,1.0,False
+13150,Teyit,TR-IFCN,2021-07-28,0,True,1.0,True
+13156,Teyit,TR-IFCN,2021-07-29,0,True,1.0,True
+856,Doğruluk Payı,TR-IFCN,2021-07-29,0,True,1.0,False
+1902,Doğruluk Payı,TR-IFCN,2021-07-29,0,True,1.0,False
+13150,EN-IFCN,EN-IFCN,2021-07-30,2,False,0.0,True
+13893,Doğrula,TR-IFCN,2021-07-30,372,False,0.0,False
+13167,EN-IFCN,EN-IFCN,2021-07-30,5,False,0.0,True
+15255,EN-IFCN,EN-IFCN,2021-07-30,1397,False,0.0,False
+14498,Malumatfuruş,TR-nonIFCN,2021-07-31,663,False,0.0,False
+856,Teyit,TR-IFCN,2021-08-02,4,False,0.0,False
+1395,Doğrula,TR-IFCN,2021-08-04,314,False,0.0,False
+2126,EN-IFCN,EN-IFCN,2021-08-04,0,True,1.0,False
+1917,EN-IFCN,EN-IFCN,2021-08-04,0,True,1.0,True
+1914,Malumatfuruş,TR-nonIFCN,2021-08-04,0,True,1.0,True
+1914,Doğruluk Payı,TR-IFCN,2021-08-05,1,False,0.0,True
+1914,Teyit,TR-IFCN,2021-08-05,1,False,0.0,True
+1666,Malumatfuruş,TR-nonIFCN,2021-08-06,351,False,0.0,False
+1917,Doğruluk Payı,TR-IFCN,2021-08-06,2,False,0.0,True
+1404,Doğrula,TR-IFCN,2021-08-07,0,True,1.0,False
+12526,EN-IFCN,EN-IFCN,2021-08-08,0,True,1.0,False
+2446,EN-IFCN,EN-IFCN,2021-08-09,0,True,1.0,False
+4773,Malumatfuruş,TR-nonIFCN,2021-08-09,747,False,0.0,False
+1917,Teyit,TR-IFCN,2021-08-09,5,False,0.0,True
+1912,Doğruluk Payı,TR-IFCN,2021-08-10,0,True,1.0,False
+13127,Teyit,TR-IFCN,2021-08-11,0,True,0.5,True
+13127,Malumatfuruş,TR-nonIFCN,2021-08-11,0,True,0.5,True
+1912,Teyit,TR-IFCN,2021-08-12,2,False,0.0,False
+4328,Teyit,TR-IFCN,2021-08-14,0,True,1.0,False
+1393,Malumatfuruş,TR-nonIFCN,2021-08-14,0,True,1.0,True
+1393,Doğrula,TR-IFCN,2021-08-15,1,False,0.0,True
+1938,EN-IFCN,EN-IFCN,2021-08-16,0,True,1.0,True
+11440,Doğrula,TR-IFCN,2021-08-16,0,True,1.0,False
+15121,Malumatfuruş,TR-nonIFCN,2021-08-16,1235,False,0.0,False
+1929,EN-IFCN,EN-IFCN,2021-08-16,0,True,1.0,True
+1375,Doğrula,TR-IFCN,2021-08-17,0,True,1.0,True
+1378,Malumatfuruş,TR-nonIFCN,2021-08-17,0,True,1.0,True
+1948,Malumatfuruş,TR-nonIFCN,2021-08-17,0,True,1.0,True
+1375,EN-IFCN,EN-IFCN,2021-08-18,1,False,0.0,True
+1948,EN-IFCN,EN-IFCN,2021-08-18,1,False,0.0,True
+1343,EN-IFCN,EN-IFCN,2021-08-18,187,False,0.0,False
+1378,Doğrula,TR-IFCN,2021-08-19,2,False,0.0,True
+1928,Doğruluk Payı,TR-IFCN,2021-08-19,0,True,0.5,True
+1932,Doğruluk Payı,TR-IFCN,2021-08-19,0,True,0.5,True
+13099,Teyit,TR-IFCN,2021-08-19,0,True,1.0,True
+1932,Malumatfuruş,TR-nonIFCN,2021-08-19,0,True,0.5,True
+1927,Doğruluk Payı,TR-IFCN,2021-08-19,881,False,0.0,False
+11440,EN-IFCN,EN-IFCN,2021-08-19,3,False,0.0,False
+1935,EN-IFCN,EN-IFCN,2021-08-19,0,True,1.0,True
+1928,EN-IFCN,EN-IFCN,2021-08-19,0,True,0.5,True
+13549,Malumatfuruş,TR-nonIFCN,2021-08-21,253,False,0.0,False
+13103,Teyit,TR-IFCN,2021-08-21,411,False,0.0,False
+1954,Malumatfuruş,TR-nonIFCN,2021-08-22,0,True,1.0,True
+13099,Malumatfuruş,TR-nonIFCN,2021-08-22,3,False,0.0,True
+11440,Doğruluk Payı,TR-IFCN,2021-08-23,7,False,0.0,False
+1382,Doğrula,TR-IFCN,2021-08-23,0,True,1.0,True
+1929,Doğruluk Payı,TR-IFCN,2021-08-23,7,False,0.0,True
+1935,Doğruluk Payı,TR-IFCN,2021-08-23,4,False,0.0,True
+1938,Doğruluk Payı,TR-IFCN,2021-08-23,7,False,0.0,True
+2136,EN-IFCN,EN-IFCN,2021-08-24,0,True,1.0,False
+3399,Teyit,TR-IFCN,2021-08-25,0,True,1.0,False
+1279,Doğruluk Payı,TR-IFCN,2021-08-25,525,False,0.0,False
+1948,Doğruluk Payı,TR-IFCN,2021-08-26,9,False,0.0,True
+1928,Teyit,TR-IFCN,2021-08-26,7,False,0.0,True
+2799,Teyit,TR-IFCN,2021-08-27,0,True,1.0,False
+13156,EN-IFCN,EN-IFCN,2021-08-27,29,False,0.0,True
+1382,Malumatfuruş,TR-nonIFCN,2021-08-28,5,False,0.0,True
+13099,EN-IFCN,EN-IFCN,2021-08-30,11,False,0.0,True
+12581,Doğruluk Payı,TR-IFCN,2021-08-31,0,True,1.0,False
+1954,Doğruluk Payı,TR-IFCN,2021-08-31,9,False,0.0,True
+13082,EN-IFCN,EN-IFCN,2021-08-31,0,True,1.0,True
+14409,EN-IFCN,EN-IFCN,2021-09-01,659,False,0.0,False
+1350,Teyit,TR-IFCN,2021-09-01,0,True,1.0,False
+10814,Malumatfuruş,TR-nonIFCN,2021-09-01,0,True,1.0,False
+13082,Malumatfuruş,TR-nonIFCN,2021-09-01,1,False,0.0,True
+10764,EN-IFCN,EN-IFCN,2021-09-01,0,True,1.0,False
+1371,Doğrula,TR-IFCN,2021-09-02,868,False,0.0,False
+1350,Doğrula,TR-IFCN,2021-09-02,1,False,0.0,False
+1356,EN-IFCN,EN-IFCN,2021-09-02,0,True,1.0,True
+13082,Teyit,TR-IFCN,2021-09-02,2,False,0.0,True
+6226,EN-IFCN,EN-IFCN,2021-09-02,0,True,1.0,False
+1356,Teyit,TR-IFCN,2021-09-03,1,False,0.0,True
+1991,Malumatfuruş,TR-nonIFCN,2021-09-05,0,True,1.0,True
+12138,EN-IFCN,EN-IFCN,2021-09-07,0,True,1.0,False
+1356,Doğruluk Payı,TR-IFCN,2021-09-07,5,False,0.0,True
+1356,Doğrula,TR-IFCN,2021-09-07,5,False,0.0,True
+1991,Teyit,TR-IFCN,2021-09-08,3,False,0.0,True
+1342,Teyit,TR-IFCN,2021-09-08,0,True,1.0,True
+11993,EN-IFCN,EN-IFCN,2021-09-09,0,True,1.0,False
+13075,Malumatfuruş,TR-nonIFCN,2021-09-10,0,True,1.0,True
+1339,Doğrula,TR-IFCN,2021-09-10,0,True,1.0,True
+1987,Doğrula,TR-IFCN,2021-09-10,0,True,1.0,False
+1350,Doğruluk Payı,TR-IFCN,2021-09-13,12,False,0.0,False
+1342,Doğrula,TR-IFCN,2021-09-13,5,False,0.0,True
+1345,Teyit,TR-IFCN,2021-09-13,0,True,1.0,False
+1316,Malumatfuruş,TR-nonIFCN,2021-09-13,0,True,1.0,False
+2603,EN-IFCN,EN-IFCN,2021-09-13,0,True,1.0,False
+1970,Doğruluk Payı,TR-IFCN,2021-09-13,277,False,0.0,False
+1965,Doğruluk Payı,TR-IFCN,2021-09-13,0,True,1.0,False
+3958,EN-IFCN,EN-IFCN,2021-09-14,0,True,1.0,False
+1345,Doğrula,TR-IFCN,2021-09-14,1,False,0.0,False
+1343,Doğrula,TR-IFCN,2021-09-14,214,False,0.0,False
+13075,Teyit,TR-IFCN,2021-09-14,4,False,0.0,True
+13152,EN-IFCN,EN-IFCN,2021-09-16,51,False,0.0,False
+13066,EN-IFCN,EN-IFCN,2021-09-16,0,True,1.0,True
+1339,Doğruluk Payı,TR-IFCN,2021-09-17,7,False,0.0,True
+12378,EN-IFCN,EN-IFCN,2021-09-17,0,True,1.0,False
+1971,Doğruluk Payı,TR-IFCN,2021-09-17,435,False,0.0,False
+1345,Doğruluk Payı,TR-IFCN,2021-09-17,4,False,0.0,False
+1983,Teyit,TR-IFCN,2021-09-20,125,False,0.0,False
+8351,EN-IFCN,EN-IFCN,2021-09-20,0,True,1.0,False
+13066,Teyit,TR-IFCN,2021-09-21,5,False,0.0,True
+898,Doğruluk Payı,TR-IFCN,2021-09-23,106,False,0.0,False
+14893,EN-IFCN,EN-IFCN,2021-09-23,1050,False,0.0,False
+1983,Doğruluk Payı,TR-IFCN,2021-09-23,128,False,0.0,False
+1987,Doğruluk Payı,TR-IFCN,2021-09-23,13,False,0.0,False
+1994,Doğruluk Payı,TR-IFCN,2021-09-23,1598,False,0.0,False
+2017,EN-IFCN,EN-IFCN,2021-09-23,0,True,1.0,True
+1991,Doğruluk Payı,TR-IFCN,2021-09-24,19,False,0.0,True
+1996,Doğruluk Payı,TR-IFCN,2021-09-24,0,True,1.0,False
+2000,EN-IFCN,EN-IFCN,2021-09-24,0,True,1.0,True
+1334,Doğrula,TR-IFCN,2021-09-24,0,True,1.0,True
+1334,Doğruluk Payı,TR-IFCN,2021-09-27,3,False,0.0,True
+1334,Teyit,TR-IFCN,2021-09-27,3,False,0.0,True
+1997,Doğruluk Payı,TR-IFCN,2021-09-27,7986,False,0.0,False
+1885,Malumatfuruş,TR-nonIFCN,2021-09-28,76,False,0.0,False
+1319,Doğrula,TR-IFCN,2021-09-28,370,False,0.0,False
+1318,Doğrula,TR-IFCN,2021-09-28,1056,False,0.0,False
+1902,EN-IFCN,EN-IFCN,2021-09-28,61,False,0.0,False
+13050,Teyit,TR-IFCN,2021-09-28,0,True,1.0,False
+987,Doğruluk Payı,TR-IFCN,2021-09-29,0,True,1.0,False
+2000,Doğruluk Payı,TR-IFCN,2021-09-29,5,False,0.0,True
+2013,EN-IFCN,EN-IFCN,2021-09-29,0,True,1.0,True
+15357,Günün Yalanları,TR-nonIFCN,2021-09-30,1619,False,0.0,False
+1322,Doğrula,TR-IFCN,2021-09-30,64,False,0.0,False
+2011,EN-IFCN,EN-IFCN,2021-10-04,0,True,1.0,True
+2007,Teyit,TR-IFCN,2021-10-04,0,True,1.0,True
+13041,Teyit,TR-IFCN,2021-10-05,572,False,0.0,False
+2011,Malumatfuruş,TR-nonIFCN,2021-10-05,1,False,0.0,True
+2015,EN-IFCN,EN-IFCN,2021-10-06,0,True,1.0,True
+2011,Teyit,TR-IFCN,2021-10-06,2,False,0.0,True
+2019,EN-IFCN,EN-IFCN,2021-10-06,0,True,1.0,False
+2028,EN-IFCN,EN-IFCN,2021-10-07,0,True,1.0,True
+2133,Teyit,TR-IFCN,2021-10-07,0,True,1.0,False
+1828,Malumatfuruş,TR-nonIFCN,2021-10-08,239,False,0.0,False
+6625,Malumatfuruş,TR-nonIFCN,2021-10-10,0,True,1.0,False
+2011,Doğruluk Payı,TR-IFCN,2021-10-11,7,False,0.0,True
+2007,Doğruluk Payı,TR-IFCN,2021-10-11,7,False,0.0,True
+1314,Doğrula,TR-IFCN,2021-10-11,387,False,0.0,False
+773,Malumatfuruş,TR-nonIFCN,2021-10-12,0,True,1.0,False
+2013,Doğruluk Payı,TR-IFCN,2021-10-12,13,False,0.0,True
+2126,Teyit,TR-IFCN,2021-10-12,69,False,0.0,False
+761,Teyit,TR-IFCN,2021-10-12,0,True,1.0,False
+2020,Teyit,TR-IFCN,2021-10-12,0,True,0.5,True
+2020,Doğruluk Payı,TR-IFCN,2021-10-12,0,True,0.5,True
+2017,Doğruluk Payı,TR-IFCN,2021-10-12,19,False,0.0,True
+1316,Doğrula,TR-IFCN,2021-10-13,30,False,0.0,False
+2019,Doğruluk Payı,TR-IFCN,2021-10-14,8,False,0.0,False
+2015,Doğruluk Payı,TR-IFCN,2021-10-14,8,False,0.0,True
+1275,Doğruluk Payı,TR-IFCN,2021-10-15,0,True,1.0,True
+13019,Teyit,TR-IFCN,2021-10-15,0,True,1.0,True
+2051,Teyit,TR-IFCN,2021-10-15,0,True,1.0,True
+13021,Teyit,TR-IFCN,2021-10-16,0,True,1.0,False
+2034,EN-IFCN,EN-IFCN,2021-10-16,0,True,1.0,True
+13014,Malumatfuruş,TR-nonIFCN,2021-10-18,0,True,1.0,True
+2028,Doğruluk Payı,TR-IFCN,2021-10-18,11,False,0.0,True
+14998,Malumatfuruş,TR-nonIFCN,2021-10-18,1179,False,0.0,False
+742,Doğruluk Payı,TR-IFCN,2021-10-18,896,False,0.0,False
+1316,Teyit,TR-IFCN,2021-10-18,35,False,0.0,False
+13026,Teyit,TR-IFCN,2021-10-18,0,True,1.0,True
+13019,Malumatfuruş,TR-nonIFCN,2021-10-18,3,False,0.0,True
+2027,Malumatfuruş,TR-nonIFCN,2021-10-19,0,True,0.5,True
+2027,Doğruluk Payı,TR-IFCN,2021-10-19,0,True,0.5,True
+13014,Teyit,TR-IFCN,2021-10-19,1,False,0.0,True
+1258,Doğruluk Payı,TR-IFCN,2021-10-19,842,False,0.0,False
+805,Teyit,TR-IFCN,2021-10-19,0,True,1.0,False
+2101,Teyit,TR-IFCN,2021-10-19,0,True,1.0,False
+2029,Doğruluk Payı,TR-IFCN,2021-10-19,168,False,0.0,False
+13210,Malumatfuruş,TR-nonIFCN,2021-10-20,166,False,0.0,False
+2028,Teyit,TR-IFCN,2021-10-20,13,False,0.0,True
+2028,Doğrula,TR-IFCN,2021-10-20,13,False,0.0,True
+1274,Teyit,TR-IFCN,2021-10-21,0,True,1.0,False
+2028,Malumatfuruş,TR-nonIFCN,2021-10-21,14,False,0.0,True
+1275,Doğrula,TR-IFCN,2021-10-22,7,False,0.0,True
+1274,Doğrula,TR-IFCN,2021-10-22,1,False,0.0,False
+3751,Teyit,TR-IFCN,2021-10-22,0,True,1.0,False
+13000,Teyit,TR-IFCN,2021-10-23,0,True,1.0,False
+1026,Doğruluk Payı,TR-IFCN,2021-10-25,1179,False,0.0,False
+1281,Malumatfuruş,TR-nonIFCN,2021-10-26,0,True,1.0,True
+1279,Doğrula,TR-IFCN,2021-10-26,587,False,0.0,False
+2034,Doğruluk Payı,TR-IFCN,2021-10-26,10,False,0.0,True
+1282,Teyit,TR-IFCN,2021-10-27,0,True,1.0,True
+14,Malumatfuruş,TR-nonIFCN,2021-10-27,772,False,0.0,False
+2051,Doğruluk Payı,TR-IFCN,2021-10-28,13,False,0.0,True
+1274,Doğruluk Payı,TR-IFCN,2021-10-28,7,False,0.0,False
+1281,Doğrula,TR-IFCN,2021-10-28,2,False,0.0,True
+14412,Malumatfuruş,TR-nonIFCN,2021-10-30,717,False,0.0,False
+1282,Doğrula,TR-IFCN,2021-10-31,4,False,0.0,True
+1263,Doğrula,TR-IFCN,2021-11-02,893,False,0.0,False
+15069,Malumatfuruş,TR-nonIFCN,2021-11-02,1257,False,0.0,False
+2056,Teyit,TR-IFCN,2021-11-02,0,True,1.0,True
+164,EN-IFCN,EN-IFCN,2021-11-02,0,True,1.0,False
+611,Malumatfuruş,TR-nonIFCN,2021-11-02,853,False,0.0,False
+2056,Malumatfuruş,TR-nonIFCN,2021-11-04,2,False,0.0,True
+2056,Doğruluk Payı,TR-IFCN,2021-11-04,2,False,0.0,True
+13026,EN-IFCN,EN-IFCN,2021-11-04,17,False,0.0,True
+2056,Doğrula,TR-IFCN,2021-11-04,2,False,0.0,True
+1267,Doğrula,TR-IFCN,2021-11-05,0,True,1.0,True
+1268,Doğrula,TR-IFCN,2021-11-05,0,True,1.0,True
+4768,Malumatfuruş,TR-nonIFCN,2021-11-08,1714,False,0.0,False
+1270,Doğrula,TR-IFCN,2021-11-08,0,True,1.0,False
+2054,EN-IFCN,EN-IFCN,2021-11-08,0,True,1.0,True
+12997,Teyit,TR-IFCN,2021-11-08,266,False,0.0,False
+1222,EN-IFCN,EN-IFCN,2021-11-09,0,True,1.0,True
+1268,Teyit,TR-IFCN,2021-11-09,4,False,0.0,True
+1222,Doğruluk Payı,TR-IFCN,2021-11-10,1,False,0.0,True
+2083,EN-IFCN,EN-IFCN,2021-11-10,0,True,1.0,True
+2111,EN-IFCN,EN-IFCN,2021-11-10,0,True,1.0,False
+2054,Doğruluk Payı,TR-IFCN,2021-11-10,2,False,0.0,True
+3876,Malumatfuruş,TR-nonIFCN,2021-11-10,0,True,1.0,False
+2065,Doğruluk Payı,TR-IFCN,2021-11-11,0,True,1.0,True
+2063,Doğruluk Payı,TR-IFCN,2021-11-12,1641,False,0.0,False
+11431,EN-IFCN,EN-IFCN,2021-11-15,0,True,1.0,False
+1233,EN-IFCN,EN-IFCN,2021-11-15,0,True,1.0,True
+2063,Teyit,TR-IFCN,2021-11-15,1644,False,0.0,False
+2106,Teyit,TR-IFCN,2021-11-15,0,True,1.0,True
+1258,Doğrula,TR-IFCN,2021-11-16,870,False,0.0,False
+2065,EN-IFCN,EN-IFCN,2021-11-16,5,False,0.0,True
+2098,Teyit,TR-IFCN,2021-11-16,0,True,1.0,True
+1222,Teyit,TR-IFCN,2021-11-17,8,False,0.0,True
+2079,Teyit,TR-IFCN,2021-11-17,0,True,1.0,True
+1261,Doğrula,TR-IFCN,2021-11-18,0,True,1.0,False
+2092,Malumatfuruş,TR-nonIFCN,2021-11-18,0,True,0.5,True
+2092,EN-IFCN,EN-IFCN,2021-11-18,0,True,0.5,True
+2054,Teyit,TR-IFCN,2021-11-19,11,False,0.0,True
+2088,Malumatfuruş,TR-nonIFCN,2021-11-20,0,True,1.0,True
+12940,Malumatfuruş,TR-nonIFCN,2021-11-20,0,True,1.0,True
+2088,Teyit,TR-IFCN,2021-11-22,2,False,0.0,True
+1270,Teyit,TR-IFCN,2021-11-22,14,False,0.0,False
+2077,Doğruluk Payı,TR-IFCN,2021-11-24,0,True,1.0,False
+2083,Doğruluk Payı,TR-IFCN,2021-11-24,14,False,0.0,True
+2129,Teyit,TR-IFCN,2021-11-24,0,True,1.0,False
+1658,Teyit,TR-IFCN,2021-11-24,272,False,0.0,False
+2078,Doğruluk Payı,TR-IFCN,2021-11-25,0,True,1.0,True
+1230,Teyit,TR-IFCN,2021-11-25,0,True,1.0,True
+2079,Doğruluk Payı,TR-IFCN,2021-11-25,8,False,0.0,True
+3603,Teyit,TR-IFCN,2021-11-26,0,True,1.0,False
+1230,Doğrula,TR-IFCN,2021-11-26,1,False,0.0,True
+14851,Doğrula,TR-IFCN,2021-11-26,2131,False,0.0,False
+12940,Teyit,TR-IFCN,2021-11-26,6,False,0.0,True
+2129,Malumatfuruş,TR-nonIFCN,2021-11-26,2,False,0.0,False
+1267,EN-IFCN,EN-IFCN,2021-11-26,21,False,0.0,True
+2147,Teyit,TR-IFCN,2021-11-28,0,True,1.0,False
+2088,EN-IFCN,EN-IFCN,2021-11-29,9,False,0.0,True
+2090,EN-IFCN,EN-IFCN,2021-11-29,0,True,1.0,True
+2088,Doğruluk Payı,TR-IFCN,2021-11-29,9,False,0.0,True
+2192,Malumatfuruş,TR-nonIFCN,2021-11-29,525,False,0.0,False
+12947,Teyit,TR-IFCN,2021-11-30,542,False,0.0,False
+2106,Doğruluk Payı,TR-IFCN,2021-11-30,15,False,0.0,True
+2098,Doğruluk Payı,TR-IFCN,2021-11-30,14,False,0.0,True
+2096,Doğruluk Payı,TR-IFCN,2021-11-30,0,True,1.0,False
+2092,Doğruluk Payı,TR-IFCN,2021-11-30,12,False,0.0,True
+12938,EN-IFCN,EN-IFCN,2021-11-30,0,True,1.0,True
+2090,Doğruluk Payı,TR-IFCN,2021-11-30,1,False,0.0,True
+1233,Doğrula,TR-IFCN,2021-11-30,15,False,0.0,True
+252,EN-IFCN,EN-IFCN,2021-11-30,731,False,0.0,False
+2167,Teyit,TR-IFCN,2021-12-02,0,True,1.0,False
+1010,EN-IFCN,EN-IFCN,2021-12-02,0,True,1.0,False
+12937,EN-IFCN,EN-IFCN,2021-12-02,0,True,1.0,True
+8351,Malumatfuruş,TR-nonIFCN,2021-12-02,73,False,0.0,False
+2101,Doğruluk Payı,TR-IFCN,2021-12-02,44,False,0.0,False
+2128,Malumatfuruş,TR-nonIFCN,2021-12-02,0,True,1.0,True
+12937,Doğruluk Payı,TR-IFCN,2021-12-03,1,False,0.0,True
+11266,Malumatfuruş,TR-nonIFCN,2021-12-05,0,True,1.0,False
+12937,Teyit,TR-IFCN,2021-12-05,3,False,0.0,True
+12938,Teyit,TR-IFCN,2021-12-07,7,False,0.0,True
+384,Teyit,TR-IFCN,2021-12-07,0,True,1.0,False
+2107,Doğruluk Payı,TR-IFCN,2021-12-07,381,False,0.0,False
+1987,Teyit,TR-IFCN,2021-12-08,89,False,0.0,False
+1222,Doğrula,TR-IFCN,2021-12-09,30,False,0.0,True
+1221,Doğrula,TR-IFCN,2021-12-09,0,True,1.0,True
+2383,Teyit,TR-IFCN,2021-12-10,0,True,1.0,False
+13021,Malumatfuruş,TR-nonIFCN,2021-12-11,56,False,0.0,False
+2112,Doğruluk Payı,TR-IFCN,2021-12-13,489,False,0.0,False
+2128,Teyit,TR-IFCN,2021-12-13,11,False,0.0,True
+12914,Malumatfuruş,TR-nonIFCN,2021-12-13,384,False,0.0,False
+302,Teyit,TR-IFCN,2021-12-15,0,True,1.0,False
+12914,Teyit,TR-IFCN,2021-12-15,386,False,0.0,False
+2111,Doğruluk Payı,TR-IFCN,2021-12-16,36,False,0.0,False
+12267,EN-IFCN,EN-IFCN,2021-12-16,0,True,1.0,False
+2139,EN-IFCN,EN-IFCN,2021-12-17,0,True,1.0,True
+2136,Teyit,TR-IFCN,2021-12-17,115,False,0.0,False
+12917,Teyit,TR-IFCN,2021-12-17,370,False,0.0,False
+12903,Teyit,TR-IFCN,2021-12-18,0,True,1.0,False
+5300,Malumatfuruş,TR-nonIFCN,2021-12-18,1563,False,0.0,False
+1210,Doğrula,TR-IFCN,2021-12-19,514,False,0.0,False
+2114,Doğruluk Payı,TR-IFCN,2021-12-21,0,True,1.0,True
+2123,Teyit,TR-IFCN,2021-12-22,0,True,0.5,True
+2123,Doğruluk Payı,TR-IFCN,2021-12-22,0,True,0.5,True
+2078,Malumatfuruş,TR-nonIFCN,2021-12-22,27,False,0.0,True
+2144,Teyit,TR-IFCN,2021-12-23,0,True,1.0,True
+1186,Teyit,TR-IFCN,2021-12-23,149,False,0.0,False
+2122,Doğruluk Payı,TR-IFCN,2021-12-23,0,True,0.5,True
+2122,Malumatfuruş,TR-nonIFCN,2021-12-23,0,True,0.5,True
+1196,Doğrula,TR-IFCN,2021-12-24,0,True,1.0,False
+1197,Malumatfuruş,TR-nonIFCN,2021-12-24,0,True,0.5,True
+1197,Doğrula,TR-IFCN,2021-12-24,0,True,0.5,True
+1779,EN-IFCN,EN-IFCN,2021-12-25,677,False,0.0,False
+1196,Malumatfuruş,TR-nonIFCN,2021-12-25,1,False,0.0,False
+2122,Teyit,TR-IFCN,2021-12-27,4,False,0.0,True
+2126,Doğruluk Payı,TR-IFCN,2021-12-27,145,False,0.0,False
+2128,Doğruluk Payı,TR-IFCN,2021-12-27,25,False,0.0,True
+2129,Doğruluk Payı,TR-IFCN,2021-12-27,33,False,0.0,False
+2139,Doğruluk Payı,TR-IFCN,2021-12-27,10,False,0.0,True
+2131,Doğruluk Payı,TR-IFCN,2021-12-27,341,False,0.0,False
+2136,Doğruluk Payı,TR-IFCN,2021-12-27,125,False,0.0,False
+2135,Doğruluk Payı,TR-IFCN,2021-12-27,210,False,0.0,False
+2133,Doğruluk Payı,TR-IFCN,2021-12-27,81,False,0.0,False
+2114,Malumatfuruş,TR-nonIFCN,2021-12-28,7,False,0.0,True
+2131,Teyit,TR-IFCN,2021-12-28,342,False,0.0,False
+1197,Teyit,TR-IFCN,2021-12-28,4,False,0.0,True
+1196,Teyit,TR-IFCN,2021-12-28,4,False,0.0,False
+2134,Doğruluk Payı,TR-IFCN,2021-12-28,2196,False,0.0,False
+2144,Doğruluk Payı,TR-IFCN,2021-12-28,5,False,0.0,True
+2147,Doğruluk Payı,TR-IFCN,2021-12-29,31,False,0.0,False
+1221,Doğruluk Payı,TR-IFCN,2021-12-29,20,False,0.0,True
+1196,Doğruluk Payı,TR-IFCN,2021-12-30,6,False,0.0,False
+2155,Doğruluk Payı,TR-IFCN,2021-12-30,0,True,0.5,True
+2134,Teyit,TR-IFCN,2021-12-30,2198,False,0.0,False
+12899,Teyit,TR-IFCN,2021-12-30,799,False,0.0,False
+2155,Teyit,TR-IFCN,2021-12-30,0,True,0.5,True
+14906,Malumatfuruş,TR-nonIFCN,2022-01-02,1156,False,0.0,False
+1206,Doğrula,TR-IFCN,2022-01-03,0,True,0.5,True
+1206,Malumatfuruş,TR-nonIFCN,2022-01-03,0,True,0.5,True
+1186,Doğrula,TR-IFCN,2022-01-04,161,False,0.0,False
+12872,EN-IFCN,EN-IFCN,2022-01-05,0,True,1.0,True
+8385,EN-IFCN,EN-IFCN,2022-01-06,0,True,1.0,True
+2161,Doğruluk Payı,TR-IFCN,2022-01-07,0,True,1.0,True
+1132,Teyit,TR-IFCN,2022-01-07,0,True,1.0,False
+1190,Doğrula,TR-IFCN,2022-01-10,0,True,1.0,True
+12862,EN-IFCN,EN-IFCN,2022-01-10,0,True,1.0,True
+12872,Teyit,TR-IFCN,2022-01-10,5,False,0.0,True
+2194,Teyit,TR-IFCN,2022-01-11,0,True,1.0,True
+1174,Teyit,TR-IFCN,2022-01-11,0,True,1.0,False
+1195,Malumatfuruş,TR-nonIFCN,2022-01-12,347,False,0.0,False
+8385,Malumatfuruş,TR-nonIFCN,2022-01-12,6,False,0.0,True
+2161,Teyit,TR-IFCN,2022-01-12,5,False,0.0,True
+1195,Doğrula,TR-IFCN,2022-01-13,348,False,0.0,False
+1174,Doğrula,TR-IFCN,2022-01-13,2,False,0.0,False
+1175,Teyit,TR-IFCN,2022-01-13,0,True,1.0,True
+1190,Teyit,TR-IFCN,2022-01-13,3,False,0.0,True
+2200,Teyit,TR-IFCN,2022-01-13,0,True,1.0,True
+1175,Doğrula,TR-IFCN,2022-01-14,1,False,0.0,True
+2197,Teyit,TR-IFCN,2022-01-14,0,True,1.0,True
+12862,Teyit,TR-IFCN,2022-01-14,4,False,0.0,True
+1195,EN-IFCN,EN-IFCN,2022-01-15,350,False,0.0,False
+8388,Malumatfuruş,TR-nonIFCN,2022-01-15,456,False,0.0,False
+2096,EN-IFCN,EN-IFCN,2022-01-17,48,False,0.0,False
+1178,Doğrula,TR-IFCN,2022-01-18,0,True,1.0,True
+2167,Doğruluk Payı,TR-IFCN,2022-01-18,47,False,0.0,False
+1178,Teyit,TR-IFCN,2022-01-19,1,False,0.0,True
+1182,Doğrula,TR-IFCN,2022-01-19,0,True,1.0,True
+2199,Teyit,TR-IFCN,2022-01-19,0,True,1.0,True
+2169,Doğruluk Payı,TR-IFCN,2022-01-20,178,False,0.0,False
+12856,Teyit,TR-IFCN,2022-01-20,332,False,0.0,False
+1182,Teyit,TR-IFCN,2022-01-20,1,False,0.0,True
+1163,Malumatfuruş,TR-nonIFCN,2022-01-20,0,True,1.0,True
+1166,Teyit,TR-IFCN,2022-01-21,0,True,1.0,True
+1163,Doğrula,TR-IFCN,2022-01-21,1,False,0.0,True
+2879,EN-IFCN,EN-IFCN,2022-01-24,0,True,1.0,False
+1168,Teyit,TR-IFCN,2022-01-24,0,True,1.0,True
+1120,EN-IFCN,EN-IFCN,2022-01-24,0,True,1.0,True
+12847,Malumatfuruş,TR-nonIFCN,2022-01-24,0,True,1.0,True
+2771,EN-IFCN,EN-IFCN,2022-01-25,0,True,1.0,False
+2199,EN-IFCN,EN-IFCN,2022-01-25,6,False,0.0,True
+1166,Doğrula,TR-IFCN,2022-01-25,4,False,0.0,True
+1156,Malumatfuruş,TR-nonIFCN,2022-01-26,0,True,1.0,True
+1172,Doğruluk Payı,TR-IFCN,2022-01-26,0,True,1.0,True
+1168,Doğrula,TR-IFCN,2022-01-26,2,False,0.0,True
+12847,Teyit,TR-IFCN,2022-01-26,2,False,0.0,True
+12833,Teyit,TR-IFCN,2022-01-27,0,True,1.0,False
+2192,Doğruluk Payı,TR-IFCN,2022-01-27,584,False,0.0,False
+1172,Doğrula,TR-IFCN,2022-01-27,1,False,0.0,True
+2194,Doğruluk Payı,TR-IFCN,2022-01-27,16,False,0.0,True
+1155,Doğrula,TR-IFCN,2022-01-28,0,True,0.5,True
+1186,Doğruluk Payı,TR-IFCN,2022-01-28,185,False,0.0,False
+2225,EN-IFCN,EN-IFCN,2022-01-28,0,True,1.0,True
+2200,Doğruluk Payı,TR-IFCN,2022-01-28,15,False,0.0,True
+1155,Teyit,TR-IFCN,2022-01-28,0,True,0.5,True
+2197,Doğruluk Payı,TR-IFCN,2022-01-28,14,False,0.0,True
+731,Teyit,TR-IFCN,2022-01-28,0,True,1.0,False
+2201,Doğruluk Payı,TR-IFCN,2022-01-30,2219,False,0.0,False
+2199,Doğruluk Payı,TR-IFCN,2022-01-30,11,False,0.0,True
+1156,Doğrula,TR-IFCN,2022-01-31,5,False,0.0,True
+1158,Doğrula,TR-IFCN,2022-01-31,0,True,1.0,False
+1155,Malumatfuruş,TR-nonIFCN,2022-02-01,4,False,0.0,True
+176,Malumatfuruş,TR-nonIFCN,2022-02-01,1097,False,0.0,False
+8406,Malumatfuruş,TR-nonIFCN,2022-02-02,254,False,0.0,False
+1162,Teyit,TR-IFCN,2022-02-02,0,True,0.5,True
+1162,Doğrula,TR-IFCN,2022-02-02,0,True,0.5,True
+176,Doğruluk Payı,TR-IFCN,2022-02-03,1099,False,0.0,False
+834,Teyit,TR-IFCN,2022-02-03,0,True,1.0,False
+1144,Doğrula,TR-IFCN,2022-02-04,0,True,0.5,True
+1144,Malumatfuruş,TR-nonIFCN,2022-02-04,0,True,0.5,True
+15163,Malumatfuruş,TR-nonIFCN,2022-02-05,1460,False,0.0,False
+1149,Doğrula,TR-IFCN,2022-02-08,1788,False,0.0,False
+2019,Teyit,TR-IFCN,2022-02-08,125,False,0.0,False
+1151,Doğrula,TR-IFCN,2022-02-08,0,True,1.0,True
+12289,Malumatfuruş,TR-nonIFCN,2022-02-08,0,True,1.0,False
+12133,EN-IFCN,EN-IFCN,2022-02-08,0,True,1.0,False
+1132,Doğrula,TR-IFCN,2022-02-09,33,False,0.0,False
+12727,Malumatfuruş,TR-nonIFCN,2022-02-09,0,True,1.0,False
+1127,Malumatfuruş,TR-nonIFCN,2022-02-09,0,True,1.0,True
+12816,Teyit,TR-IFCN,2022-02-10,0,True,1.0,False
+1371,Malumatfuruş,TR-nonIFCN,2022-02-13,1032,False,0.0,False
+1137,Doğrula,TR-IFCN,2022-02-14,315,False,0.0,False
+2213,Doğruluk Payı,TR-IFCN,2022-02-14,447,False,0.0,False
+731,Doğruluk Payı,TR-IFCN,2022-02-14,17,False,0.0,False
+2206,Doğruluk Payı,TR-IFCN,2022-02-14,577,False,0.0,False
+1151,Malumatfuruş,TR-nonIFCN,2022-02-16,8,False,0.0,True
+1119,Doğrula,TR-IFCN,2022-02-16,0,True,1.0,False
+1121,Doğruluk Payı,TR-IFCN,2022-02-16,0,True,1.0,True
+2225,Doğruluk Payı,TR-IFCN,2022-02-17,20,False,0.0,True
+6229,EN-IFCN,EN-IFCN,2022-02-17,0,True,1.0,False
+1121,Doğrula,TR-IFCN,2022-02-17,1,False,0.0,True
+12801,Teyit,TR-IFCN,2022-02-17,0,True,1.0,True
+1120,Doğrula,TR-IFCN,2022-02-17,24,False,0.0,True
+1119,Teyit,TR-IFCN,2022-02-18,2,False,0.0,False
+1125,Doğrula,TR-IFCN,2022-02-18,0,True,1.0,True
+1625,Malumatfuruş,TR-nonIFCN,2022-02-19,1675,False,0.0,False
+1128,Teyit,TR-IFCN,2022-02-19,0,True,1.0,True
+1125,EN-IFCN,EN-IFCN,2022-02-19,1,False,0.0,True
+1127,Doğrula,TR-IFCN,2022-02-21,12,False,0.0,True
+1128,Doğrula,TR-IFCN,2022-02-21,2,False,0.0,True
+1120,Doğruluk Payı,TR-IFCN,2022-02-22,29,False,0.0,True
+2250,Teyit,TR-IFCN,2022-02-22,0,True,1.0,True
+1109,Doğrula,TR-IFCN,2022-02-22,0,True,1.0,False
+2226,Doğruluk Payı,TR-IFCN,2022-02-22,241,False,0.0,False
+1110,Doğrula,TR-IFCN,2022-02-22,0,True,1.0,True
+12801,Malumatfuruş,TR-nonIFCN,2022-02-23,6,False,0.0,True
+1109,Teyit,TR-IFCN,2022-02-23,1,False,0.0,False
+1261,EN-IFCN,EN-IFCN,2022-02-23,97,False,0.0,False
+1987,EN-IFCN,EN-IFCN,2022-02-23,166,False,0.0,False
+12490,Doğruluk Payı,TR-IFCN,2022-02-24,0,True,1.0,False
+1115,Doğrula,TR-IFCN,2022-02-24,0,True,0.3333333333333333,True
+1105,EN-IFCN,EN-IFCN,2022-02-24,0,True,1.0,True
+12773,Teyit,TR-IFCN,2022-02-24,0,True,1.0,True
+12786,Teyit,TR-IFCN,2022-02-24,0,True,1.0,True
+1115,Malumatfuruş,TR-nonIFCN,2022-02-24,0,True,0.3333333333333333,True
+1115,EN-IFCN,EN-IFCN,2022-02-24,0,True,0.3333333333333333,True
+1116,Doğrula,TR-IFCN,2022-02-24,0,True,1.0,False
+863,Doğruluk Payı,TR-IFCN,2022-02-25,0,True,1.0,False
+12774,Teyit,TR-IFCN,2022-02-25,0,True,1.0,True
+12773,EN-IFCN,EN-IFCN,2022-02-25,1,False,0.0,True
+2271,EN-IFCN,EN-IFCN,2022-02-25,0,True,1.0,True
+2253,EN-IFCN,EN-IFCN,2022-02-25,0,True,1.0,True
+4216,EN-IFCN,EN-IFCN,2022-02-25,0,True,1.0,False
+2230,EN-IFCN,EN-IFCN,2022-02-25,0,True,1.0,True
+1102,Malumatfuruş,TR-nonIFCN,2022-02-26,0,True,0.5,True
+1102,Teyit,TR-IFCN,2022-02-26,0,True,0.5,True
+1104,Teyit,TR-IFCN,2022-02-26,0,True,1.0,True
+2275,Teyit,TR-IFCN,2022-02-26,0,True,1.0,True
+1087,EN-IFCN,EN-IFCN,2022-02-27,0,True,1.0,True
+4216,Teyit,TR-IFCN,2022-02-27,2,False,0.0,False
+863,EN-IFCN,EN-IFCN,2022-02-27,2,False,0.0,False
+1100,Doğrula,TR-IFCN,2022-02-27,0,True,1.0,True
+1105,Teyit,TR-IFCN,2022-02-28,4,False,0.0,True
+1100,Teyit,TR-IFCN,2022-02-28,1,False,0.0,True
+4216,Malumatfuruş,TR-nonIFCN,2022-02-28,3,False,0.0,False
+1104,Doğrula,TR-IFCN,2022-02-28,2,False,0.0,True
+1105,Doğrula,TR-IFCN,2022-02-28,4,False,0.0,True
+2230,Doğruluk Payı,TR-IFCN,2022-02-28,3,False,0.0,True
+2274,EN-IFCN,EN-IFCN,2022-02-28,0,True,1.0,True
+1102,Doğrula,TR-IFCN,2022-02-28,2,False,0.0,True
+1119,Doğruluk Payı,TR-IFCN,2022-02-28,12,False,0.0,False
+1100,EN-IFCN,EN-IFCN,2022-02-28,1,False,0.0,True
+2239,Doğruluk Payı,TR-IFCN,2022-02-28,0,True,1.0,False
+12774,EN-IFCN,EN-IFCN,2022-02-28,3,False,0.0,True
+2243,Doğruluk Payı,TR-IFCN,2022-02-28,0,True,1.0,False
+1075,Doğruluk Payı,TR-IFCN,2022-02-28,1874,False,0.0,False
+2250,Doğruluk Payı,TR-IFCN,2022-02-28,6,False,0.0,True
+2252,Doğruluk Payı,TR-IFCN,2022-02-28,0,True,1.0,True
+2253,Doğruluk Payı,TR-IFCN,2022-02-28,3,False,0.0,True
+1105,Doğruluk Payı,TR-IFCN,2022-02-28,4,False,0.0,True
+1110,Doğruluk Payı,TR-IFCN,2022-02-28,6,False,0.0,True
+1100,Doğruluk Payı,TR-IFCN,2022-02-28,1,False,0.0,True
+2261,Doğruluk Payı,TR-IFCN,2022-03-01,0,True,0.5,True
+2275,EN-IFCN,EN-IFCN,2022-03-01,3,False,0.0,True
+12490,Doğrula,TR-IFCN,2022-03-01,5,False,0.0,False
+1115,Teyit,TR-IFCN,2022-03-01,5,False,0.0,True
+2261,Teyit,TR-IFCN,2022-03-01,0,True,0.5,True
+3758,Teyit,TR-IFCN,2022-03-01,0,True,1.0,False
+2271,Malumatfuruş,TR-nonIFCN,2022-03-01,4,False,0.0,True
+12244,EN-IFCN,EN-IFCN,2022-03-01,0,True,1.0,False
+1087,Doğrula,TR-IFCN,2022-03-01,2,False,0.0,True
+1102,Doğruluk Payı,TR-IFCN,2022-03-02,4,False,0.0,True
+1087,Teyit,TR-IFCN,2022-03-02,3,False,0.0,True
+12490,Malumatfuruş,TR-nonIFCN,2022-03-02,6,False,0.0,False
+775,Malumatfuruş,TR-nonIFCN,2022-03-02,0,True,1.0,False
+601,EN-IFCN,EN-IFCN,2022-03-02,0,True,1.0,False
+1089,Teyit,TR-IFCN,2022-03-02,0,True,1.0,True
+12756,EN-IFCN,EN-IFCN,2022-03-03,0,True,1.0,False
+12757,EN-IFCN,EN-IFCN,2022-03-03,0,True,1.0,True
+12786,Malumatfuruş,TR-nonIFCN,2022-03-03,7,False,0.0,True
+1089,Doğrula,TR-IFCN,2022-03-03,1,False,0.0,True
+1077,Teyit,TR-IFCN,2022-03-03,0,True,1.0,True
+1092,Doğrula,TR-IFCN,2022-03-04,0,True,0.5,True
+2271,Doğruluk Payı,TR-IFCN,2022-03-04,7,False,0.0,True
+2275,Doğruluk Payı,TR-IFCN,2022-03-04,6,False,0.0,True
+1092,Teyit,TR-IFCN,2022-03-04,0,True,0.5,True
+12774,Malumatfuruş,TR-nonIFCN,2022-03-07,10,False,0.0,True
+2274,Doğruluk Payı,TR-IFCN,2022-03-07,7,False,0.0,True
+12756,Teyit,TR-IFCN,2022-03-07,4,False,0.0,False
+11387,EN-IFCN,EN-IFCN,2022-03-07,0,True,1.0,False
+2276,Malumatfuruş,TR-nonIFCN,2022-03-07,0,True,0.5,True
+12757,Teyit,TR-IFCN,2022-03-07,4,False,0.0,True
+2276,Doğruluk Payı,TR-IFCN,2022-03-07,0,True,0.5,True
+1076,Doğruluk Payı,TR-IFCN,2022-03-08,0,True,1.0,True
+2252,EN-IFCN,EN-IFCN,2022-03-08,8,False,0.0,True
+1095,Doğrula,TR-IFCN,2022-03-08,0,True,1.0,True
+2285,Doğruluk Payı,TR-IFCN,2022-03-10,0,True,1.0,True
+956,Doğruluk Payı,TR-IFCN,2022-03-10,0,True,1.0,False
+1104,Doğruluk Payı,TR-IFCN,2022-03-10,12,False,0.0,True
+1076,Doğrula,TR-IFCN,2022-03-10,2,False,0.0,True
+1075,Doğrula,TR-IFCN,2022-03-10,1884,False,0.0,False
+12774,Doğrula,TR-IFCN,2022-03-10,13,False,0.0,True
+2285,Doğrula,TR-IFCN,2022-03-11,1,False,0.0,True
+1079,Doğrula,TR-IFCN,2022-03-11,0,True,1.0,True
+11964,Malumatfuruş,TR-nonIFCN,2022-03-11,0,True,1.0,False
+1095,Teyit,TR-IFCN,2022-03-11,3,False,0.0,True
+11516,EN-IFCN,EN-IFCN,2022-03-11,0,True,1.0,False
+1077,Doğrula,TR-IFCN,2022-03-11,8,False,0.0,True
+12742,Teyit,TR-IFCN,2022-03-12,305,False,0.0,False
+775,Teyit,TR-IFCN,2022-03-12,10,False,0.0,False
+389,Malumatfuruş,TR-nonIFCN,2022-03-12,0,True,1.0,False
+2298,EN-IFCN,EN-IFCN,2022-03-13,0,True,1.0,True
+1081,Doğrula,TR-IFCN,2022-03-14,0,True,1.0,True
+1080,Doğrula,TR-IFCN,2022-03-14,0,True,1.0,True
+2286,EN-IFCN,EN-IFCN,2022-03-14,0,True,1.0,True
+1076,Teyit,TR-IFCN,2022-03-14,6,False,0.0,True
+1082,Doğrula,TR-IFCN,2022-03-15,0,True,1.0,False
+1079,Doğruluk Payı,TR-IFCN,2022-03-15,4,False,0.0,True
+2285,Teyit,TR-IFCN,2022-03-17,7,False,0.0,True
+1064,Doğrula,TR-IFCN,2022-03-18,0,True,1.0,True
+2305,Malumatfuruş,TR-nonIFCN,2022-03-19,0,True,1.0,True
+8462,Malumatfuruş,TR-nonIFCN,2022-03-20,2057,False,0.0,False
+11297,Doğrula,TR-IFCN,2022-03-21,0,True,1.0,False
+2286,Doğruluk Payı,TR-IFCN,2022-03-21,7,False,0.0,True
+2298,Doğruluk Payı,TR-IFCN,2022-03-21,8,False,0.0,True
+14941,Malumatfuruş,TR-nonIFCN,2022-03-22,1288,False,0.0,False
+1068,Doğrula,TR-IFCN,2022-03-22,543,False,0.0,False
+1074,EN-IFCN,EN-IFCN,2022-03-22,0,True,1.0,True
+1080,Doğruluk Payı,TR-IFCN,2022-03-23,9,False,0.0,True
+1074,Teyit,TR-IFCN,2022-03-23,1,False,0.0,True
+2341,EN-IFCN,EN-IFCN,2022-03-23,0,True,1.0,False
+1070,Doğrula,TR-IFCN,2022-03-24,591,False,0.0,False
+1074,Doğrula,TR-IFCN,2022-03-24,2,False,0.0,True
+1071,Doğrula,TR-IFCN,2022-03-24,0,True,1.0,False
+1053,Doğrula,TR-IFCN,2022-03-25,1131,False,0.0,False
+2305,Doğruluk Payı,TR-IFCN,2022-03-28,9,False,0.0,True
+2305,EN-IFCN,EN-IFCN,2022-03-28,9,False,0.0,True
+12727,Teyit,TR-IFCN,2022-03-29,48,False,0.0,False
+1058,Doğrula,TR-IFCN,2022-03-29,1678,False,0.0,False
+1064,Teyit,TR-IFCN,2022-03-30,12,False,0.0,True
+2303,Doğruluk Payı,TR-IFCN,2022-03-30,589,False,0.0,False
+1060,Doğrula,TR-IFCN,2022-03-30,0,True,1.0,True
+134,EN-IFCN,EN-IFCN,2022-03-30,0,True,1.0,False
+1081,Doğruluk Payı,TR-IFCN,2022-03-31,17,False,0.0,True
+12703,EN-IFCN,EN-IFCN,2022-04-01,0,True,1.0,True
+11863,Malumatfuruş,TR-nonIFCN,2022-04-01,0,True,1.0,False
+1042,Doğrula,TR-IFCN,2022-04-04,1074,False,0.0,False
+11875,Malumatfuruş,TR-nonIFCN,2022-04-05,0,True,1.0,False
+1044,Doğrula,TR-IFCN,2022-04-05,0,True,1.0,True
+1044,Teyit,TR-IFCN,2022-04-06,1,False,0.0,True
+3863,Teyit,TR-IFCN,2022-04-07,0,True,1.0,False
+12703,Teyit,TR-IFCN,2022-04-07,6,False,0.0,True
+1051,Teyit,TR-IFCN,2022-04-08,0,True,0.5,True
+1051,Doğruluk Payı,TR-IFCN,2022-04-08,0,True,0.5,True
+1060,EN-IFCN,EN-IFCN,2022-04-08,9,False,0.0,True
+1048,Doğrula,TR-IFCN,2022-04-08,1038,False,0.0,False
+3863,Doğrula,TR-IFCN,2022-04-08,1,False,0.0,False
+3863,Malumatfuruş,TR-nonIFCN,2022-04-09,2,False,0.0,False
+2348,EN-IFCN,EN-IFCN,2022-04-11,0,True,1.0,True
+1051,Doğrula,TR-IFCN,2022-04-11,3,False,0.0,True
+1031,Malumatfuruş,TR-nonIFCN,2022-04-12,0,True,1.0,False
+1032,Teyit,TR-IFCN,2022-04-12,0,True,1.0,True
+1031,Doğrula,TR-IFCN,2022-04-13,1,False,0.0,False
+1032,Doğrula,TR-IFCN,2022-04-13,1,False,0.0,True
+13273,Malumatfuruş,TR-nonIFCN,2022-04-13,1679,False,0.0,False
+1031,Teyit,TR-IFCN,2022-04-13,1,False,0.0,False
+2239,EN-IFCN,EN-IFCN,2022-04-15,46,False,0.0,False
+2316,Malumatfuruş,TR-nonIFCN,2022-04-18,0,True,0.5,True
+2316,Doğruluk Payı,TR-IFCN,2022-04-18,0,True,0.5,True
+2320,Doğruluk Payı,TR-IFCN,2022-04-18,0,True,1.0,False
+1036,Doğrula,TR-IFCN,2022-04-18,0,True,0.5,True
+1036,Malumatfuruş,TR-nonIFCN,2022-04-18,0,True,0.5,True
+1039,Teyit,TR-IFCN,2022-04-20,0,True,0.5,True
+2322,Doğruluk Payı,TR-IFCN,2022-04-20,1037,False,0.0,False
+1038,Doğrula,TR-IFCN,2022-04-20,0,True,1.0,True
+1039,Doğrula,TR-IFCN,2022-04-20,0,True,0.5,True
+742,Malumatfuruş,TR-nonIFCN,2022-04-20,1080,False,0.0,False
+2331,EN-IFCN,EN-IFCN,2022-04-20,0,True,1.0,True
+1041,Doğrula,TR-IFCN,2022-04-21,0,True,1.0,True
+1040,Teyit,TR-IFCN,2022-04-21,0,True,0.5,True
+1021,Doğruluk Payı,TR-IFCN,2022-04-21,0,True,0.5,True
+1020,Doğrula,TR-IFCN,2022-04-21,1523,False,0.0,False
+1040,Doğrula,TR-IFCN,2022-04-21,0,True,0.5,True
+1021,Doğrula,TR-IFCN,2022-04-21,0,True,0.5,True
+1021,Malumatfuruş,TR-nonIFCN,2022-04-22,1,False,0.0,True
+2325,Teyit,TR-IFCN,2022-04-22,0,True,0.5,True
+1022,Doğrula,TR-IFCN,2022-04-22,452,False,0.0,False
+1020,Teyit,TR-IFCN,2022-04-22,1524,False,0.0,False
+2325,Doğruluk Payı,TR-IFCN,2022-04-22,0,True,0.5,True
+1038,Teyit,TR-IFCN,2022-04-22,2,False,0.0,True
+1023,Doğrula,TR-IFCN,2022-04-22,1446,False,0.0,False
+2332,Doğruluk Payı,TR-IFCN,2022-04-25,0,True,1.0,True
+1036,Teyit,TR-IFCN,2022-04-25,7,False,0.0,True
+1030,Doğruluk Payı,TR-IFCN,2022-04-25,0,True,1.0,True
+2331,Doğruluk Payı,TR-IFCN,2022-04-25,5,False,0.0,True
+1041,EN-IFCN,EN-IFCN,2022-04-25,4,False,0.0,True
+2325,Doğrula,TR-IFCN,2022-04-25,3,False,0.0,True
+2334,Doğruluk Payı,TR-IFCN,2022-04-26,0,True,1.0,False
+2337,Doğruluk Payı,TR-IFCN,2022-04-26,0,True,1.0,False
+8513,Malumatfuruş,TR-nonIFCN,2022-04-26,0,True,1.0,True
+1030,Teyit,TR-IFCN,2022-04-26,1,False,0.0,True
+1026,Doğrula,TR-IFCN,2022-04-27,1363,False,0.0,False
+2874,Malumatfuruş,TR-nonIFCN,2022-04-27,0,True,1.0,False
+12676,Teyit,TR-IFCN,2022-04-27,0,True,1.0,True
+2342,Doğruluk Payı,TR-IFCN,2022-04-28,1116,False,0.0,False
+14941,Doğruluk Payı,TR-IFCN,2022-04-28,1325,False,0.0,False
+1030,Doğrula,TR-IFCN,2022-04-28,3,False,0.0,True
+2341,Doğruluk Payı,TR-IFCN,2022-04-28,36,False,0.0,False
+2348,Doğruluk Payı,TR-IFCN,2022-04-28,17,False,0.0,True
+1040,Doğruluk Payı,TR-IFCN,2022-04-28,7,False,0.0,True
+1044,Doğruluk Payı,TR-IFCN,2022-04-28,23,False,0.0,True
+1036,Doğruluk Payı,TR-IFCN,2022-04-29,11,False,0.0,True
+1149,Doğruluk Payı,TR-IFCN,2022-04-29,1868,False,0.0,False
+2395,EN-IFCN,EN-IFCN,2022-04-29,0,True,1.0,True
+12676,Malumatfuruş,TR-nonIFCN,2022-04-29,2,False,0.0,True
+1726,Malumatfuruş,TR-nonIFCN,2022-05-02,445,False,0.0,False
+15558,Malumatfuruş,TR-nonIFCN,2022-05-04,2092,False,0.0,False
+1010,Doğrula,TR-IFCN,2022-05-05,154,False,0.0,False
+2373,Teyit,TR-IFCN,2022-05-05,0,True,1.0,True
+12653,Malumatfuruş,TR-nonIFCN,2022-05-05,0,True,1.0,True
+12662,Teyit,TR-IFCN,2022-05-05,0,True,1.0,False
+1012,Teyit,TR-IFCN,2022-05-05,0,True,1.0,True
+3626,Malumatfuruş,TR-nonIFCN,2022-05-05,0,True,1.0,False
+1011,Doğrula,TR-IFCN,2022-05-05,0,True,0.5,True
+1680,Malumatfuruş,TR-nonIFCN,2022-05-05,420,False,0.0,False
+1011,Malumatfuruş,TR-nonIFCN,2022-05-05,0,True,0.5,True
+14986,Malumatfuruş,TR-nonIFCN,2022-05-06,1368,False,0.0,False
+1012,Doğrula,TR-IFCN,2022-05-06,1,False,0.0,True
+367,Malumatfuruş,TR-nonIFCN,2022-05-06,1600,False,0.0,False
+2363,Doğruluk Payı,TR-IFCN,2022-05-06,0,True,1.0,True
+2408,EN-IFCN,EN-IFCN,2022-05-07,0,True,1.0,True
+2363,Teyit,TR-IFCN,2022-05-09,3,False,0.0,True
+1016,Doğrula,TR-IFCN,2022-05-09,0,True,1.0,True
+1015,Doğrula,TR-IFCN,2022-05-09,0,True,1.0,True
+1885,Doğrula,TR-IFCN,2022-05-09,299,False,0.0,False
+1015,Teyit,TR-IFCN,2022-05-10,1,False,0.0,True
+2409,Teyit,TR-IFCN,2022-05-10,0,True,1.0,True
+2404,Teyit,TR-IFCN,2022-05-10,0,True,1.0,True
+12653,Teyit,TR-IFCN,2022-05-10,5,False,0.0,True
+1016,Teyit,TR-IFCN,2022-05-11,2,False,0.0,True
+1814,Malumatfuruş,TR-nonIFCN,2022-05-11,973,False,0.0,False
+2332,EN-IFCN,EN-IFCN,2022-05-12,17,False,0.0,True
+999,Doğrula,TR-IFCN,2022-05-13,0,True,1.0,True
+12658,EN-IFCN,EN-IFCN,2022-05-13,0,True,0.5,True
+1019,Doğrula,TR-IFCN,2022-05-13,0,True,1.0,True
+12658,Teyit,TR-IFCN,2022-05-13,0,True,0.5,True
+2390,EN-IFCN,EN-IFCN,2022-05-13,0,True,1.0,True
+1726,Doğrula,TR-IFCN,2022-05-14,457,False,0.0,False
+1726,Teyit,TR-IFCN,2022-05-14,457,False,0.0,False
+12637,Malumatfuruş,TR-nonIFCN,2022-05-14,0,True,1.0,True
+999,Teyit,TR-IFCN,2022-05-16,3,False,0.0,True
+8513,EN-IFCN,EN-IFCN,2022-05-16,20,False,0.0,True
+1015,Doğruluk Payı,TR-IFCN,2022-05-16,7,False,0.0,True
+1001,Doğrula,TR-IFCN,2022-05-16,0,True,1.0,True
+1003,Malumatfuruş,TR-nonIFCN,2022-05-17,0,True,0.5,True
+1003,Doğrula,TR-IFCN,2022-05-17,0,True,0.5,True
+5137,Malumatfuruş,TR-nonIFCN,2022-05-17,2230,False,0.0,False
+1001,Teyit,TR-IFCN,2022-05-17,1,False,0.0,True
+1003,Teyit,TR-IFCN,2022-05-18,1,False,0.0,True
+2400,EN-IFCN,EN-IFCN,2022-05-18,0,True,1.0,True
+1007,Teyit,TR-IFCN,2022-05-20,0,True,1.0,True
+1005,Doğrula,TR-IFCN,2022-05-20,0,True,1.0,True
+1007,Malumatfuruş,TR-nonIFCN,2022-05-21,1,False,0.0,True
+1006,Teyit,TR-IFCN,2022-05-22,0,True,1.0,True
+1016,Doğruluk Payı,TR-IFCN,2022-05-23,14,False,0.0,True
+12637,Teyit,TR-IFCN,2022-05-23,9,False,0.0,True
+2464,Teyit,TR-IFCN,2022-05-23,0,True,1.0,False
+1006,Doğrula,TR-IFCN,2022-05-23,1,False,0.0,True
+1007,Doğrula,TR-IFCN,2022-05-23,3,False,0.0,True
+2372,Doğruluk Payı,TR-IFCN,2022-05-23,340,False,0.0,False
+2373,Doğruluk Payı,TR-IFCN,2022-05-23,18,False,0.0,True
+1019,Doğruluk Payı,TR-IFCN,2022-05-23,10,False,0.0,True
+2376,Doğruluk Payı,TR-IFCN,2022-05-23,0,True,1.0,True
+987,Doğrula,TR-IFCN,2022-05-24,237,False,0.0,False
+12638,Malumatfuruş,TR-nonIFCN,2022-05-24,0,True,0.5,True
+1781,Doğrula,TR-IFCN,2022-05-24,1814,False,0.0,False
+12638,Teyit,TR-IFCN,2022-05-24,0,True,0.5,True
+988,Malumatfuruş,TR-nonIFCN,2022-05-24,0,True,1.0,True
+988,Doğrula,TR-IFCN,2022-05-25,1,False,0.0,True
+2381,Doğruluk Payı,TR-IFCN,2022-05-25,0,True,1.0,False
+1781,Malumatfuruş,TR-nonIFCN,2022-05-25,1815,False,0.0,False
+988,Teyit,TR-IFCN,2022-05-25,1,False,0.0,True
+12185,EN-IFCN,EN-IFCN,2022-05-26,0,True,1.0,False
+2383,Doğruluk Payı,TR-IFCN,2022-05-26,167,False,0.0,False
+12621,Teyit,TR-IFCN,2022-05-26,1097,False,0.0,False
+611,Doğruluk Payı,TR-IFCN,2022-05-27,1059,False,0.0,False
+1031,Doğruluk Payı,TR-IFCN,2022-05-27,45,False,0.0,False
+2395,Doğruluk Payı,TR-IFCN,2022-05-27,28,False,0.0,True
+2390,Doğruluk Payı,TR-IFCN,2022-05-30,17,False,0.0,True
+3399,Malumatfuruş,TR-nonIFCN,2022-05-30,278,False,0.0,False
+1007,Doğruluk Payı,TR-IFCN,2022-05-30,10,False,0.0,True
+2397,Doğruluk Payı,TR-IFCN,2022-05-30,727,False,0.0,False
+2400,Doğruluk Payı,TR-IFCN,2022-05-30,12,False,0.0,True
+2391,Doğruluk Payı,TR-IFCN,2022-05-30,0,True,1.0,False
+1005,Doğruluk Payı,TR-IFCN,2022-05-30,10,False,0.0,True
+2401,Doğruluk Payı,TR-IFCN,2022-05-31,1244,False,0.0,False
+976,Teyit,TR-IFCN,2022-05-31,0,True,0.5,True
+12555,EN-IFCN,EN-IFCN,2022-05-31,0,True,1.0,False
+964,EN-IFCN,EN-IFCN,2022-05-31,0,True,1.0,False
+976,Malumatfuruş,TR-nonIFCN,2022-05-31,0,True,0.5,True
+2409,Doğruluk Payı,TR-IFCN,2022-05-31,21,False,0.0,True
+2408,Doğruluk Payı,TR-IFCN,2022-05-31,24,False,0.0,True
+988,Doğruluk Payı,TR-IFCN,2022-05-31,7,False,0.0,True
+2404,Doğruluk Payı,TR-IFCN,2022-05-31,21,False,0.0,True
+997,Teyit,TR-IFCN,2022-06-01,0,True,0.3333333333333333,True
+997,Doğrula,TR-IFCN,2022-06-01,0,True,0.3333333333333333,True
+997,Malumatfuruş,TR-nonIFCN,2022-06-01,0,True,0.3333333333333333,True
+976,Doğrula,TR-IFCN,2022-06-02,2,False,0.0,True
+978,Doğrula,TR-IFCN,2022-06-03,1746,False,0.0,False
+1015,EN-IFCN,EN-IFCN,2022-06-03,25,False,0.0,True
+3617,EN-IFCN,EN-IFCN,2022-06-05,0,True,1.0,False
+981,Teyit,TR-IFCN,2022-06-06,0,True,0.5,True
+982,Doğruluk Payı,TR-IFCN,2022-06-06,0,True,1.0,True
+981,Doğrula,TR-IFCN,2022-06-06,0,True,0.5,True
+982,Doğrula,TR-IFCN,2022-06-07,1,False,0.0,True
+2376,Teyit,TR-IFCN,2022-06-07,15,False,0.0,True
+2412,Doğruluk Payı,TR-IFCN,2022-06-07,0,True,1.0,True
+10312,Malumatfuruş,TR-nonIFCN,2022-06-08,0,True,1.0,False
+2446,Teyit,TR-IFCN,2022-06-08,303,False,0.0,False
+984,Doğrula,TR-IFCN,2022-06-09,0,True,1.0,True
+12608,Teyit,TR-IFCN,2022-06-09,0,True,0.5,False
+12608,Malumatfuruş,TR-nonIFCN,2022-06-09,0,True,0.5,False
+3724,EN-IFCN,EN-IFCN,2022-06-10,701,False,0.0,False
+985,Doğrula,TR-IFCN,2022-06-10,665,False,0.0,False
+2412,EN-IFCN,EN-IFCN,2022-06-10,3,False,0.0,True
+3191,Teyit,TR-IFCN,2022-06-10,0,True,1.0,False
+1759,Malumatfuruş,TR-nonIFCN,2022-06-10,406,False,0.0,False
+12816,Malumatfuruş,TR-nonIFCN,2022-06-10,120,False,0.0,False
+965,Doğrula,TR-IFCN,2022-06-11,1954,False,0.0,False
+13903,Malumatfuruş,TR-nonIFCN,2022-06-12,692,False,0.0,False
+12662,Malumatfuruş,TR-nonIFCN,2022-06-12,38,False,0.0,False
+2415,Malumatfuruş,TR-nonIFCN,2022-06-13,0,True,1.0,True
+774,Malumatfuruş,TR-nonIFCN,2022-06-13,978,False,0.0,False
+935,Malumatfuruş,TR-nonIFCN,2022-06-13,0,True,1.0,False
+970,Teyit,TR-IFCN,2022-06-14,0,True,1.0,True
+984,Teyit,TR-IFCN,2022-06-14,5,False,0.0,True
+972,Teyit,TR-IFCN,2022-06-15,0,True,1.0,True
+970,Doğrula,TR-IFCN,2022-06-15,1,False,0.0,True
+972,Doğrula,TR-IFCN,2022-06-16,1,False,0.0,True
+12581,Malumatfuruş,TR-nonIFCN,2022-06-16,289,False,0.0,False
+12581,Teyit,TR-IFCN,2022-06-17,290,False,0.0,False
+12585,Teyit,TR-IFCN,2022-06-18,0,True,1.0,False
+2415,Doğruluk Payı,TR-IFCN,2022-06-20,7,False,0.0,True
+894,EN-IFCN,EN-IFCN,2022-06-20,0,True,1.0,False
+2420,Doğruluk Payı,TR-IFCN,2022-06-21,0,True,1.0,False
+954,Doğrula,TR-IFCN,2022-06-21,0,True,1.0,True
+2485,Teyit,TR-IFCN,2022-06-22,0,True,1.0,False
+2422,Doğruluk Payı,TR-IFCN,2022-06-22,0,True,1.0,False
+957,Teyit,TR-IFCN,2022-06-23,0,True,1.0,True
+956,Doğrula,TR-IFCN,2022-06-23,105,False,0.0,False
+957,Doğrula,TR-IFCN,2022-06-24,1,False,0.0,True
+1068,Malumatfuruş,TR-nonIFCN,2022-06-24,637,False,0.0,False
+8598,Malumatfuruş,TR-nonIFCN,2022-06-26,0,True,1.0,False
+954,Teyit,TR-IFCN,2022-06-27,6,False,0.0,True
+958,Doğrula,TR-IFCN,2022-06-27,0,True,1.0,True
+961,Teyit,TR-IFCN,2022-06-28,0,True,1.0,True
+2442,Doğruluk Payı,TR-IFCN,2022-06-29,0,True,1.0,False
+2446,Doğruluk Payı,TR-IFCN,2022-06-29,324,False,0.0,False
+970,Doğruluk Payı,TR-IFCN,2022-06-29,15,False,0.0,True
+961,Doğrula,TR-IFCN,2022-06-29,1,False,0.0,True
+958,Doğruluk Payı,TR-IFCN,2022-06-30,3,False,0.0,True
+984,Doğruluk Payı,TR-IFCN,2022-06-30,21,False,0.0,True
+598,Malumatfuruş,TR-nonIFCN,2022-07-01,0,True,1.0,False
+606,EN-IFCN,EN-IFCN,2022-07-01,0,True,1.0,False
+962,Doğrula,TR-IFCN,2022-07-01,0,True,1.0,True
+963,Malumatfuruş,TR-nonIFCN,2022-07-03,0,True,1.0,False
+963,Doğrula,TR-IFCN,2022-07-04,1,False,0.0,False
+944,Doğrula,TR-IFCN,2022-07-05,0,True,1.0,True
+2587,Malumatfuruş,TR-nonIFCN,2022-07-05,0,True,0.5,False
+962,Malumatfuruş,TR-nonIFCN,2022-07-05,4,False,0.0,True
+2587,Teyit,TR-IFCN,2022-07-05,0,True,0.5,False
+964,Doğrula,TR-IFCN,2022-07-05,35,False,0.0,False
+12551,Malumatfuruş,TR-nonIFCN,2022-07-05,0,True,1.0,True
+2507,EN-IFCN,EN-IFCN,2022-07-06,0,True,1.0,True
+12551,Teyit,TR-IFCN,2022-07-06,1,False,0.0,True
+12555,Teyit,TR-IFCN,2022-07-07,37,False,0.0,False
+946,Doğrula,TR-IFCN,2022-07-07,506,False,0.0,False
+2464,Doğruluk Payı,TR-IFCN,2022-07-08,46,False,0.0,False
+894,Doğruluk Payı,TR-IFCN,2022-07-08,18,False,0.0,False
+12560,Teyit,TR-IFCN,2022-07-09,447,False,0.0,False
+935,Teyit,TR-IFCN,2022-07-11,28,False,0.0,False
+952,Teyit,TR-IFCN,2022-07-12,0,True,1.0,True
+2473,Teyit,TR-IFCN,2022-07-12,0,True,1.0,True
+953,EN-IFCN,EN-IFCN,2022-07-13,0,True,1.0,True
+11147,EN-IFCN,EN-IFCN,2022-07-13,0,True,1.0,False
+952,Doğrula,TR-IFCN,2022-07-13,1,False,0.0,True
+951,Doğrula,TR-IFCN,2022-07-13,0,True,1.0,True
+2483,Malumatfuruş,TR-nonIFCN,2022-07-14,0,True,1.0,True
+953,Doğrula,TR-IFCN,2022-07-14,1,False,0.0,True
+944,EN-IFCN,EN-IFCN,2022-07-14,9,False,0.0,True
+932,Doğrula,TR-IFCN,2022-07-14,0,True,1.0,True
+953,Teyit,TR-IFCN,2022-07-15,2,False,0.0,True
+1109,Malumatfuruş,TR-nonIFCN,2022-07-16,144,False,0.0,False
+933,Doğrula,TR-IFCN,2022-07-18,0,True,1.0,True
+935,Doğrula,TR-IFCN,2022-07-18,35,False,0.0,False
+565,Doğruluk Payı,TR-IFCN,2022-07-18,1420,False,0.0,False
+934,Teyit,TR-IFCN,2022-07-18,0,True,0.5,True
+934,Doğrula,TR-IFCN,2022-07-18,0,True,0.5,True
+935,EN-IFCN,EN-IFCN,2022-07-19,36,False,0.0,False
+937,Doğrula,TR-IFCN,2022-07-19,0,True,1.0,True
+936,Doğrula,TR-IFCN,2022-07-19,0,True,1.0,True
+2477,EN-IFCN,EN-IFCN,2022-07-19,0,True,1.0,True
+936,Teyit,TR-IFCN,2022-07-20,1,False,0.0,True
+2496,Teyit,TR-IFCN,2022-07-20,0,True,1.0,True
+2491,EN-IFCN,EN-IFCN,2022-07-21,0,True,1.0,True
+2469,Doğruluk Payı,TR-IFCN,2022-07-21,373,False,0.0,False
+933,Doğruluk Payı,TR-IFCN,2022-07-21,3,False,0.0,True
+932,Teyit,TR-IFCN,2022-07-21,7,False,0.0,True
+941,Doğrula,TR-IFCN,2022-07-22,0,True,1.0,True
+2500,Malumatfuruş,TR-nonIFCN,2022-07-23,0,True,1.0,False
+922,Teyit,TR-IFCN,2022-07-23,0,True,1.0,True
+12527,Malumatfuruş,TR-nonIFCN,2022-07-24,0,True,1.0,True
+6388,EN-IFCN,EN-IFCN,2022-07-25,0,True,1.0,True
+923,Doğrula,TR-IFCN,2022-07-25,0,True,0.5,True
+922,Doğrula,TR-IFCN,2022-07-25,2,False,0.0,True
+923,Teyit,TR-IFCN,2022-07-25,0,True,0.5,True
+12526,Teyit,TR-IFCN,2022-07-25,351,False,0.0,False
+2476,Doğruluk Payı,TR-IFCN,2022-07-25,0,True,1.0,True
+2473,Doğruluk Payı,TR-IFCN,2022-07-25,13,False,0.0,True
+2477,Doğruluk Payı,TR-IFCN,2022-07-26,7,False,0.0,True
+925,Teyit,TR-IFCN,2022-07-26,0,True,1.0,True
+12527,Teyit,TR-IFCN,2022-07-26,2,False,0.0,True
+2476,Teyit,TR-IFCN,2022-07-26,1,False,0.0,True
+2492,Teyit,TR-IFCN,2022-07-26,0,True,1.0,True
+2478,Doğruluk Payı,TR-IFCN,2022-07-26,0,True,1.0,True
+2483,Doğruluk Payı,TR-IFCN,2022-07-27,13,False,0.0,True
+6388,Malumatfuruş,TR-nonIFCN,2022-07-27,2,False,0.0,True
+925,Doğrula,TR-IFCN,2022-07-27,1,False,0.0,True
+2478,Teyit,TR-IFCN,2022-07-27,1,False,0.0,True
+937,Teyit,TR-IFCN,2022-07-27,8,False,0.0,True
+2492,Doğruluk Payı,TR-IFCN,2022-07-28,2,False,0.0,True
+2496,Doğruluk Payı,TR-IFCN,2022-07-28,8,False,0.0,True
+926,Doğrula,TR-IFCN,2022-07-28,0,True,1.0,True
+941,Doğruluk Payı,TR-IFCN,2022-07-28,6,False,0.0,True
+2500,Doğruluk Payı,TR-IFCN,2022-07-28,5,False,0.0,False
+2490,Teyit,TR-IFCN,2022-07-28,0,True,0.5,True
+2499,Doğruluk Payı,TR-IFCN,2022-07-28,1283,False,0.0,False
+925,Doğruluk Payı,TR-IFCN,2022-07-28,2,False,0.0,True
+2490,Doğruluk Payı,TR-IFCN,2022-07-28,0,True,0.5,True
+2491,Doğruluk Payı,TR-IFCN,2022-07-28,7,False,0.0,True
+2485,Doğruluk Payı,TR-IFCN,2022-07-28,36,False,0.0,False
+2509,Teyit,TR-IFCN,2022-07-29,0,True,1.0,True
+2507,Doğruluk Payı,TR-IFCN,2022-07-29,23,False,0.0,True
+935,Doğruluk Payı,TR-IFCN,2022-07-29,46,False,0.0,False
+12483,Malumatfuruş,TR-nonIFCN,2022-08-02,0,True,1.0,True
+2545,Teyit,TR-IFCN,2022-08-02,0,True,1.0,True
+2381,Malumatfuruş,TR-nonIFCN,2022-08-02,69,False,0.0,False
+926,Teyit,TR-IFCN,2022-08-03,6,False,0.0,True
+951,Teyit,TR-IFCN,2022-08-03,21,False,0.0,True
+2515,EN-IFCN,EN-IFCN,2022-08-03,0,True,1.0,True
+2509,EN-IFCN,EN-IFCN,2022-08-03,5,False,0.0,True
+929,Malumatfuruş,TR-nonIFCN,2022-08-04,0,True,1.0,True
+2509,Doğruluk Payı,TR-IFCN,2022-08-04,6,False,0.0,True
+2515,Malumatfuruş,TR-nonIFCN,2022-08-04,1,False,0.0,True
+2527,Teyit,TR-IFCN,2022-08-04,0,True,1.0,True
+929,Doğrula,TR-IFCN,2022-08-05,1,False,0.0,True
+963,Teyit,TR-IFCN,2022-08-05,33,False,0.0,False
+2542,Malumatfuruş,TR-nonIFCN,2022-08-06,0,True,1.0,True
+11569,EN-IFCN,EN-IFCN,2022-08-06,0,True,1.0,False
+397,EN-IFCN,EN-IFCN,2022-08-08,0,True,1.0,False
+2515,Doğruluk Payı,TR-IFCN,2022-08-08,5,False,0.0,True
+2542,Teyit,TR-IFCN,2022-08-09,3,False,0.0,True
+4528,Teyit,TR-IFCN,2022-08-11,0,True,1.0,False
+2520,Doğruluk Payı,TR-IFCN,2022-08-11,0,True,1.0,True
+12483,Teyit,TR-IFCN,2022-08-12,10,False,0.0,True
+4157,Teyit,TR-IFCN,2022-08-12,0,True,1.0,False
+2520,Teyit,TR-IFCN,2022-08-13,2,False,0.0,True
+920,Malumatfuruş,TR-nonIFCN,2022-08-15,0,True,1.0,True
+12490,Teyit,TR-IFCN,2022-08-15,172,False,0.0,False
+917,Doğrula,TR-IFCN,2022-08-15,571,False,0.0,False
+2550,Teyit,TR-IFCN,2022-08-15,0,True,1.0,True
+899,Doğrula,TR-IFCN,2022-08-17,848,False,0.0,False
+920,Doğrula,TR-IFCN,2022-08-17,2,False,0.0,True
+12472,Teyit,TR-IFCN,2022-08-17,0,True,1.0,False
+2553,Malumatfuruş,TR-nonIFCN,2022-08-18,0,True,1.0,True
+900,Doğrula,TR-IFCN,2022-08-18,0,True,1.0,True
+2553,Teyit,TR-IFCN,2022-08-19,1,False,0.0,True
+2531,Doğruluk Payı,TR-IFCN,2022-08-19,0,True,1.0,True
+2531,Malumatfuruş,TR-nonIFCN,2022-08-21,2,False,0.0,True
+2526,Teyit,TR-IFCN,2022-08-22,0,True,0.3333333333333333,True
+2527,Doğruluk Payı,TR-IFCN,2022-08-22,18,False,0.0,True
+2555,EN-IFCN,EN-IFCN,2022-08-22,0,True,1.0,True
+2526,Malumatfuruş,TR-nonIFCN,2022-08-22,0,True,0.3333333333333333,True
+2529,Doğruluk Payı,TR-IFCN,2022-08-22,574,False,0.0,False
+2526,Doğruluk Payı,TR-IFCN,2022-08-22,0,True,0.3333333333333333,True
+2530,Teyit,TR-IFCN,2022-08-23,0,True,0.5,True
+11655,Malumatfuruş,TR-nonIFCN,2022-08-23,0,True,1.0,False
+2530,Doğruluk Payı,TR-IFCN,2022-08-23,0,True,0.5,True
+2320,Malumatfuruş,TR-nonIFCN,2022-08-24,128,False,0.0,False
+890,Doğruluk Payı,TR-IFCN,2022-08-24,0,True,1.0,True
+2526,Doğrula,TR-IFCN,2022-08-24,2,False,0.0,True
+900,Doğruluk Payı,TR-IFCN,2022-08-25,7,False,0.0,True
+2533,Doğruluk Payı,TR-IFCN,2022-08-26,8235,False,0.0,False
+920,Doğruluk Payı,TR-IFCN,2022-08-26,11,False,0.0,True
+888,Doğrula,TR-IFCN,2022-08-29,0,True,0.3333333333333333,True
+888,Malumatfuruş,TR-nonIFCN,2022-08-29,0,True,0.3333333333333333,True
+2542,Doğruluk Payı,TR-IFCN,2022-08-29,23,False,0.0,True
+2545,Doğruluk Payı,TR-IFCN,2022-08-29,27,False,0.0,True
+888,Teyit,TR-IFCN,2022-08-29,0,True,0.3333333333333333,True
+890,Doğrula,TR-IFCN,2022-08-30,6,False,0.0,True
+2555,Doğruluk Payı,TR-IFCN,2022-08-30,8,False,0.0,True
+891,Doğrula,TR-IFCN,2022-08-31,0,True,1.0,True
+892,Doğrula,TR-IFCN,2022-08-31,0,True,1.0,True
+888,Doğruluk Payı,TR-IFCN,2022-08-31,2,False,0.0,True
+2550,Doğruluk Payı,TR-IFCN,2022-08-31,16,False,0.0,True
+2553,Doğruluk Payı,TR-IFCN,2022-08-31,13,False,0.0,True
+892,Teyit,TR-IFCN,2022-09-01,1,False,0.0,True
+892,Malumatfuruş,TR-nonIFCN,2022-09-01,1,False,0.0,True
+894,Doğrula,TR-IFCN,2022-09-01,73,False,0.0,False
+891,Malumatfuruş,TR-nonIFCN,2022-09-01,1,False,0.0,True
+12434,EN-IFCN,EN-IFCN,2022-09-01,0,True,1.0,True
+897,Doğrula,TR-IFCN,2022-09-02,0,True,0.5,True
+897,Malumatfuruş,TR-nonIFCN,2022-09-02,0,True,0.5,True
+2579,Malumatfuruş,TR-nonIFCN,2022-09-03,0,True,1.0,True
+898,Doğrula,TR-IFCN,2022-09-04,452,False,0.0,False
+877,Teyit,TR-IFCN,2022-09-04,0,True,1.0,True
+877,Doğrula,TR-IFCN,2022-09-05,1,False,0.0,True
+1625,Doğrula,TR-IFCN,2022-09-06,1874,False,0.0,False
+882,Doğrula,TR-IFCN,2022-09-06,1666,False,0.0,False
+1196,EN-IFCN,EN-IFCN,2022-09-06,256,False,0.0,False
+12434,Teyit,TR-IFCN,2022-09-07,6,False,0.0,True
+2563,Doğruluk Payı,TR-IFCN,2022-09-07,0,True,1.0,True
+2563,Teyit,TR-IFCN,2022-09-08,1,False,0.0,True
+2500,Teyit,TR-IFCN,2022-09-08,47,False,0.0,False
+2570,Teyit,TR-IFCN,2022-09-09,0,True,1.0,True
+886,Doğrula,TR-IFCN,2022-09-09,0,True,0.5,True
+883,Doğrula,TR-IFCN,2022-09-09,662,False,0.0,False
+886,Teyit,TR-IFCN,2022-09-09,0,True,0.5,True
+2570,Doğrula,TR-IFCN,2022-09-12,3,False,0.0,True
+2564,Doğruluk Payı,TR-IFCN,2022-09-13,0,True,1.0,True
+2571,Doğruluk Payı,TR-IFCN,2022-09-13,0,True,1.0,False
+11107,Malumatfuruş,TR-nonIFCN,2022-09-13,0,True,1.0,False
+870,Doğrula,TR-IFCN,2022-09-14,0,True,0.5,True
+2570,Doğruluk Payı,TR-IFCN,2022-09-14,5,False,0.0,True
+870,Teyit,TR-IFCN,2022-09-14,0,True,0.5,True
+873,Teyit,TR-IFCN,2022-09-15,0,True,0.5,True
+873,Doğrula,TR-IFCN,2022-09-15,0,True,0.5,True
+872,Doğrula,TR-IFCN,2022-09-15,0,True,1.0,True
+2579,Doğruluk Payı,TR-IFCN,2022-09-16,13,False,0.0,True
+872,Teyit,TR-IFCN,2022-09-17,2,False,0.0,True
+12472,EN-IFCN,EN-IFCN,2022-09-18,32,False,0.0,False
+875,Doğrula,TR-IFCN,2022-09-19,0,True,1.0,True
+2564,Teyit,TR-IFCN,2022-09-19,6,False,0.0,True
+856,Doğrula,TR-IFCN,2022-09-20,418,False,0.0,False
+875,Teyit,TR-IFCN,2022-09-20,1,False,0.0,True
+2587,Doğruluk Payı,TR-IFCN,2022-09-21,78,False,0.0,False
+12419,Teyit,TR-IFCN,2022-09-22,0,True,1.0,False
+860,Doğrula,TR-IFCN,2022-09-22,0,True,0.5,True
+860,Teyit,TR-IFCN,2022-09-22,0,True,0.5,True
+862,Doğrula,TR-IFCN,2022-09-23,0,True,1.0,True
+494,Teyit,TR-IFCN,2022-09-26,0,True,1.0,False
+864,Doğrula,TR-IFCN,2022-09-26,0,True,0.3333333333333333,True
+863,Doğrula,TR-IFCN,2022-09-26,213,False,0.0,False
+864,Doğruluk Payı,TR-IFCN,2022-09-26,0,True,0.3333333333333333,True
+864,Malumatfuruş,TR-nonIFCN,2022-09-26,0,True,0.3333333333333333,True
+849,Doğruluk Payı,TR-IFCN,2022-09-27,0,True,1.0,True
+864,Teyit,TR-IFCN,2022-09-27,1,False,0.0,True
+12390,Malumatfuruş,TR-nonIFCN,2022-09-27,0,True,1.0,True
+865,Doğrula,TR-IFCN,2022-09-27,0,True,1.0,True
+846,Doğrula,TR-IFCN,2022-09-27,4600,False,0.0,False
+2603,Doğruluk Payı,TR-IFCN,2022-09-28,380,False,0.0,False
+846,Teyit,TR-IFCN,2022-09-28,4601,False,0.0,False
+865,Teyit,TR-IFCN,2022-09-28,1,False,0.0,True
+849,Doğrula,TR-IFCN,2022-09-29,2,False,0.0,True
+872,EN-IFCN,EN-IFCN,2022-09-29,14,False,0.0,True
+12398,Malumatfuruş,TR-nonIFCN,2022-09-29,0,True,1.0,True
+862,Doğruluk Payı,TR-IFCN,2022-09-30,7,False,0.0,True
+401,Doğruluk Payı,TR-IFCN,2022-09-30,562,False,0.0,False
+12387,Malumatfuruş,TR-nonIFCN,2022-10-01,0,True,1.0,True
+12398,Teyit,TR-IFCN,2022-10-03,4,False,0.0,True
+401,Doğrula,TR-IFCN,2022-10-05,567,False,0.0,False
+834,Doğrula,TR-IFCN,2022-10-06,245,False,0.0,False
+1756,Malumatfuruş,TR-nonIFCN,2022-10-06,525,False,0.0,False
+12387,Teyit,TR-IFCN,2022-10-07,6,False,0.0,True
+2621,Teyit,TR-IFCN,2022-10-08,0,True,1.0,True
+12390,Teyit,TR-IFCN,2022-10-10,13,False,0.0,True
+839,Doğrula,TR-IFCN,2022-10-11,0,True,1.0,True
+475,Teyit,TR-IFCN,2022-10-12,668,False,0.0,False
+839,Teyit,TR-IFCN,2022-10-12,1,False,0.0,True
+12378,Malumatfuruş,TR-nonIFCN,2022-10-13,391,False,0.0,False
+12378,Teyit,TR-IFCN,2022-10-13,391,False,0.0,False
+12377,Teyit,TR-IFCN,2022-10-13,620,False,0.0,False
+2621,Doğruluk Payı,TR-IFCN,2022-10-14,6,False,0.0,True
+12360,Malumatfuruş,TR-nonIFCN,2022-10-16,460,False,0.0,False
+824,Teyit,TR-IFCN,2022-10-17,0,True,1.0,True
+823,Doğruluk Payı,TR-IFCN,2022-10-17,0,True,1.0,True
+843,Doğrula,TR-IFCN,2022-10-17,0,True,0.5,True
+843,Teyit,TR-IFCN,2022-10-17,0,True,0.5,True
+2623,Doğruluk Payı,TR-IFCN,2022-10-17,2568,False,0.0,False
+825,Doğrula,TR-IFCN,2022-10-18,0,True,1.0,True
+824,Doğrula,TR-IFCN,2022-10-18,1,False,0.0,True
+823,Doğrula,TR-IFCN,2022-10-18,1,False,0.0,True
+825,Teyit,TR-IFCN,2022-10-19,1,False,0.0,True
+827,Teyit,TR-IFCN,2022-10-19,0,True,0.5,True
+828,Doğrula,TR-IFCN,2022-10-19,2517,False,0.0,False
+827,Doğrula,TR-IFCN,2022-10-19,0,True,0.5,True
+843,Doğruluk Payı,TR-IFCN,2022-10-19,2,False,0.0,True
+13385,EN-IFCN,EN-IFCN,2022-10-20,594,False,0.0,False
+2666,EN-IFCN,EN-IFCN,2022-10-21,0,True,1.0,True
+829,Teyit,TR-IFCN,2022-10-21,0,True,1.0,False
+3626,Teyit,TR-IFCN,2022-10-21,169,False,0.0,False
+438,Teyit,TR-IFCN,2022-10-21,0,True,1.0,False
+830,Doğrula,TR-IFCN,2022-10-22,0,True,1.0,False
+829,Doğrula,TR-IFCN,2022-10-22,1,False,0.0,False
+2658,EN-IFCN,EN-IFCN,2022-10-23,0,True,1.0,False
+830,Teyit,TR-IFCN,2022-10-24,2,False,0.0,False
+12360,Teyit,TR-IFCN,2022-10-24,468,False,0.0,False
+12347,Malumatfuruş,TR-nonIFCN,2022-10-25,0,True,1.0,True
+832,Doğrula,TR-IFCN,2022-10-25,0,True,1.0,True
+812,Doğrula,TR-IFCN,2022-10-25,0,True,1.0,True
+1116,Teyit,TR-IFCN,2022-10-25,243,False,0.0,False
+825,Doğruluk Payı,TR-IFCN,2022-10-26,8,False,0.0,True
+863,Teyit,TR-IFCN,2022-10-26,243,False,0.0,False
+812,Teyit,TR-IFCN,2022-10-26,1,False,0.0,True
+2654,Malumatfuruş,TR-nonIFCN,2022-10-26,0,True,1.0,True
+829,Doğruluk Payı,TR-IFCN,2022-10-26,5,False,0.0,False
+12347,Teyit,TR-IFCN,2022-10-26,1,False,0.0,True
+832,Teyit,TR-IFCN,2022-10-26,1,False,0.0,True
+12338,Malumatfuruş,TR-nonIFCN,2022-10-27,0,True,0.5,True
+12338,EN-IFCN,EN-IFCN,2022-10-27,0,True,0.5,True
+697,Teyit,TR-IFCN,2022-10-27,0,True,1.0,False
+12338,Teyit,TR-IFCN,2022-10-28,1,False,0.0,True
+1822,EN-IFCN,EN-IFCN,2022-10-28,504,False,0.0,False
+819,Teyit,TR-IFCN,2022-10-31,0,True,0.5,True
+2650,Doğruluk Payı,TR-IFCN,2022-10-31,521,False,0.0,False
+2654,Doğruluk Payı,TR-IFCN,2022-10-31,5,False,0.0,True
+816,Doğrula,TR-IFCN,2022-10-31,0,True,0.5,True
+818,Doğrula,TR-IFCN,2022-10-31,0,True,1.0,False
+816,Teyit,TR-IFCN,2022-10-31,0,True,0.5,True
+808,Teyit,TR-IFCN,2022-10-31,0,True,1.0,True
+2658,Doğruluk Payı,TR-IFCN,2022-10-31,8,False,0.0,False
+2659,Doğruluk Payı,TR-IFCN,2022-10-31,2554,False,0.0,False
+819,Malumatfuruş,TR-nonIFCN,2022-10-31,0,True,0.5,True
+820,Doğrula,TR-IFCN,2022-11-01,0,True,1.0,True
+819,Doğrula,TR-IFCN,2022-11-01,1,False,0.0,True
+801,Doğruluk Payı,TR-IFCN,2022-11-01,0,True,0.5,True
+801,Doğrula,TR-IFCN,2022-11-01,0,True,0.5,True
+2691,Teyit,TR-IFCN,2022-11-02,0,True,1.0,False
+820,Teyit,TR-IFCN,2022-11-02,1,False,0.0,True
+1071,Teyit,TR-IFCN,2022-11-02,223,False,0.0,False
+803,Doğrula,TR-IFCN,2022-11-02,614,False,0.0,False
+807,Teyit,TR-IFCN,2022-11-03,0,True,0.5,True
+808,Doğrula,TR-IFCN,2022-11-03,3,False,0.0,True
+806,Teyit,TR-IFCN,2022-11-03,0,True,0.5,True
+806,Doğrula,TR-IFCN,2022-11-03,0,True,0.5,True
+805,Doğrula,TR-IFCN,2022-11-03,380,False,0.0,False
+807,Doğrula,TR-IFCN,2022-11-03,0,True,0.5,True
+819,EN-IFCN,EN-IFCN,2022-11-03,3,False,0.0,True
+789,Doğrula,TR-IFCN,2022-11-04,0,True,0.5,True
+2677,EN-IFCN,EN-IFCN,2022-11-04,0,True,1.0,True
+789,Teyit,TR-IFCN,2022-11-04,0,True,0.5,True
+12318,Teyit,TR-IFCN,2022-11-05,0,True,0.5,True
+12318,Malumatfuruş,TR-nonIFCN,2022-11-05,0,True,0.5,True
+790,Teyit,TR-IFCN,2022-11-07,0,True,0.3333333333333333,True
+792,Malumatfuruş,TR-nonIFCN,2022-11-07,0,True,1.0,True
+790,Malumatfuruş,TR-nonIFCN,2022-11-07,0,True,0.3333333333333333,True
+790,Doğrula,TR-IFCN,2022-11-07,0,True,0.3333333333333333,True
+793,Teyit,TR-IFCN,2022-11-08,0,True,1.0,False
+12301,Teyit,TR-IFCN,2022-11-08,687,False,0.0,False
+792,Doğrula,TR-IFCN,2022-11-08,1,False,0.0,True
+793,Doğrula,TR-IFCN,2022-11-09,1,False,0.0,False
+2666,Doğruluk Payı,TR-IFCN,2022-11-10,20,False,0.0,True
+3518,EN-IFCN,EN-IFCN,2022-11-14,0,True,1.0,False
+798,Doğrula,TR-IFCN,2022-11-15,0,True,1.0,False
+799,Doğrula,TR-IFCN,2022-11-15,545,False,0.0,False
+1042,EN-IFCN,EN-IFCN,2022-11-15,1299,False,0.0,False
+779,Teyit,TR-IFCN,2022-11-16,0,True,1.0,True
+798,Teyit,TR-IFCN,2022-11-16,1,False,0.0,False
+3802,Teyit,TR-IFCN,2022-11-16,0,True,1.0,False
+779,Doğrula,TR-IFCN,2022-11-17,1,False,0.0,True
+14474,EN-IFCN,EN-IFCN,2022-11-17,1133,False,0.0,False
+1912,Doğrula,TR-IFCN,2022-11-17,464,False,0.0,False
+1912,Malumatfuruş,TR-nonIFCN,2022-11-17,464,False,0.0,False
+782,Doğrula,TR-IFCN,2022-11-18,504,False,0.0,False
+12287,Teyit,TR-IFCN,2022-11-18,1114,False,0.0,False
+12289,Teyit,TR-IFCN,2022-11-21,286,False,0.0,False
+785,Doğrula,TR-IFCN,2022-11-21,0,True,1.0,True
+2894,Teyit,TR-IFCN,2022-11-21,0,True,1.0,False
+10758,Malumatfuruş,TR-nonIFCN,2022-11-22,0,True,1.0,False
+785,Teyit,TR-IFCN,2022-11-22,1,False,0.0,True
+2681,Doğruluk Payı,TR-IFCN,2022-11-22,0,True,1.0,False
+2677,Doğruluk Payı,TR-IFCN,2022-11-22,18,False,0.0,True
+2746,Teyit,TR-IFCN,2022-11-23,0,True,1.0,False
+793,Doğruluk Payı,TR-IFCN,2022-11-23,15,False,0.0,False
+400,Doğruluk Payı,TR-IFCN,2022-11-23,1032,False,0.0,False
+2691,Doğruluk Payı,TR-IFCN,2022-11-24,22,False,0.0,False
+2703,Teyit,TR-IFCN,2022-11-24,0,True,1.0,True
+10325,Malumatfuruş,TR-nonIFCN,2022-11-24,0,True,1.0,False
+2707,Teyit,TR-IFCN,2022-11-24,0,True,1.0,True
+12261,Teyit,TR-IFCN,2022-11-25,770,False,0.0,False
+12265,Teyit,TR-IFCN,2022-11-26,519,False,0.0,False
+2697,Malumatfuruş,TR-nonIFCN,2022-11-26,0,True,1.0,True
+1987,Malumatfuruş,TR-nonIFCN,2022-11-28,444,False,0.0,False
+774,Doğrula,TR-IFCN,2022-11-28,1146,False,0.0,False
+773,Doğrula,TR-IFCN,2022-11-28,412,False,0.0,False
+2337,EN-IFCN,EN-IFCN,2022-11-28,216,False,0.0,False
+12318,Doğruluk Payı,TR-IFCN,2022-11-28,23,False,0.0,True
+775,Doğrula,TR-IFCN,2022-11-28,271,False,0.0,False
+2695,Doğruluk Payı,TR-IFCN,2022-11-29,0,True,1.0,True
+2694,Doğruluk Payı,TR-IFCN,2022-11-29,0,True,1.0,True
+2697,Doğruluk Payı,TR-IFCN,2022-11-29,3,False,0.0,True
+12267,Teyit,TR-IFCN,2022-11-29,348,False,0.0,False
+2703,Doğruluk Payı,TR-IFCN,2022-11-30,6,False,0.0,True
+756,Doğrula,TR-IFCN,2022-11-30,0,True,0.5,True
+2707,Doğruluk Payı,TR-IFCN,2022-11-30,6,False,0.0,True
+798,Doğruluk Payı,TR-IFCN,2022-11-30,15,False,0.0,False
+756,Teyit,TR-IFCN,2022-11-30,0,True,0.5,True
+12269,Teyit,TR-IFCN,2022-11-30,658,False,0.0,False
+2695,Teyit,TR-IFCN,2022-12-02,3,False,0.0,True
+12247,EN-IFCN,EN-IFCN,2022-12-02,0,True,1.0,True
+2694,Malumatfuruş,TR-nonIFCN,2022-12-04,5,False,0.0,True
+761,Doğrula,TR-IFCN,2022-12-05,419,False,0.0,False
+762,Doğrula,TR-IFCN,2022-12-05,0,True,0.5,True
+762,Teyit,TR-IFCN,2022-12-05,0,True,0.5,True
+12244,Teyit,TR-IFCN,2022-12-06,280,False,0.0,False
+830,EN-IFCN,EN-IFCN,2022-12-06,45,False,0.0,False
+12247,Teyit,TR-IFCN,2022-12-07,5,False,0.0,True
+8598,Teyit,TR-IFCN,2022-12-07,164,False,0.0,False
+745,Teyit,TR-IFCN,2022-12-08,0,True,0.5,True
+745,Doğrula,TR-IFCN,2022-12-08,0,True,0.5,True
+747,Doğrula,TR-IFCN,2022-12-09,0,True,0.5,True
+747,Teyit,TR-IFCN,2022-12-09,0,True,0.5,True
+12833,Malumatfuruş,TR-nonIFCN,2022-12-09,316,False,0.0,False
+748,Doğrula,TR-IFCN,2022-12-12,0,True,1.0,True
+748,Teyit,TR-IFCN,2022-12-13,1,False,0.0,True
+10895,Malumatfuruş,TR-nonIFCN,2022-12-13,0,True,1.0,False
+749,Doğrula,TR-IFCN,2022-12-14,1836,False,0.0,False
+1783,EN-IFCN,EN-IFCN,2022-12-16,575,False,0.0,False
+8821,EN-IFCN,EN-IFCN,2022-12-17,0,True,1.0,True
+728,Doğruluk Payı,TR-IFCN,2022-12-20,0,True,1.0,True
+734,Teyit,TR-IFCN,2022-12-20,0,True,0.5,True
+734,Doğrula,TR-IFCN,2022-12-20,0,True,0.5,True
+735,Teyit,TR-IFCN,2022-12-20,0,True,1.0,True
+738,Doğrula,TR-IFCN,2022-12-21,796,False,0.0,False
+12229,Teyit,TR-IFCN,2022-12-21,0,True,1.0,True
+735,Doğrula,TR-IFCN,2022-12-21,1,False,0.0,True
+736,Doğrula,TR-IFCN,2022-12-21,0,True,1.0,False
+740,Doğrula,TR-IFCN,2022-12-22,0,True,1.0,True
+12229,Malumatfuruş,TR-nonIFCN,2022-12-22,1,False,0.0,True
+8821,Malumatfuruş,TR-nonIFCN,2022-12-22,5,False,0.0,True
+742,Doğrula,TR-IFCN,2022-12-23,1327,False,0.0,False
+744,Doğrula,TR-IFCN,2022-12-23,1199,False,0.0,False
+741,Doğrula,TR-IFCN,2022-12-23,0,True,0.5,True
+740,Doğruluk Payı,TR-IFCN,2022-12-23,1,False,0.0,True
+741,Teyit,TR-IFCN,2022-12-23,0,True,0.5,True
+1270,Malumatfuruş,TR-nonIFCN,2022-12-26,413,False,0.0,False
+14877,Malumatfuruş,TR-nonIFCN,2022-12-26,1477,False,0.0,False
+1867,Teyit,TR-IFCN,2022-12-26,536,False,0.0,False
+2746,Doğruluk Payı,TR-IFCN,2022-12-28,35,False,0.0,False
+727,Doğrula,TR-IFCN,2022-12-28,2189,False,0.0,False
+446,Malumatfuruş,TR-nonIFCN,2022-12-28,0,True,1.0,False
+829,Malumatfuruş,TR-nonIFCN,2022-12-28,68,False,0.0,False
+317,Doğruluk Payı,TR-IFCN,2022-12-29,0,True,1.0,False
+2749,Malumatfuruş,TR-nonIFCN,2022-12-29,0,True,0.5,True
+2749,Doğruluk Payı,TR-IFCN,2022-12-29,0,True,0.5,True
+730,Doğrula,TR-IFCN,2022-12-30,0,True,1.0,True
+728,Doğrula,TR-IFCN,2022-12-30,10,False,0.0,True
+732,Doğrula,TR-IFCN,2023-01-02,0,True,1.0,False
+731,Doğrula,TR-IFCN,2023-01-02,339,False,0.0,False
+733,Teyit,TR-IFCN,2023-01-02,0,True,1.0,True
+730,Teyit,TR-IFCN,2023-01-02,3,False,0.0,True
+733,Doğrula,TR-IFCN,2023-01-03,1,False,0.0,True
+712,Doğrula,TR-IFCN,2023-01-03,0,True,1.0,False
+12197,Teyit,TR-IFCN,2023-01-03,0,True,1.0,True
+2797,Teyit,TR-IFCN,2023-01-04,2338,False,0.0,False
+2763,Teyit,TR-IFCN,2023-01-04,0,True,0.5,True
+2763,Doğruluk Payı,TR-IFCN,2023-01-04,0,True,0.5,True
+12197,Malumatfuruş,TR-nonIFCN,2023-01-04,1,False,0.0,True
+1433,Teyit,TR-IFCN,2023-01-05,546,False,0.0,False
+2787,EN-IFCN,EN-IFCN,2023-01-05,0,True,1.0,True
+12185,Teyit,TR-IFCN,2023-01-05,224,False,0.0,False
+716,Doğrula,TR-IFCN,2023-01-05,0,True,1.0,True
+2780,EN-IFCN,EN-IFCN,2023-01-06,0,True,1.0,True
+2797,Malumatfuruş,TR-nonIFCN,2023-01-06,2340,False,0.0,False
+2766,Doğruluk Payı,TR-IFCN,2023-01-09,0,True,1.0,True
+2766,Teyit,TR-IFCN,2023-01-10,1,False,0.0,True
+2771,Doğruluk Payı,TR-IFCN,2023-01-10,350,False,0.0,False
+367,Doğruluk Payı,TR-IFCN,2023-01-10,1849,False,0.0,False
+720,Doğrula,TR-IFCN,2023-01-12,0,True,1.0,True
+367,EN-IFCN,EN-IFCN,2023-01-14,1853,False,0.0,False
+702,Doğrula,TR-IFCN,2023-01-16,711,False,0.0,False
+716,Doğruluk Payı,TR-IFCN,2023-01-16,11,False,0.0,True
+705,Teyit,TR-IFCN,2023-01-17,0,True,1.0,True
+11736,Doğrula,TR-IFCN,2023-01-17,0,True,1.0,False
+706,EN-IFCN,EN-IFCN,2023-01-17,1093,False,0.0,False
+705,Doğrula,TR-IFCN,2023-01-18,1,False,0.0,True
+2774,Doğruluk Payı,TR-IFCN,2023-01-18,0,True,1.0,True
+2781,EN-IFCN,EN-IFCN,2023-01-19,0,True,1.0,True
+706,Doğrula,TR-IFCN,2023-01-19,1095,False,0.0,False
+268,Teyit,TR-IFCN,2023-01-19,0,True,1.0,False
+707,Doğrula,TR-IFCN,2023-01-19,0,True,1.0,True
+2781,Teyit,TR-IFCN,2023-01-20,1,False,0.0,True
+707,Teyit,TR-IFCN,2023-01-20,1,False,0.0,True
+12159,Teyit,TR-IFCN,2023-01-20,734,False,0.0,False
+202,Malumatfuruş,TR-nonIFCN,2023-01-22,0,True,1.0,False
+2774,Malumatfuruş,TR-nonIFCN,2023-01-22,4,False,0.0,True
+2780,Doğruluk Payı,TR-IFCN,2023-01-23,17,False,0.0,True
+2787,Doğruluk Payı,TR-IFCN,2023-01-24,19,False,0.0,True
+2781,Doğruluk Payı,TR-IFCN,2023-01-24,5,False,0.0,True
+2796,Teyit,TR-IFCN,2023-01-24,0,True,1.0,True
+2784,Doğruluk Payı,TR-IFCN,2023-01-24,0,True,1.0,False
+720,Doğruluk Payı,TR-IFCN,2023-01-25,13,False,0.0,True
+12148,Teyit,TR-IFCN,2023-01-25,0,True,1.0,False
+694,Doğrula,TR-IFCN,2023-01-25,0,True,1.0,False
+696,Doğrula,TR-IFCN,2023-01-26,710,False,0.0,False
+2791,Doğruluk Payı,TR-IFCN,2023-01-27,0,True,0.5,False
+697,Doğrula,TR-IFCN,2023-01-27,92,False,0.0,False
+2791,Teyit,TR-IFCN,2023-01-27,0,True,0.5,False
+12133,Teyit,TR-IFCN,2023-01-27,353,False,0.0,False
+694,Teyit,TR-IFCN,2023-01-27,2,False,0.0,False
+2793,Doğruluk Payı,TR-IFCN,2023-01-27,0,True,1.0,True
+1404,Malumatfuruş,TR-nonIFCN,2023-01-28,539,False,0.0,False
+2793,Malumatfuruş,TR-nonIFCN,2023-01-28,1,False,0.0,True
+12138,Teyit,TR-IFCN,2023-01-30,510,False,0.0,False
+2799,Doğruluk Payı,TR-IFCN,2023-01-30,521,False,0.0,False
+2797,Doğruluk Payı,TR-IFCN,2023-01-30,2364,False,0.0,False
+11613,EN-IFCN,EN-IFCN,2023-01-30,0,True,1.0,False
+699,Doğrula,TR-IFCN,2023-01-30,4288,False,0.0,False
+13398,Doğrula,TR-IFCN,2023-01-30,719,False,0.0,False
+2796,Doğruluk Payı,TR-IFCN,2023-01-30,6,False,0.0,True
+2793,Teyit,TR-IFCN,2023-02-01,5,False,0.0,True
+6226,Malumatfuruş,TR-nonIFCN,2023-02-01,517,False,0.0,False
+1404,Teyit,TR-IFCN,2023-02-01,543,False,0.0,False
+680,Doğruluk Payı,TR-IFCN,2023-02-02,0,True,1.0,True
+679,Malumatfuruş,TR-nonIFCN,2023-02-02,0,True,0.5,True
+679,Teyit,TR-IFCN,2023-02-02,0,True,0.5,True
+680,Doğrula,TR-IFCN,2023-02-03,1,False,0.0,True
+6229,Malumatfuruş,TR-nonIFCN,2023-02-03,351,False,0.0,False
+680,Teyit,TR-IFCN,2023-02-03,1,False,0.0,True
+679,Doğrula,TR-IFCN,2023-02-03,1,False,0.0,True
+2658,Malumatfuruş,TR-nonIFCN,2023-02-04,104,False,0.0,False
+682,Doğrula,TR-IFCN,2023-02-06,0,True,0.5,True
+683,Doğrula,TR-IFCN,2023-02-06,0,True,0.5,True
+684,Doğrula,TR-IFCN,2023-02-06,0,True,1.0,True
+685,Doğrula,TR-IFCN,2023-02-06,1143,False,0.0,False
+686,Doğrula,TR-IFCN,2023-02-06,0,True,0.5,True
+2854,EN-IFCN,EN-IFCN,2023-02-06,0,True,1.0,True
+683,Doğruluk Payı,TR-IFCN,2023-02-06,0,True,0.5,True
+682,EN-IFCN,EN-IFCN,2023-02-06,0,True,0.5,True
+686,Teyit,TR-IFCN,2023-02-06,0,True,0.5,True
+688,Teyit,TR-IFCN,2023-02-07,0,True,0.25,True
+688,Doğruluk Payı,TR-IFCN,2023-02-07,0,True,0.25,True
+669,Doğruluk Payı,TR-IFCN,2023-02-07,0,True,0.5,True
+2813,Doğruluk Payı,TR-IFCN,2023-02-07,0,True,0.3333333333333333,True
+670,Teyit,TR-IFCN,2023-02-07,0,True,1.0,True
+684,Teyit,TR-IFCN,2023-02-07,1,False,0.0,True
+688,EN-IFCN,EN-IFCN,2023-02-07,0,True,0.25,True
+2813,Doğrula,TR-IFCN,2023-02-07,0,True,0.3333333333333333,True
+688,Doğrula,TR-IFCN,2023-02-07,0,True,0.25,True
+2813,Teyit,TR-IFCN,2023-02-07,0,True,0.3333333333333333,True
+669,Teyit,TR-IFCN,2023-02-07,0,True,0.5,True
+673,Teyit,TR-IFCN,2023-02-08,0,True,0.5,True
+673,Doğrula,TR-IFCN,2023-02-08,0,True,0.5,True
+686,Doğruluk Payı,TR-IFCN,2023-02-08,2,False,0.0,True
+674,Teyit,TR-IFCN,2023-02-08,0,True,1.0,True
+669,Doğrula,TR-IFCN,2023-02-08,1,False,0.0,True
+670,Doğrula,TR-IFCN,2023-02-08,1,False,0.0,True
+669,Malumatfuruş,TR-nonIFCN,2023-02-08,1,False,0.0,True
+12086,Teyit,TR-IFCN,2023-02-09,0,True,1.0,True
+674,Doğruluk Payı,TR-IFCN,2023-02-09,1,False,0.0,True
+674,Doğrula,TR-IFCN,2023-02-09,1,False,0.0,True
+2822,Doğruluk Payı,TR-IFCN,2023-02-09,0,True,1.0,True
+2828,Teyit,TR-IFCN,2023-02-10,0,True,0.5,True
+2822,Teyit,TR-IFCN,2023-02-10,1,False,0.0,True
+12058,EN-IFCN,EN-IFCN,2023-02-10,0,True,1.0,True
+2828,Doğruluk Payı,TR-IFCN,2023-02-10,0,True,0.5,True
+618,Teyit,TR-IFCN,2023-02-10,0,True,1.0,False
+658,Doğrula,TR-IFCN,2023-02-11,0,True,0.3333333333333333,True
+658,Teyit,TR-IFCN,2023-02-11,0,True,0.3333333333333333,True
+658,Malumatfuruş,TR-nonIFCN,2023-02-11,0,True,0.3333333333333333,True
+1646,Malumatfuruş,TR-nonIFCN,2023-02-11,724,False,0.0,False
+2838,Doğruluk Payı,TR-IFCN,2023-02-13,0,True,1.0,True
+662,Doğrula,TR-IFCN,2023-02-13,0,True,0.5,True
+662,Teyit,TR-IFCN,2023-02-13,0,True,0.5,True
+12058,Teyit,TR-IFCN,2023-02-13,3,False,0.0,True
+12086,EN-IFCN,EN-IFCN,2023-02-13,4,False,0.0,True
+664,Teyit,TR-IFCN,2023-02-14,0,True,0.5,True
+665,Teyit,TR-IFCN,2023-02-14,0,True,0.5,True
+2169,EN-IFCN,EN-IFCN,2023-02-14,568,False,0.0,False
+665,Doğrula,TR-IFCN,2023-02-14,0,True,0.5,True
+664,Doğrula,TR-IFCN,2023-02-14,0,True,0.5,True
+2848,Doğruluk Payı,TR-IFCN,2023-02-14,0,True,1.0,True
+667,Doğrula,TR-IFCN,2023-02-15,0,True,0.5,True
+2850,Doğruluk Payı,TR-IFCN,2023-02-15,0,True,0.5,True
+648,Malumatfuruş,TR-nonIFCN,2023-02-15,0,True,1.0,True
+2850,Teyit,TR-IFCN,2023-02-15,0,True,0.5,True
+667,Teyit,TR-IFCN,2023-02-15,0,True,0.5,True
+665,Doğruluk Payı,TR-IFCN,2023-02-15,1,False,0.0,True
+649,Doğrula,TR-IFCN,2023-02-16,0,True,0.5,True
+2852,Doğruluk Payı,TR-IFCN,2023-02-16,0,True,0.5,True
+648,Teyit,TR-IFCN,2023-02-16,1,False,0.0,True
+649,Teyit,TR-IFCN,2023-02-16,0,True,0.5,True
+431,EN-IFCN,EN-IFCN,2023-02-16,0,True,1.0,False
+670,EN-IFCN,EN-IFCN,2023-02-16,9,False,0.0,True
+648,Doğrula,TR-IFCN,2023-02-16,1,False,0.0,True
+2852,Teyit,TR-IFCN,2023-02-16,0,True,0.5,True
+431,Teyit,TR-IFCN,2023-02-17,1,False,0.0,False
+2848,Teyit,TR-IFCN,2023-02-17,3,False,0.0,True
+643,EN-IFCN,EN-IFCN,2023-02-17,0,True,1.0,True
+655,Doğrula,TR-IFCN,2023-02-20,0,True,0.5,True
+12031,Teyit,TR-IFCN,2023-02-20,0,True,0.5,True
+400,Malumatfuruş,TR-nonIFCN,2023-02-20,1121,False,0.0,False
+12031,Malumatfuruş,TR-nonIFCN,2023-02-20,0,True,0.5,True
+655,Teyit,TR-IFCN,2023-02-20,0,True,0.5,True
+637,Doğrula,TR-IFCN,2023-02-21,0,True,0.3333333333333333,True
+637,Teyit,TR-IFCN,2023-02-21,0,True,0.3333333333333333,True
+638,Teyit,TR-IFCN,2023-02-21,0,True,0.5,True
+12016,Teyit,TR-IFCN,2023-02-21,0,True,1.0,True
+637,Doğruluk Payı,TR-IFCN,2023-02-21,0,True,0.3333333333333333,True
+636,Doğrula,TR-IFCN,2023-02-21,0,True,1.0,True
+2854,Doğruluk Payı,TR-IFCN,2023-02-21,15,False,0.0,True
+638,Doğrula,TR-IFCN,2023-02-21,0,True,0.5,True
+400,Doğrula,TR-IFCN,2023-02-21,1122,False,0.0,False
+642,Teyit,TR-IFCN,2023-02-22,0,True,0.5,True
+636,Teyit,TR-IFCN,2023-02-22,1,False,0.0,True
+643,Doğrula,TR-IFCN,2023-02-22,5,False,0.0,True
+642,Doğrula,TR-IFCN,2023-02-22,0,True,0.5,True
+2838,Teyit,TR-IFCN,2023-02-23,10,False,0.0,True
+12015,EN-IFCN,EN-IFCN,2023-02-23,0,True,1.0,True
+624,Doğrula,TR-IFCN,2023-02-24,0,True,0.3333333333333333,True
+625,Doğrula,TR-IFCN,2023-02-24,0,True,1.0,True
+624,Teyit,TR-IFCN,2023-02-24,0,True,0.3333333333333333,True
+624,EN-IFCN,EN-IFCN,2023-02-24,0,True,0.3333333333333333,True
+12016,Malumatfuruş,TR-nonIFCN,2023-02-25,4,False,0.0,True
+863,Malumatfuruş,TR-nonIFCN,2023-02-27,367,False,0.0,False
+625,Teyit,TR-IFCN,2023-02-27,3,False,0.0,True
+12015,Teyit,TR-IFCN,2023-02-27,4,False,0.0,True
+629,Teyit,TR-IFCN,2023-02-28,0,True,1.0,True
+629,Doğrula,TR-IFCN,2023-03-01,1,False,0.0,True
+3716,EN-IFCN,EN-IFCN,2023-03-01,0,True,1.0,False
+4520,EN-IFCN,EN-IFCN,2023-03-02,0,True,1.0,False
+11963,EN-IFCN,EN-IFCN,2023-03-02,0,True,1.0,True
+2854,Teyit,TR-IFCN,2023-03-05,27,False,0.0,True
+11441,Malumatfuruş,TR-nonIFCN,2023-03-06,0,True,1.0,False
+631,Doğruluk Payı,TR-IFCN,2023-03-07,0,True,0.5,True
+11993,Teyit,TR-IFCN,2023-03-07,544,False,0.0,False
+631,Doğrula,TR-IFCN,2023-03-07,0,True,0.5,True
+4254,Teyit,TR-IFCN,2023-03-08,0,True,1.0,False
+2870,Doğruluk Payı,TR-IFCN,2023-03-08,0,True,1.0,True
+2874,Doğruluk Payı,TR-IFCN,2023-03-08,315,False,0.0,False
+613,Doğrula,TR-IFCN,2023-03-09,0,True,0.5,True
+613,Malumatfuruş,TR-nonIFCN,2023-03-09,0,True,0.5,True
+11983,Teyit,TR-IFCN,2023-03-10,0,True,0.5,True
+11983,Malumatfuruş,TR-nonIFCN,2023-03-10,0,True,0.5,True
+11985,Teyit,TR-IFCN,2023-03-10,0,True,0.5,True
+11985,Malumatfuruş,TR-nonIFCN,2023-03-10,0,True,0.5,True
+10814,Doğrula,TR-IFCN,2023-03-10,555,False,0.0,False
+2870,EN-IFCN,EN-IFCN,2023-03-13,5,False,0.0,True
+1533,Doğruluk Payı,TR-IFCN,2023-03-13,0,True,0.5,True
+1533,Teyit,TR-IFCN,2023-03-13,0,True,0.5,True
+618,Doğrula,TR-IFCN,2023-03-14,32,False,0.0,False
+617,Doğrula,TR-IFCN,2023-03-14,0,True,0.5,False
+617,Teyit,TR-IFCN,2023-03-14,0,True,0.5,False
+2879,Doğruluk Payı,TR-IFCN,2023-03-15,415,False,0.0,False
+2391,Teyit,TR-IFCN,2023-03-15,289,False,0.0,False
+621,Doğrula,TR-IFCN,2023-03-16,0,True,0.5,True
+621,Teyit,TR-IFCN,2023-03-16,0,True,0.5,True
+622,Doğrula,TR-IFCN,2023-03-17,760,False,0.0,False
+1533,EN-IFCN,EN-IFCN,2023-03-17,4,False,0.0,True
+11964,Teyit,TR-IFCN,2023-03-18,372,False,0.0,False
+11963,Teyit,TR-IFCN,2023-03-18,16,False,0.0,True
+712,Teyit,TR-IFCN,2023-03-20,76,False,0.0,False
+2897,Malumatfuruş,TR-nonIFCN,2023-03-20,0,True,1.0,True
+2894,Malumatfuruş,TR-nonIFCN,2023-03-21,120,False,0.0,False
+603,Doğrula,TR-IFCN,2023-03-21,967,False,0.0,False
+8954,EN-IFCN,EN-IFCN,2023-03-22,0,True,1.0,True
+606,Teyit,TR-IFCN,2023-03-22,264,False,0.0,False
+607,Teyit,TR-IFCN,2023-03-22,0,True,1.0,True
+15089,EN-IFCN,EN-IFCN,2023-03-22,1778,False,0.0,False
+11589,EN-IFCN,EN-IFCN,2023-03-23,1219,False,0.0,False
+606,Doğrula,TR-IFCN,2023-03-23,265,False,0.0,False
+607,Doğrula,TR-IFCN,2023-03-23,1,False,0.0,True
+5570,Malumatfuruş,TR-nonIFCN,2023-03-23,667,False,0.0,False
+519,Teyit,TR-IFCN,2023-03-23,0,True,1.0,False
+608,Malumatfuruş,TR-nonIFCN,2023-03-24,0,True,0.3333333333333333,True
+582,EN-IFCN,EN-IFCN,2023-03-24,0,True,0.5,True
+608,Doğrula,TR-IFCN,2023-03-24,0,True,0.3333333333333333,True
+608,Teyit,TR-IFCN,2023-03-24,0,True,0.3333333333333333,True
+2691,EN-IFCN,EN-IFCN,2023-03-24,142,False,0.0,False
+582,Doğruluk Payı,TR-IFCN,2023-03-24,0,True,0.5,True
+584,Malumatfuruş,TR-nonIFCN,2023-03-25,0,True,1.0,True
+610,Malumatfuruş,TR-nonIFCN,2023-03-26,0,True,1.0,True
+3958,Malumatfuruş,TR-nonIFCN,2023-03-26,558,False,0.0,False
+610,Teyit,TR-IFCN,2023-03-27,1,False,0.0,True
+2904,Teyit,TR-IFCN,2023-03-27,0,True,1.0,True
+610,Doğrula,TR-IFCN,2023-03-27,1,False,0.0,True
+11580,Malumatfuruş,TR-nonIFCN,2023-03-28,0,True,1.0,False
+11649,Malumatfuruş,TR-nonIFCN,2023-03-28,0,True,1.0,False
+2887,Doğruluk Payı,TR-IFCN,2023-03-28,1351,False,0.0,False
+611,Doğrula,TR-IFCN,2023-03-28,1364,False,0.0,False
+11920,Teyit,TR-IFCN,2023-03-29,0,True,1.0,True
+2897,Doğruluk Payı,TR-IFCN,2023-03-29,9,False,0.0,True
+2894,Doğruluk Payı,TR-IFCN,2023-03-30,129,False,0.0,False
+563,Malumatfuruş,TR-nonIFCN,2023-03-30,0,True,1.0,True
+4943,Teyit,TR-IFCN,2023-03-30,2038,False,0.0,False
+13259,EN-IFCN,EN-IFCN,2023-03-30,671,False,0.0,False
+2947,EN-IFCN,EN-IFCN,2023-03-30,0,True,1.0,True
+2904,Doğruluk Payı,TR-IFCN,2023-03-30,3,False,0.0,True
+11920,Malumatfuruş,TR-nonIFCN,2023-03-30,1,False,0.0,True
+4943,Doğrula,TR-IFCN,2023-03-31,2039,False,0.0,False
+2334,Doğrula,TR-IFCN,2023-03-31,339,False,0.0,False
+593,Doğrula,TR-IFCN,2023-03-31,0,True,0.3333333333333333,True
+593,Doğruluk Payı,TR-IFCN,2023-03-31,0,True,0.3333333333333333,True
+593,Teyit,TR-IFCN,2023-03-31,0,True,0.3333333333333333,True
+10505,Malumatfuruş,TR-nonIFCN,2023-04-01,0,True,1.0,False
+2334,Teyit,TR-IFCN,2023-04-03,342,False,0.0,False
+12581,Doğrula,TR-IFCN,2023-04-03,580,False,0.0,False
+2902,Doğruluk Payı,TR-IFCN,2023-04-03,0,True,1.0,False
+598,Teyit,TR-IFCN,2023-04-03,276,False,0.0,False
+11901,Teyit,TR-IFCN,2023-04-04,0,True,1.0,True
+598,Doğrula,TR-IFCN,2023-04-04,277,False,0.0,False
+15177,Malumatfuruş,TR-nonIFCN,2023-04-04,1886,False,0.0,False
+8954,Malumatfuruş,TR-nonIFCN,2023-04-05,14,False,0.0,True
+362,Malumatfuruş,TR-nonIFCN,2023-04-05,0,True,1.0,False
+601,Doğrula,TR-IFCN,2023-04-05,399,False,0.0,False
+600,Teyit,TR-IFCN,2023-04-05,0,True,0.5,True
+600,Doğrula,TR-IFCN,2023-04-05,0,True,0.5,True
+601,Teyit,TR-IFCN,2023-04-06,400,False,0.0,False
+582,Teyit,TR-IFCN,2023-04-06,13,False,0.0,True
+584,Doğrula,TR-IFCN,2023-04-07,13,False,0.0,True
+582,Doğrula,TR-IFCN,2023-04-07,14,False,0.0,True
+3900,Malumatfuruş,TR-nonIFCN,2023-04-09,0,True,1.0,False
+4894,Malumatfuruş,TR-nonIFCN,2023-04-09,1597,False,0.0,False
+590,Teyit,TR-IFCN,2023-04-11,0,True,0.5,True
+589,Doğrula,TR-IFCN,2023-04-11,1418,False,0.0,False
+590,Doğruluk Payı,TR-IFCN,2023-04-11,0,True,0.5,True
+13430,Malumatfuruş,TR-nonIFCN,2023-04-12,787,False,0.0,False
+570,Teyit,TR-IFCN,2023-04-12,0,True,0.5,True
+11858,EN-IFCN,EN-IFCN,2023-04-12,0,True,1.0,True
+590,Doğrula,TR-IFCN,2023-04-12,1,False,0.0,True
+570,Doğrula,TR-IFCN,2023-04-12,0,True,0.5,True
+3018,EN-IFCN,EN-IFCN,2023-04-13,0,True,1.0,False
+11003,Malumatfuruş,TR-nonIFCN,2023-04-13,0,True,1.0,False
+13430,Doğruluk Payı,TR-IFCN,2023-04-13,788,False,0.0,False
+572,Teyit,TR-IFCN,2023-04-14,0,True,0.5,True
+572,Doğrula,TR-IFCN,2023-04-14,0,True,0.5,True
+2918,Teyit,TR-IFCN,2023-04-14,0,True,0.5,True
+2918,Doğruluk Payı,TR-IFCN,2023-04-14,0,True,0.5,True
+11875,Teyit,TR-IFCN,2023-04-14,374,False,0.0,False
+2904,EN-IFCN,EN-IFCN,2023-04-15,19,False,0.0,True
+11858,Teyit,TR-IFCN,2023-04-15,3,False,0.0,True
+11863,Teyit,TR-IFCN,2023-04-15,379,False,0.0,False
+9878,Malumatfuruş,TR-nonIFCN,2023-04-15,0,True,1.0,False
+578,Teyit,TR-IFCN,2023-04-16,0,True,1.0,True
+1274,EN-IFCN,EN-IFCN,2023-04-17,543,False,0.0,False
+573,Teyit,TR-IFCN,2023-04-17,0,True,0.5,True
+573,Doğrula,TR-IFCN,2023-04-17,0,True,0.5,True
+2931,Doğruluk Payı,TR-IFCN,2023-04-17,0,True,1.0,True
+2931,Malumatfuruş,TR-nonIFCN,2023-04-18,1,False,0.0,True
+14941,EN-IFCN,EN-IFCN,2023-04-18,1680,False,0.0,False
+499,Teyit,TR-IFCN,2023-04-19,0,True,1.0,False
+11849,Teyit,TR-IFCN,2023-04-19,0,True,1.0,False
+578,Doğrula,TR-IFCN,2023-04-19,3,False,0.0,True
+579,Teyit,TR-IFCN,2023-04-21,0,True,1.0,True
+579,Doğrula,TR-IFCN,2023-04-22,1,False,0.0,True
+11837,Teyit,TR-IFCN,2023-04-22,0,True,1.0,True
+2420,Malumatfuruş,TR-nonIFCN,2023-04-23,306,False,0.0,False
+11745,Malumatfuruş,TR-nonIFCN,2023-04-23,0,True,1.0,False
+561,Teyit,TR-IFCN,2023-04-24,0,True,0.5,True
+561,Doğrula,TR-IFCN,2023-04-24,0,True,0.5,True
+300,Malumatfuruş,TR-nonIFCN,2023-04-25,0,True,1.0,False
+11901,Malumatfuruş,TR-nonIFCN,2023-04-25,21,False,0.0,True
+617,Malumatfuruş,TR-nonIFCN,2023-04-25,42,False,0.0,False
+2939,Doğruluk Payı,TR-IFCN,2023-04-26,0,True,1.0,False
+563,Doğrula,TR-IFCN,2023-04-27,28,False,0.0,True
+564,Doğrula,TR-IFCN,2023-04-27,0,True,0.5,True
+2947,Doğruluk Payı,TR-IFCN,2023-04-27,28,False,0.0,True
+565,Doğrula,TR-IFCN,2023-04-27,1703,False,0.0,False
+564,Teyit,TR-IFCN,2023-04-27,0,True,0.5,True
+499,EN-IFCN,EN-IFCN,2023-04-27,8,False,0.0,False
+566,Doğrula,TR-IFCN,2023-04-28,0,True,0.5,True
+566,Teyit,TR-IFCN,2023-04-28,0,True,0.5,True
+566,Malumatfuruş,TR-nonIFCN,2023-04-29,1,False,0.0,True
+563,Teyit,TR-IFCN,2023-04-29,30,False,0.0,True
+2982,Teyit,TR-IFCN,2023-04-30,0,True,1.0,True
+6145,Malumatfuruş,TR-nonIFCN,2023-05-01,0,True,1.0,True
+566,Doğruluk Payı,TR-IFCN,2023-05-02,4,False,0.0,True
+568,Malumatfuruş,TR-nonIFCN,2023-05-02,0,True,0.3333333333333333,True
+568,Doğruluk Payı,TR-IFCN,2023-05-02,0,True,0.3333333333333333,True
+568,Teyit,TR-IFCN,2023-05-02,0,True,0.3333333333333333,True
+2960,Doğruluk Payı,TR-IFCN,2023-05-02,3648,False,0.0,False
+2958,Doğruluk Payı,TR-IFCN,2023-05-03,0,True,1.0,True
+11837,Malumatfuruş,TR-nonIFCN,2023-05-03,11,False,0.0,True
+568,Doğrula,TR-IFCN,2023-05-03,1,False,0.0,True
+547,Doğrula,TR-IFCN,2023-05-04,1485,False,0.0,False
+11826,Teyit,TR-IFCN,2023-05-04,0,True,1.0,True
+2958,Teyit,TR-IFCN,2023-05-04,1,False,0.0,True
+550,Teyit,TR-IFCN,2023-05-05,0,True,0.5,True
+6145,EN-IFCN,EN-IFCN,2023-05-05,4,False,0.0,True
+2968,Doğruluk Payı,TR-IFCN,2023-05-05,1437,False,0.0,False
+14611,EN-IFCN,EN-IFCN,2023-05-05,1407,False,0.0,False
+550,Doğrula,TR-IFCN,2023-05-05,0,True,0.5,True
+2980,Teyit,TR-IFCN,2023-05-06,0,True,1.0,True
+553,Doğruluk Payı,TR-IFCN,2023-05-08,0,True,1.0,True
+2975,Doğruluk Payı,TR-IFCN,2023-05-08,0,True,0.5,True
+2971,Teyit,TR-IFCN,2023-05-08,0,True,0.5,True
+2975,Teyit,TR-IFCN,2023-05-08,0,True,0.5,True
+2971,Doğruluk Payı,TR-IFCN,2023-05-08,0,True,0.5,True
+553,Doğrula,TR-IFCN,2023-05-09,1,False,0.0,True
+554,Doğrula,TR-IFCN,2023-05-09,0,True,0.5,True
+11619,EN-IFCN,EN-IFCN,2023-05-09,0,True,1.0,False
+554,Teyit,TR-IFCN,2023-05-09,0,True,0.5,True
+555,Doğrula,TR-IFCN,2023-05-09,0,True,0.5,True
+556,Teyit,TR-IFCN,2023-05-09,0,True,1.0,True
+555,Doğruluk Payı,TR-IFCN,2023-05-09,0,True,0.5,True
+2992,Doğruluk Payı,TR-IFCN,2023-05-10,0,True,0.5,True
+761,Doğruluk Payı,TR-IFCN,2023-05-10,575,False,0.0,False
+2982,Doğruluk Payı,TR-IFCN,2023-05-10,10,False,0.0,True
+527,Teyit,TR-IFCN,2023-05-10,0,True,1.0,True
+2992,Teyit,TR-IFCN,2023-05-10,0,True,0.5,True
+2980,Doğruluk Payı,TR-IFCN,2023-05-10,4,False,0.0,True
+556,Doğrula,TR-IFCN,2023-05-10,1,False,0.0,True
+537,Doğruluk Payı,TR-IFCN,2023-05-11,0,True,1.0,True
+543,Teyit,TR-IFCN,2023-05-12,0,True,1.0,True
+537,Doğrula,TR-IFCN,2023-05-12,1,False,0.0,True
+539,Doğrula,TR-IFCN,2023-05-12,0,True,0.5,True
+541,Doğrula,TR-IFCN,2023-05-12,0,True,0.5,True
+542,Doğrula,TR-IFCN,2023-05-12,0,True,0.5,False
+541,Teyit,TR-IFCN,2023-05-12,0,True,0.5,True
+539,Teyit,TR-IFCN,2023-05-12,0,True,0.5,True
+542,Teyit,TR-IFCN,2023-05-12,0,True,0.5,False
+546,Doğruluk Payı,TR-IFCN,2023-05-12,0,True,1.0,True
+2681,EN-IFCN,EN-IFCN,2023-05-12,171,False,0.0,False
+543,Doğrula,TR-IFCN,2023-05-13,1,False,0.0,True
+546,Doğrula,TR-IFCN,2023-05-13,1,False,0.0,True
+527,Doğrula,TR-IFCN,2023-05-13,3,False,0.0,True
+530,Teyit,TR-IFCN,2023-05-14,0,True,0.5,True
+530,Doğrula,TR-IFCN,2023-05-14,0,True,0.5,True
+532,Malumatfuruş,TR-nonIFCN,2023-05-15,0,True,0.3333333333333333,True
+532,EN-IFCN,EN-IFCN,2023-05-15,0,True,0.3333333333333333,True
+532,Doğrula,TR-IFCN,2023-05-15,0,True,0.3333333333333333,True
+2902,Teyit,TR-IFCN,2023-05-16,43,False,0.0,False
+2902,Doğrula,TR-IFCN,2023-05-17,44,False,0.0,False
+14611,Malumatfuruş,TR-nonIFCN,2023-05-17,1419,False,0.0,False
+514,Teyit,TR-IFCN,2023-05-17,0,True,0.5,True
+514,Doğrula,TR-IFCN,2023-05-17,0,True,0.5,True
+11826,Malumatfuruş,TR-nonIFCN,2023-05-19,15,False,0.0,True
+5273,Malumatfuruş,TR-nonIFCN,2023-05-20,2294,False,0.0,False
+3018,Doğruluk Payı,TR-IFCN,2023-05-22,39,False,0.0,False
+532,Doğruluk Payı,TR-IFCN,2023-05-22,7,False,0.0,True
+503,Teyit,TR-IFCN,2023-05-23,0,True,1.0,True
+518,Doğrula,TR-IFCN,2023-05-23,0,True,1.0,False
+11745,Teyit,TR-IFCN,2023-05-24,31,False,0.0,False
+3021,Teyit,TR-IFCN,2023-05-24,0,True,0.5,True
+9401,EN-IFCN,EN-IFCN,2023-05-24,0,True,1.0,False
+519,Doğrula,TR-IFCN,2023-05-24,62,False,0.0,False
+3021,Doğruluk Payı,TR-IFCN,2023-05-24,0,True,0.5,True
+15571,Malumatfuruş,TR-nonIFCN,2023-05-25,2795,False,0.0,False
+524,Doğrula,TR-IFCN,2023-05-27,1429,False,0.0,False
+503,Doğrula,TR-IFCN,2023-05-27,4,False,0.0,True
+11663,EN-IFCN,EN-IFCN,2023-05-27,0,True,1.0,True
+507,Doğrula,TR-IFCN,2023-05-29,0,True,1.0,True
+508,Doğrula,TR-IFCN,2023-05-29,1090,False,0.0,False
+513,Teyit,TR-IFCN,2023-05-29,0,True,1.0,True
+512,Doğrula,TR-IFCN,2023-05-30,0,True,0.5,True
+3035,Doğruluk Payı,TR-IFCN,2023-05-30,0,True,1.0,True
+507,Doğruluk Payı,TR-IFCN,2023-05-30,1,False,0.0,True
+513,Doğrula,TR-IFCN,2023-05-30,1,False,0.0,True
+3067,EN-IFCN,EN-IFCN,2023-05-30,0,True,1.0,True
+11736,Teyit,TR-IFCN,2023-05-30,133,False,0.0,False
+512,Teyit,TR-IFCN,2023-05-30,0,True,0.5,True
+3035,Teyit,TR-IFCN,2023-05-31,1,False,0.0,True
+518,Doğruluk Payı,TR-IFCN,2023-05-31,8,False,0.0,False
+9028,Malumatfuruş,TR-nonIFCN,2023-06-01,1065,False,0.0,False
+494,Doğrula,TR-IFCN,2023-06-02,249,False,0.0,False
+497,Doğrula,TR-IFCN,2023-06-05,0,True,0.5,True
+497,Teyit,TR-IFCN,2023-06-05,0,True,0.5,True
+555,Teyit,TR-IFCN,2023-06-05,27,False,0.0,True
+502,EN-IFCN,EN-IFCN,2023-06-05,1095,False,0.0,False
+499,Doğrula,TR-IFCN,2023-06-06,48,False,0.0,False
+502,Teyit,TR-IFCN,2023-06-07,1097,False,0.0,False
+502,Doğrula,TR-IFCN,2023-06-07,1097,False,0.0,False
+13823,Malumatfuruş,TR-nonIFCN,2023-06-08,1027,False,0.0,False
+1421,Malumatfuruş,TR-nonIFCN,2023-06-08,696,False,0.0,False
+11698,EN-IFCN,EN-IFCN,2023-06-08,0,True,1.0,True
+15018,EN-IFCN,EN-IFCN,2023-06-08,1787,False,0.0,False
+3058,Teyit,TR-IFCN,2023-06-09,0,True,1.0,True
+482,Doğrula,TR-IFCN,2023-06-09,0,True,0.5,True
+482,Teyit,TR-IFCN,2023-06-09,0,True,0.5,True
+3068,Malumatfuruş,TR-nonIFCN,2023-06-12,0,True,1.0,True
+484,Doğruluk Payı,TR-IFCN,2023-06-12,0,True,0.3333333333333333,True
+484,Doğrula,TR-IFCN,2023-06-12,0,True,0.3333333333333333,True
+484,Teyit,TR-IFCN,2023-06-12,0,True,0.3333333333333333,True
+3064,EN-IFCN,EN-IFCN,2023-06-12,0,True,1.0,True
+1023,Doğruluk Payı,TR-IFCN,2023-06-12,1862,False,0.0,False
+3058,Doğruluk Payı,TR-IFCN,2023-06-13,4,False,0.0,True
+485,Teyit,TR-IFCN,2023-06-13,0,True,0.5,True
+485,Doğrula,TR-IFCN,2023-06-13,0,True,0.5,True
+11661,EN-IFCN,EN-IFCN,2023-06-14,0,True,1.0,True
+488,Teyit,TR-IFCN,2023-06-14,0,True,1.0,True
+3064,Doğruluk Payı,TR-IFCN,2023-06-14,2,False,0.0,True
+3059,Doğruluk Payı,TR-IFCN,2023-06-14,0,True,1.0,False
+3188,EN-IFCN,EN-IFCN,2023-06-14,0,True,1.0,False
+487,Teyit,TR-IFCN,2023-06-15,0,True,0.5,True
+3064,Malumatfuruş,TR-nonIFCN,2023-06-15,3,False,0.0,True
+485,Doğruluk Payı,TR-IFCN,2023-06-15,2,False,0.0,True
+736,Malumatfuruş,TR-nonIFCN,2023-06-15,176,False,0.0,False
+502,Doğruluk Payı,TR-IFCN,2023-06-15,1105,False,0.0,False
+489,Doğrula,TR-IFCN,2023-06-15,0,True,1.0,True
+488,Doğrula,TR-IFCN,2023-06-15,1,False,0.0,True
+487,Doğrula,TR-IFCN,2023-06-15,0,True,0.5,True
+3067,Doğruluk Payı,TR-IFCN,2023-06-16,17,False,0.0,True
+489,EN-IFCN,EN-IFCN,2023-06-16,1,False,0.0,True
+3071,Doğruluk Payı,TR-IFCN,2023-06-16,1422,False,0.0,False
+3068,Doğruluk Payı,TR-IFCN,2023-06-16,4,False,0.0,True
+490,Doğrula,TR-IFCN,2023-06-16,912,False,0.0,False
+489,Teyit,TR-IFCN,2023-06-16,1,False,0.0,True
+13457,Malumatfuruş,TR-nonIFCN,2023-06-17,870,False,0.0,False
+4520,Doğruluk Payı,TR-IFCN,2023-06-19,109,False,0.0,False
+470,Doğrula,TR-IFCN,2023-06-19,0,True,1.0,False
+489,Doğruluk Payı,TR-IFCN,2023-06-20,5,False,0.0,True
+11698,Teyit,TR-IFCN,2023-06-20,12,False,0.0,True
+15300,EN-IFCN,EN-IFCN,2023-06-21,2163,False,0.0,False
+474,Doğrula,TR-IFCN,2023-06-21,0,True,1.0,True
+473,Doğrula,TR-IFCN,2023-06-21,0,True,1.0,True
+474,Teyit,TR-IFCN,2023-06-22,1,False,0.0,True
+11849,EN-IFCN,EN-IFCN,2023-06-22,64,False,0.0,False
+475,Doğrula,TR-IFCN,2023-06-22,921,False,0.0,False
+3083,Doğruluk Payı,TR-IFCN,2023-06-22,0,True,1.0,True
+460,Teyit,TR-IFCN,2023-06-23,0,True,0.5,False
+460,Doğrula,TR-IFCN,2023-06-23,0,True,0.5,False
+12756,Malumatfuruş,TR-nonIFCN,2023-06-23,477,False,0.0,False
+3083,Teyit,TR-IFCN,2023-06-23,1,False,0.0,True
+11663,Teyit,TR-IFCN,2023-06-26,30,False,0.0,True
+473,Teyit,TR-IFCN,2023-06-27,6,False,0.0,True
+11661,Teyit,TR-IFCN,2023-06-28,14,False,0.0,True
+11666,Teyit,TR-IFCN,2023-06-28,1246,False,0.0,False
+3107,EN-IFCN,EN-IFCN,2023-06-29,0,True,1.0,True
+3104,EN-IFCN,EN-IFCN,2023-06-29,0,True,1.0,True
+11655,Teyit,TR-IFCN,2023-06-30,311,False,0.0,False
+518,Teyit,TR-IFCN,2023-06-30,38,False,0.0,False
+465,Teyit,TR-IFCN,2023-07-03,0,True,1.0,True
+11626,EN-IFCN,EN-IFCN,2023-07-03,0,True,1.0,True
+461,Doğrula,TR-IFCN,2023-07-03,0,True,1.0,True
+461,Teyit,TR-IFCN,2023-07-04,1,False,0.0,True
+466,Doğrula,TR-IFCN,2023-07-04,979,False,0.0,False
+465,Doğrula,TR-IFCN,2023-07-04,1,False,0.0,True
+11649,Teyit,TR-IFCN,2023-07-05,99,False,0.0,False
+290,Malumatfuruş,TR-nonIFCN,2023-07-05,0,True,1.0,False
+11631,Malumatfuruş,TR-nonIFCN,2023-07-05,0,True,0.5,True
+467,Doğrula,TR-IFCN,2023-07-05,0,True,1.0,True
+466,Teyit,TR-IFCN,2023-07-05,980,False,0.0,False
+11631,Teyit,TR-IFCN,2023-07-05,0,True,0.5,True
+11244,EN-IFCN,EN-IFCN,2023-07-06,0,True,1.0,False
+469,EN-IFCN,EN-IFCN,2023-07-06,0,True,0.5,True
+467,Teyit,TR-IFCN,2023-07-06,1,False,0.0,True
+469,Doğrula,TR-IFCN,2023-07-06,0,True,0.5,True
+450,Teyit,TR-IFCN,2023-07-07,0,True,1.0,True
+4520,Teyit,TR-IFCN,2023-07-07,127,False,0.0,False
+11630,Malumatfuruş,TR-nonIFCN,2023-07-08,2985,False,0.0,False
+451,EN-IFCN,EN-IFCN,2023-07-10,0,True,0.5,True
+449,Teyit,TR-IFCN,2023-07-10,0,True,0.5,True
+11626,Teyit,TR-IFCN,2023-07-10,7,False,0.0,True
+3099,Doğruluk Payı,TR-IFCN,2023-07-10,0,True,0.5,True
+451,Teyit,TR-IFCN,2023-07-10,0,True,0.5,True
+3099,Teyit,TR-IFCN,2023-07-10,0,True,0.5,True
+450,Doğrula,TR-IFCN,2023-07-10,3,False,0.0,True
+449,Doğrula,TR-IFCN,2023-07-10,0,True,0.5,True
+3104,Doğruluk Payı,TR-IFCN,2023-07-11,12,False,0.0,True
+290,Doğruluk Payı,TR-IFCN,2023-07-11,6,False,0.0,False
+11630,Teyit,TR-IFCN,2023-07-11,2988,False,0.0,False
+3104,Teyit,TR-IFCN,2023-07-11,12,False,0.0,True
+451,Doğrula,TR-IFCN,2023-07-11,1,False,0.0,True
+451,Doğruluk Payı,TR-IFCN,2023-07-12,2,False,0.0,True
+3107,Doğruluk Payı,TR-IFCN,2023-07-12,13,False,0.0,True
+11613,Teyit,TR-IFCN,2023-07-13,164,False,0.0,False
+11231,Malumatfuruş,TR-nonIFCN,2023-07-13,0,True,1.0,False
+3513,Teyit,TR-IFCN,2023-07-13,0,True,1.0,False
+10793,EN-IFCN,EN-IFCN,2023-07-13,0,True,1.0,False
+455,Teyit,TR-IFCN,2023-07-15,0,True,1.0,True
+14853,Malumatfuruş,TR-nonIFCN,2023-07-16,1665,False,0.0,False
+455,Doğrula,TR-IFCN,2023-07-16,1,False,0.0,True
+11619,Teyit,TR-IFCN,2023-07-17,69,False,0.0,False
+1082,Teyit,TR-IFCN,2023-07-17,489,False,0.0,False
+3119,Teyit,TR-IFCN,2023-07-18,0,True,0.3333333333333333,True
+3119,Malumatfuruş,TR-nonIFCN,2023-07-18,0,True,0.3333333333333333,True
+3119,Doğruluk Payı,TR-IFCN,2023-07-18,0,True,0.3333333333333333,True
+457,Doğrula,TR-IFCN,2023-07-19,0,True,0.5,True
+13893,EN-IFCN,EN-IFCN,2023-07-19,1091,False,0.0,False
+3120,Doğruluk Payı,TR-IFCN,2023-07-19,0,True,1.0,True
+457,Doğruluk Payı,TR-IFCN,2023-07-19,0,True,0.5,True
+3120,EN-IFCN,EN-IFCN,2023-07-20,1,False,0.0,True
+458,Doğrula,TR-IFCN,2023-07-20,0,True,0.5,True
+458,Teyit,TR-IFCN,2023-07-20,0,True,0.5,True
+3120,Teyit,TR-IFCN,2023-07-20,1,False,0.0,True
+13893,Malumatfuruş,TR-nonIFCN,2023-07-20,1092,False,0.0,False
+3128,Doğruluk Payı,TR-IFCN,2023-07-20,0,True,1.0,True
+438,Doğrula,TR-IFCN,2023-07-21,273,False,0.0,False
+3128,Doğrula,TR-IFCN,2023-07-21,1,False,0.0,True
+3128,Teyit,TR-IFCN,2023-07-21,1,False,0.0,True
+442,Malumatfuruş,TR-nonIFCN,2023-07-25,0,True,1.0,True
+440,Doğruluk Payı,TR-IFCN,2023-07-25,0,True,0.3333333333333333,True
+440,EN-IFCN,EN-IFCN,2023-07-25,0,True,0.3333333333333333,True
+440,Doğrula,TR-IFCN,2023-07-25,0,True,0.3333333333333333,True
+440,Teyit,TR-IFCN,2023-07-26,1,False,0.0,True
+442,Teyit,TR-IFCN,2023-07-26,1,False,0.0,True
+3138,EN-IFCN,EN-IFCN,2023-07-27,0,True,1.0,True
+1696,Teyit,TR-IFCN,2023-07-27,856,False,0.0,False
+442,Doğrula,TR-IFCN,2023-07-27,2,False,0.0,True
+441,Doğrula,TR-IFCN,2023-07-27,0,True,1.0,True
+3059,EN-IFCN,EN-IFCN,2023-07-28,44,False,0.0,False
+11589,Teyit,TR-IFCN,2023-07-28,1346,False,0.0,False
+3138,Malumatfuruş,TR-nonIFCN,2023-07-28,1,False,0.0,True
+443,Doğrula,TR-IFCN,2023-07-28,1074,False,0.0,False
+3138,Teyit,TR-IFCN,2023-07-28,1,False,0.0,True
+441,Teyit,TR-IFCN,2023-08-01,5,False,0.0,True
+448,Teyit,TR-IFCN,2023-08-01,0,True,1.0,True
+11580,Teyit,TR-IFCN,2023-08-01,126,False,0.0,False
+431,Malumatfuruş,TR-nonIFCN,2023-08-01,166,False,0.0,False
+11297,Malumatfuruş,TR-nonIFCN,2023-08-01,498,False,0.0,False
+446,Doğrula,TR-IFCN,2023-08-02,217,False,0.0,False
+3138,Doğruluk Payı,TR-IFCN,2023-08-02,6,False,0.0,True
+448,Doğrula,TR-IFCN,2023-08-03,2,False,0.0,True
+11567,Malumatfuruş,TR-nonIFCN,2023-08-05,0,True,1.0,True
+11567,Teyit,TR-IFCN,2023-08-07,2,False,0.0,True
+427,Doğrula,TR-IFCN,2023-08-07,0,True,0.5,True
+427,Teyit,TR-IFCN,2023-08-07,0,True,0.5,True
+11569,Teyit,TR-IFCN,2023-08-07,366,False,0.0,False
+431,Doğrula,TR-IFCN,2023-08-08,173,False,0.0,False
+430,Doğrula,TR-IFCN,2023-08-08,946,False,0.0,False
+428,Doğrula,TR-IFCN,2023-08-08,1513,False,0.0,False
+3139,Doğruluk Payı,TR-IFCN,2023-08-08,0,True,1.0,True
+431,Doğruluk Payı,TR-IFCN,2023-08-08,173,False,0.0,False
+3140,Doğruluk Payı,TR-IFCN,2023-08-08,0,True,1.0,True
+430,Teyit,TR-IFCN,2023-08-09,947,False,0.0,False
+3140,Teyit,TR-IFCN,2023-08-09,1,False,0.0,True
+3139,Teyit,TR-IFCN,2023-08-09,1,False,0.0,True
+3144,Doğruluk Payı,TR-IFCN,2023-08-09,0,True,1.0,False
+434,Doğruluk Payı,TR-IFCN,2023-08-10,0,True,0.5,True
+434,Doğrula,TR-IFCN,2023-08-10,0,True,0.5,True
+436,EN-IFCN,EN-IFCN,2023-08-11,0,True,0.5,True
+437,Doğrula,TR-IFCN,2023-08-11,0,True,1.0,True
+436,Doğrula,TR-IFCN,2023-08-11,0,True,0.5,True
+437,Teyit,TR-IFCN,2023-08-12,1,False,0.0,True
+5020,Malumatfuruş,TR-nonIFCN,2023-08-12,2599,False,0.0,False
+436,Teyit,TR-IFCN,2023-08-12,1,False,0.0,True
+418,Doğrula,TR-IFCN,2023-08-14,0,True,1.0,True
+2887,Doğrula,TR-IFCN,2023-08-14,1490,False,0.0,False
+423,EN-IFCN,EN-IFCN,2023-08-14,0,True,1.0,True
+421,Doğrula,TR-IFCN,2023-08-15,0,True,1.0,True
+423,Doğrula,TR-IFCN,2023-08-15,1,False,0.0,True
+418,Teyit,TR-IFCN,2023-08-15,1,False,0.0,True
+3149,Doğruluk Payı,TR-IFCN,2023-08-15,2358,False,0.0,False
+425,Doğruluk Payı,TR-IFCN,2023-08-16,0,True,1.0,True
+423,Teyit,TR-IFCN,2023-08-16,2,False,0.0,True
+421,Teyit,TR-IFCN,2023-08-16,1,False,0.0,True
+425,Doğrula,TR-IFCN,2023-08-17,1,False,0.0,True
+11526,Malumatfuruş,TR-nonIFCN,2023-08-17,0,True,1.0,True
+301,Malumatfuruş,TR-nonIFCN,2023-08-17,1674,False,0.0,False
+11526,Teyit,TR-IFCN,2023-08-19,2,False,0.0,True
+426,Teyit,TR-IFCN,2023-08-19,0,True,0.5,True
+426,Malumatfuruş,TR-nonIFCN,2023-08-19,0,True,0.5,True
+11515,Malumatfuruş,TR-nonIFCN,2023-08-19,0,True,1.0,True
+426,Doğrula,TR-IFCN,2023-08-21,2,False,0.0,True
+11515,Teyit,TR-IFCN,2023-08-21,2,False,0.0,True
+426,Doğruluk Payı,TR-IFCN,2023-08-22,3,False,0.0,True
+3172,EN-IFCN,EN-IFCN,2023-08-22,0,True,1.0,True
+406,EN-IFCN,EN-IFCN,2023-08-22,0,True,1.0,True
+406,Doğrula,TR-IFCN,2023-08-23,1,False,0.0,True
+11516,Teyit,TR-IFCN,2023-08-23,530,False,0.0,False
+407,Teyit,TR-IFCN,2023-08-24,0,True,0.5,True
+407,Doğrula,TR-IFCN,2023-08-24,0,True,0.5,True
+194,Teyit,TR-IFCN,2023-08-24,0,True,1.0,False
+410,Doğrula,TR-IFCN,2023-08-28,1634,False,0.0,False
+9740,EN-IFCN,EN-IFCN,2023-08-29,0,True,1.0,False
+415,Teyit,TR-IFCN,2023-08-31,0,True,1.0,True
+11526,EN-IFCN,EN-IFCN,2023-08-31,14,False,0.0,True
+3172,Doğruluk Payı,TR-IFCN,2023-08-31,9,False,0.0,True
+407,Doğruluk Payı,TR-IFCN,2023-08-31,7,False,0.0,True
+215,EN-IFCN,EN-IFCN,2023-09-01,0,True,1.0,False
+9149,Malumatfuruş,TR-nonIFCN,2023-09-01,933,False,0.0,False
+414,Doğrula,TR-IFCN,2023-09-01,1207,False,0.0,False
+415,Doğrula,TR-IFCN,2023-09-01,1,False,0.0,True
+394,Doğrula,TR-IFCN,2023-09-04,1309,False,0.0,False
+395,Doğrula,TR-IFCN,2023-09-05,0,True,1.0,True
+396,Doğruluk Payı,TR-IFCN,2023-09-05,0,True,0.5,True
+3188,Teyit,TR-IFCN,2023-09-05,83,False,0.0,False
+396,Teyit,TR-IFCN,2023-09-05,0,True,0.5,True
+398,Teyit,TR-IFCN,2023-09-06,0,True,0.5,True
+398,Doğrula,TR-IFCN,2023-09-06,0,True,0.5,True
+397,Doğrula,TR-IFCN,2023-09-06,394,False,0.0,False
+396,Doğrula,TR-IFCN,2023-09-06,1,False,0.0,True
+11477,Teyit,TR-IFCN,2023-09-07,0,True,1.0,False
+3185,Doğruluk Payı,TR-IFCN,2023-09-07,0,True,1.0,True
+395,Teyit,TR-IFCN,2023-09-07,2,False,0.0,True
+3185,Teyit,TR-IFCN,2023-09-08,1,False,0.0,True
+13995,EN-IFCN,EN-IFCN,2023-09-09,1190,False,0.0,False
+1345,Malumatfuruş,TR-nonIFCN,2023-09-09,726,False,0.0,False
+402,Teyit,TR-IFCN,2023-09-11,0,True,1.0,True
+3187,EN-IFCN,EN-IFCN,2023-09-11,0,True,1.0,True
+3191,Doğruluk Payı,TR-IFCN,2023-09-12,459,False,0.0,False
+3203,Teyit,TR-IFCN,2023-09-12,0,True,1.0,True
+3187,Doğruluk Payı,TR-IFCN,2023-09-12,1,False,0.0,True
+184,Teyit,TR-IFCN,2023-09-12,0,True,1.0,False
+402,Doğrula,TR-IFCN,2023-09-12,1,False,0.0,True
+3291,Malumatfuruş,TR-nonIFCN,2023-09-13,1710,False,0.0,False
+11456,Teyit,TR-IFCN,2023-09-13,0,True,1.0,True
+401,Teyit,TR-IFCN,2023-09-13,910,False,0.0,False
+3188,Doğruluk Payı,TR-IFCN,2023-09-14,92,False,0.0,False
+3194,EN-IFCN,EN-IFCN,2023-09-14,0,True,0.5,True
+3194,Doğruluk Payı,TR-IFCN,2023-09-14,0,True,0.5,True
+11461,Malumatfuruş,TR-nonIFCN,2023-09-15,0,True,1.0,True
+11456,EN-IFCN,EN-IFCN,2023-09-16,3,False,0.0,True
+384,Doğrula,TR-IFCN,2023-09-18,650,False,0.0,False
+11461,Teyit,TR-IFCN,2023-09-18,3,False,0.0,True
+404,Doğrula,TR-IFCN,2023-09-18,0,True,0.5,True
+404,Malumatfuruş,TR-nonIFCN,2023-09-18,0,True,0.5,True
+11448,Teyit,TR-IFCN,2023-09-18,0,True,1.0,False
+10919,Malumatfuruş,TR-nonIFCN,2023-09-19,0,True,1.0,False
+3194,Teyit,TR-IFCN,2023-09-20,6,False,0.0,True
+12903,EN-IFCN,EN-IFCN,2023-09-20,641,False,0.0,False
+3203,Doğruluk Payı,TR-IFCN,2023-09-20,8,False,0.0,True
+11438,Teyit,TR-IFCN,2023-09-20,1145,False,0.0,False
+11097,EN-IFCN,EN-IFCN,2023-09-21,0,True,1.0,False
+11440,Teyit,TR-IFCN,2023-09-21,766,False,0.0,False
+389,Doğrula,TR-IFCN,2023-09-22,559,False,0.0,False
+3194,Malumatfuruş,TR-nonIFCN,2023-09-22,8,False,0.0,True
+390,Doğrula,TR-IFCN,2023-09-22,1227,False,0.0,False
+388,Doğrula,TR-IFCN,2023-09-22,837,False,0.0,False
+388,Teyit,TR-IFCN,2023-09-25,840,False,0.0,False
+11441,Doğrula,TR-IFCN,2023-09-25,203,False,0.0,False
+393,Doğrula,TR-IFCN,2023-09-25,0,True,1.0,True
+11441,Doğruluk Payı,TR-IFCN,2023-09-25,203,False,0.0,False
+11441,Teyit,TR-IFCN,2023-09-25,203,False,0.0,False
+2791,Malumatfuruş,TR-nonIFCN,2023-09-25,241,False,0.0,False
+393,Teyit,TR-IFCN,2023-09-26,1,False,0.0,True
+375,Teyit,TR-IFCN,2023-09-26,0,True,1.0,True
+11431,Teyit,TR-IFCN,2023-09-27,681,False,0.0,False
+373,Doğrula,TR-IFCN,2023-09-28,0,True,1.0,True
+13709,Malumatfuruş,TR-nonIFCN,2023-09-28,1090,False,0.0,False
+375,Doğrula,TR-IFCN,2023-09-29,3,False,0.0,True
+373,Doğruluk Payı,TR-IFCN,2023-10-02,4,False,0.0,True
+3252,EN-IFCN,EN-IFCN,2023-10-03,0,True,1.0,True
+3234,Doğruluk Payı,TR-IFCN,2023-10-03,0,True,0.5,True
+3234,Teyit,TR-IFCN,2023-10-03,0,True,0.5,True
+3258,EN-IFCN,EN-IFCN,2023-10-04,0,True,1.0,True
+3229,Doğruluk Payı,TR-IFCN,2023-10-05,1459,False,0.0,False
+338,Malumatfuruş,TR-nonIFCN,2023-10-07,0,True,1.0,False
+14047,Malumatfuruş,TR-nonIFCN,2023-10-07,1240,False,0.0,False
+9192,Malumatfuruş,TR-nonIFCN,2023-10-07,0,True,1.0,True
+10651,Teyit,TR-IFCN,2023-10-07,0,True,0.5,True
+361,Teyit,TR-IFCN,2023-10-07,0,True,1.0,False
+11424,Teyit,TR-IFCN,2023-10-07,890,False,0.0,False
+10651,Doğrula,TR-IFCN,2023-10-07,0,True,0.5,True
+11409,Teyit,TR-IFCN,2023-10-08,0,True,1.0,True
+361,Doğrula,TR-IFCN,2023-10-08,1,False,0.0,False
+363,Teyit,TR-IFCN,2023-10-08,0,True,1.0,True
+364,Teyit,TR-IFCN,2023-10-08,0,True,1.0,True
+10651,EN-IFCN,EN-IFCN,2023-10-09,2,False,0.0,True
+364,Doğrula,TR-IFCN,2023-10-09,1,False,0.0,True
+10651,Malumatfuruş,TR-nonIFCN,2023-10-09,2,False,0.0,True
+363,Doğrula,TR-IFCN,2023-10-09,1,False,0.0,True
+362,Doğrula,TR-IFCN,2023-10-09,187,False,0.0,False
+11413,Teyit,TR-IFCN,2023-10-09,0,True,0.5,True
+11413,EN-IFCN,EN-IFCN,2023-10-09,0,True,0.5,True
+105,EN-IFCN,EN-IFCN,2023-10-09,0,True,1.0,False
+344,Teyit,TR-IFCN,2023-10-09,0,True,1.0,True
+368,Doğruluk Payı,TR-IFCN,2023-10-10,0,True,1.0,True
+367,Doğrula,TR-IFCN,2023-10-10,2122,False,0.0,False
+11403,Teyit,TR-IFCN,2023-10-10,0,True,1.0,False
+369,Teyit,TR-IFCN,2023-10-10,0,True,1.0,False
+362,Teyit,TR-IFCN,2023-10-10,188,False,0.0,False
+350,Teyit,TR-IFCN,2023-10-10,0,True,1.0,True
+10651,Doğruluk Payı,TR-IFCN,2023-10-11,4,False,0.0,True
+11360,EN-IFCN,EN-IFCN,2023-10-11,0,True,1.0,True
+11387,Teyit,TR-IFCN,2023-10-11,583,False,0.0,False
+335,Teyit,TR-IFCN,2023-10-11,0,True,1.0,False
+134882,Teyit,TR-IFCN,2023-10-11,0,True,1.0,True
+369,Doğrula,TR-IFCN,2023-10-11,1,False,0.0,False
+338,EN-IFCN,EN-IFCN,2023-10-11,4,False,0.0,False
+368,Doğrula,TR-IFCN,2023-10-11,1,False,0.0,True
+370,Teyit,TR-IFCN,2023-10-12,882,False,0.0,False
+11409,EN-IFCN,EN-IFCN,2023-10-12,4,False,0.0,True
+350,Doğrula,TR-IFCN,2023-10-12,2,False,0.0,True
+371,Doğrula,TR-IFCN,2023-10-12,0,True,1.0,True
+11393,Malumatfuruş,TR-nonIFCN,2023-10-12,0,True,0.5,True
+370,Doğrula,TR-IFCN,2023-10-12,882,False,0.0,False
+11393,Teyit,TR-IFCN,2023-10-12,0,True,0.5,True
+15079,EN-IFCN,EN-IFCN,2023-10-13,1975,False,0.0,False
+9192,EN-IFCN,EN-IFCN,2023-10-13,6,False,0.0,True
+354,Teyit,TR-IFCN,2023-10-13,0,True,1.0,True
+6009,Malumatfuruş,TR-nonIFCN,2023-10-14,0,True,1.0,True
+11381,Teyit,TR-IFCN,2023-10-16,0,True,0.5,True
+11382,Teyit,TR-IFCN,2023-10-16,0,True,1.0,True
+11381,EN-IFCN,EN-IFCN,2023-10-16,0,True,0.5,True
+3402,Teyit,TR-IFCN,2023-10-16,0,True,1.0,False
+355,EN-IFCN,EN-IFCN,2023-10-16,0,True,1.0,True
+354,Doğrula,TR-IFCN,2023-10-16,3,False,0.0,True
+11386,EN-IFCN,EN-IFCN,2023-10-16,0,True,0.5,True
+11386,Teyit,TR-IFCN,2023-10-16,0,True,0.5,True
+368,EN-IFCN,EN-IFCN,2023-10-17,7,False,0.0,True
+6009,EN-IFCN,EN-IFCN,2023-10-17,3,False,0.0,True
+11382,EN-IFCN,EN-IFCN,2023-10-17,1,False,0.0,True
+369,EN-IFCN,EN-IFCN,2023-10-17,7,False,0.0,False
+3251,EN-IFCN,EN-IFCN,2023-10-17,0,True,1.0,True
+355,Doğrula,TR-IFCN,2023-10-17,1,False,0.0,True
+10242,EN-IFCN,EN-IFCN,2023-10-18,0,True,1.0,False
+3252,Doğruluk Payı,TR-IFCN,2023-10-18,15,False,0.0,True
+356,Teyit,TR-IFCN,2023-10-18,0,True,0.5,True
+3251,Doğruluk Payı,TR-IFCN,2023-10-18,1,False,0.0,True
+356,Doğrula,TR-IFCN,2023-10-18,0,True,0.5,True
+355,Teyit,TR-IFCN,2023-10-18,2,False,0.0,True
+3258,Doğruluk Payı,TR-IFCN,2023-10-18,14,False,0.0,True
+371,Teyit,TR-IFCN,2023-10-19,7,False,0.0,True
+357,Teyit,TR-IFCN,2023-10-19,0,True,0.5,False
+357,Doğrula,TR-IFCN,2023-10-19,0,True,0.5,False
+11360,Teyit,TR-IFCN,2023-10-19,8,False,0.0,True
+371,Doğruluk Payı,TR-IFCN,2023-10-19,7,False,0.0,True
+3458,EN-IFCN,EN-IFCN,2023-10-19,0,True,1.0,False
+3267,Teyit,TR-IFCN,2023-10-20,0,True,1.0,True
+360,Doğrula,TR-IFCN,2023-10-20,0,True,1.0,True
+3271,Malumatfuruş,TR-nonIFCN,2023-10-21,0,True,1.0,True
+360,Teyit,TR-IFCN,2023-10-21,1,False,0.0,True
+470,Malumatfuruş,TR-nonIFCN,2023-10-21,124,False,0.0,False
+34,Teyit,TR-IFCN,2023-10-23,0,True,1.0,False
+341,Teyit,TR-IFCN,2023-10-23,0,True,1.0,True
+342,Doğrula,TR-IFCN,2023-10-24,1097,False,0.0,False
+344,Doğrula,TR-IFCN,2023-10-24,15,False,0.0,True
+341,Doğrula,TR-IFCN,2023-10-24,1,False,0.0,True
+3267,Doğruluk Payı,TR-IFCN,2023-10-26,6,False,0.0,True
+3271,Doğruluk Payı,TR-IFCN,2023-10-26,5,False,0.0,True
+3267,EN-IFCN,EN-IFCN,2023-10-26,6,False,0.0,True
+11348,EN-IFCN,EN-IFCN,2023-10-27,0,True,0.5,True
+12148,EN-IFCN,EN-IFCN,2023-10-27,275,False,0.0,False
+9837,EN-IFCN,EN-IFCN,2023-10-27,0,True,1.0,False
+11348,Teyit,TR-IFCN,2023-10-27,0,True,0.5,True
+11353,Teyit,TR-IFCN,2023-10-28,0,True,1.0,True
+11312,EN-IFCN,EN-IFCN,2023-10-30,0,True,1.0,True
+9233,EN-IFCN,EN-IFCN,2023-10-30,0,True,1.0,True
+3772,Doğrula,TR-IFCN,2023-10-30,0,True,0.5,False
+346,Doğrula,TR-IFCN,2023-10-30,0,True,1.0,True
+3772,Teyit,TR-IFCN,2023-10-30,0,True,0.5,False
+11353,EN-IFCN,EN-IFCN,2023-10-31,3,False,0.0,True
+3772,EN-IFCN,EN-IFCN,2023-10-31,1,False,0.0,False
+346,Teyit,TR-IFCN,2023-10-31,1,False,0.0,True
+134882,EN-IFCN,EN-IFCN,2023-11-01,21,False,0.0,True
+10034,Doğrula,TR-IFCN,2023-11-01,1435,False,0.0,False
+339,Doğruluk Payı,TR-IFCN,2023-11-01,0,True,1.0,False
+11339,Teyit,TR-IFCN,2023-11-02,0,True,1.0,False
+9218,Malumatfuruş,TR-nonIFCN,2023-11-02,0,True,1.0,True
+330,Doğrula,TR-IFCN,2023-11-03,0,True,1.0,False
+11344,EN-IFCN,EN-IFCN,2023-11-03,0,True,0.5,True
+11344,Teyit,TR-IFCN,2023-11-03,0,True,0.5,True
+331,Doğrula,TR-IFCN,2023-11-06,0,True,1.0,True
+3289,Doğruluk Payı,TR-IFCN,2023-11-06,0,True,1.0,True
+332,Doğrula,TR-IFCN,2023-11-06,0,True,1.0,False
+542,Malumatfuruş,TR-nonIFCN,2023-11-06,178,False,0.0,False
+13236,EN-IFCN,EN-IFCN,2023-11-07,868,False,0.0,False
+333,Teyit,TR-IFCN,2023-11-07,0,True,1.0,True
+331,Teyit,TR-IFCN,2023-11-07,1,False,0.0,True
+333,Doğrula,TR-IFCN,2023-11-08,1,False,0.0,True
+9218,EN-IFCN,EN-IFCN,2023-11-08,6,False,0.0,True
+334,Teyit,TR-IFCN,2023-11-09,0,True,0.5,True
+334,Doğrula,TR-IFCN,2023-11-09,0,True,0.5,True
+3291,Doğruluk Payı,TR-IFCN,2023-11-09,1767,False,0.0,False
+11323,Doğruluk Payı,TR-IFCN,2023-11-09,0,True,1.0,False
+10884,Malumatfuruş,TR-nonIFCN,2023-11-10,0,True,1.0,False
+11323,Malumatfuruş,TR-nonIFCN,2023-11-10,1,False,0.0,False
+1672,Teyit,TR-IFCN,2023-11-10,980,False,0.0,False
+11323,Teyit,TR-IFCN,2023-11-10,1,False,0.0,False
+3294,Doğruluk Payı,TR-IFCN,2023-11-13,0,True,1.0,True
+336,Doğrula,TR-IFCN,2023-11-13,0,True,0.5,True
+3289,EN-IFCN,EN-IFCN,2023-11-13,7,False,0.0,True
+335,Doğrula,TR-IFCN,2023-11-13,33,False,0.0,False
+336,EN-IFCN,EN-IFCN,2023-11-13,0,True,0.5,True
+3303,Doğruluk Payı,TR-IFCN,2023-11-14,911,False,0.0,False
+3294,Teyit,TR-IFCN,2023-11-15,2,False,0.0,True
+3289,Malumatfuruş,TR-nonIFCN,2023-11-15,9,False,0.0,True
+3306,Doğruluk Payı,TR-IFCN,2023-11-15,0,True,1.0,True
+11312,Teyit,TR-IFCN,2023-11-15,16,False,0.0,True
+338,Doğrula,TR-IFCN,2023-11-15,39,False,0.0,False
+10884,EN-IFCN,EN-IFCN,2023-11-16,6,False,0.0,False
+339,Doğrula,TR-IFCN,2023-11-16,15,False,0.0,False
+11304,Malumatfuruş,TR-nonIFCN,2023-11-16,0,True,1.0,True
+3306,Teyit,TR-IFCN,2023-11-16,1,False,0.0,True
+13276,EN-IFCN,EN-IFCN,2023-11-18,907,False,0.0,False
+11242,EN-IFCN,EN-IFCN,2023-11-18,0,True,1.0,True
+9233,Malumatfuruş,TR-nonIFCN,2023-11-19,20,False,0.0,True
+3305,Doğruluk Payı,TR-IFCN,2023-11-20,0,True,1.0,False
+3311,Doğruluk Payı,TR-IFCN,2023-11-20,0,True,1.0,False
+255,Teyit,TR-IFCN,2023-11-22,0,True,1.0,False
+11304,Teyit,TR-IFCN,2023-11-22,6,False,0.0,True
+11295,EN-IFCN,EN-IFCN,2023-11-22,0,True,1.0,True
+3309,Doğruluk Payı,TR-IFCN,2023-11-22,2374,False,0.0,False
+11304,EN-IFCN,EN-IFCN,2023-11-23,7,False,0.0,True
+321,Doğrula,TR-IFCN,2023-11-23,0,True,1.0,True
+11295,Teyit,TR-IFCN,2023-11-23,1,False,0.0,True
+3313,Doğruluk Payı,TR-IFCN,2023-11-23,0,True,1.0,True
+4105,Teyit,TR-IFCN,2023-11-24,0,True,1.0,False
+11297,Teyit,TR-IFCN,2023-11-24,613,False,0.0,False
+15096,Malumatfuruş,TR-nonIFCN,2023-11-27,2023,False,0.0,False
+322,Doğruluk Payı,TR-IFCN,2023-11-28,1028,False,0.0,False
+322,Doğrula,TR-IFCN,2023-11-29,1029,False,0.0,False
+321,EN-IFCN,EN-IFCN,2023-11-30,7,False,0.0,True
+11260,EN-IFCN,EN-IFCN,2023-11-30,0,True,1.0,True
+339,EN-IFCN,EN-IFCN,2023-12-04,33,False,0.0,False
+325,Doğrula,TR-IFCN,2023-12-05,1472,False,0.0,False
+4344,Teyit,TR-IFCN,2023-12-05,0,True,1.0,False
+284,Malumatfuruş,TR-nonIFCN,2023-12-05,0,True,1.0,False
+3767,Doğruluk Payı,TR-IFCN,2023-12-05,0,True,1.0,False
+326,Doğrula,TR-IFCN,2023-12-06,0,True,1.0,True
+284,Teyit,TR-IFCN,2023-12-06,1,False,0.0,False
+3767,Teyit,TR-IFCN,2023-12-06,1,False,0.0,False
+14370,Malumatfuruş,TR-nonIFCN,2023-12-06,1449,False,0.0,False
+3332,Doğruluk Payı,TR-IFCN,2023-12-07,952,False,0.0,False
+10344,EN-IFCN,EN-IFCN,2023-12-08,0,True,1.0,False
+3337,EN-IFCN,EN-IFCN,2023-12-08,0,True,1.0,True
+15022,EN-IFCN,EN-IFCN,2023-12-08,1985,False,0.0,False
+255,EN-IFCN,EN-IFCN,2023-12-08,16,False,0.0,False
+206,EN-IFCN,EN-IFCN,2023-12-08,940,False,0.0,False
+11260,Teyit,TR-IFCN,2023-12-09,9,False,0.0,True
+322,Malumatfuruş,TR-nonIFCN,2023-12-09,1039,False,0.0,False
+3337,Doğruluk Payı,TR-IFCN,2023-12-11,3,False,0.0,True
+326,EN-IFCN,EN-IFCN,2023-12-11,5,False,0.0,True
+328,Doğrula,TR-IFCN,2023-12-11,0,True,1.0,True
+11266,Teyit,TR-IFCN,2023-12-11,736,False,0.0,False
+326,Teyit,TR-IFCN,2023-12-12,6,False,0.0,True
+3345,Doğruluk Payı,TR-IFCN,2023-12-12,2126,False,0.0,False
+308,Doğrula,TR-IFCN,2023-12-12,0,True,0.5,True
+307,Doğrula,TR-IFCN,2023-12-12,1223,False,0.0,False
+308,Teyit,TR-IFCN,2023-12-12,0,True,0.5,True
+293,EN-IFCN,EN-IFCN,2023-12-14,0,True,1.0,False
+11258,Teyit,TR-IFCN,2023-12-14,0,True,1.0,True
+328,Teyit,TR-IFCN,2023-12-15,4,False,0.0,True
+3351,Doğruluk Payı,TR-IFCN,2023-12-15,0,True,1.0,True
+11244,Teyit,TR-IFCN,2023-12-18,165,False,0.0,False
+11242,Teyit,TR-IFCN,2023-12-18,30,False,0.0,True
+3351,Teyit,TR-IFCN,2023-12-18,3,False,0.0,True
+3366,EN-IFCN,EN-IFCN,2023-12-19,0,True,1.0,True
+3313,Teyit,TR-IFCN,2023-12-20,27,False,0.0,True
+313,Doğruluk Payı,TR-IFCN,2023-12-20,0,True,1.0,True
+11231,Teyit,TR-IFCN,2023-12-21,161,False,0.0,False
+312,Teyit,TR-IFCN,2023-12-21,0,True,1.0,True
+311,Teyit,TR-IFCN,2023-12-21,0,True,1.0,True
+3648,EN-IFCN,EN-IFCN,2023-12-21,0,True,1.0,False
+310,Doğrula,TR-IFCN,2023-12-22,0,True,0.5,True
+3602,Teyit,TR-IFCN,2023-12-22,0,True,1.0,False
+311,Doğruluk Payı,TR-IFCN,2023-12-22,1,False,0.0,True
+11217,Malumatfuruş,TR-nonIFCN,2023-12-22,0,True,1.0,True
+312,Doğrula,TR-IFCN,2023-12-22,1,False,0.0,True
+311,Doğrula,TR-IFCN,2023-12-22,1,False,0.0,True
+310,Teyit,TR-IFCN,2023-12-22,0,True,0.5,True
+3360,Doğruluk Payı,TR-IFCN,2023-12-22,2027,False,0.0,False
+317,Teyit,TR-IFCN,2023-12-23,359,False,0.0,False
+313,Doğrula,TR-IFCN,2023-12-25,5,False,0.0,True
+11092,EN-IFCN,EN-IFCN,2023-12-26,0,True,1.0,False
+296,Teyit,TR-IFCN,2023-12-26,0,True,0.5,True
+297,Doğrula,TR-IFCN,2023-12-26,2148,False,0.0,False
+11217,Teyit,TR-IFCN,2023-12-26,4,False,0.0,True
+315,Doğrula,TR-IFCN,2023-12-26,2110,False,0.0,False
+317,Doğrula,TR-IFCN,2023-12-26,362,False,0.0,False
+296,Doğrula,TR-IFCN,2023-12-26,0,True,0.5,True
+3364,Doğruluk Payı,TR-IFCN,2023-12-26,0,True,1.0,False
+3767,Doğrula,TR-IFCN,2023-12-27,22,False,0.0,False
+11258,EN-IFCN,EN-IFCN,2023-12-27,13,False,0.0,True
+818,Teyit,TR-IFCN,2023-12-28,423,False,0.0,False
+3366,Doğruluk Payı,TR-IFCN,2023-12-28,9,False,0.0,True
+3950,Teyit,TR-IFCN,2023-12-29,0,True,1.0,False
+3372,Doğruluk Payı,TR-IFCN,2024-01-02,0,True,1.0,False
+300,Doğrula,TR-IFCN,2024-01-02,252,False,0.0,False
+301,Doğrula,TR-IFCN,2024-01-02,1812,False,0.0,False
+3378,Doğruluk Payı,TR-IFCN,2024-01-03,0,True,1.0,False
+11195,Teyit,TR-IFCN,2024-01-03,0,True,1.0,True
+302,Doğrula,TR-IFCN,2024-01-03,749,False,0.0,False
+290,Teyit,TR-IFCN,2024-01-04,183,False,0.0,False
+712,Malumatfuruş,TR-nonIFCN,2024-01-05,367,False,0.0,False
+3759,EN-IFCN,EN-IFCN,2024-01-05,0,True,1.0,False
+4424,EN-IFCN,EN-IFCN,2024-01-08,0,True,1.0,False
+290,EN-IFCN,EN-IFCN,2024-01-10,189,False,0.0,False
+289,Teyit,TR-IFCN,2024-01-10,0,True,1.0,True
+305,Doğrula,TR-IFCN,2024-01-10,0,True,1.0,True
+3411,Malumatfuruş,TR-nonIFCN,2024-01-11,0,True,1.0,True
+305,Teyit,TR-IFCN,2024-01-11,1,False,0.0,True
+288,Teyit,TR-IFCN,2024-01-11,0,True,1.0,True
+9855,EN-IFCN,EN-IFCN,2024-01-12,0,True,1.0,False
+291,Doğrula,TR-IFCN,2024-01-12,0,True,1.0,False
+290,Doğrula,TR-IFCN,2024-01-12,191,False,0.0,False
+288,Doğrula,TR-IFCN,2024-01-12,1,False,0.0,True
+289,Doğrula,TR-IFCN,2024-01-12,2,False,0.0,True
+3411,Teyit,TR-IFCN,2024-01-12,1,False,0.0,True
+3411,EN-IFCN,EN-IFCN,2024-01-12,1,False,0.0,True
+5949,Malumatfuruş,TR-nonIFCN,2024-01-13,0,True,1.0,True
+11195,Malumatfuruş,TR-nonIFCN,2024-01-14,11,False,0.0,True
+11168,Teyit,TR-IFCN,2024-01-15,0,True,0.5,True
+300,Doğruluk Payı,TR-IFCN,2024-01-15,265,False,0.0,False
+11167,Malumatfuruş,TR-nonIFCN,2024-01-15,0,True,1.0,True
+11168,EN-IFCN,EN-IFCN,2024-01-15,0,True,0.5,True
+5949,EN-IFCN,EN-IFCN,2024-01-15,2,False,0.0,True
+3813,EN-IFCN,EN-IFCN,2024-01-15,0,True,1.0,False
+292,Doğrula,TR-IFCN,2024-01-15,0,True,1.0,True
+11195,EN-IFCN,EN-IFCN,2024-01-16,13,False,0.0,True
+11167,Teyit,TR-IFCN,2024-01-16,1,False,0.0,True
+291,Teyit,TR-IFCN,2024-01-16,4,False,0.0,False
+258,EN-IFCN,EN-IFCN,2024-01-17,0,True,1.0,False
+5942,EN-IFCN,EN-IFCN,2024-01-17,0,True,1.0,True
+281,Teyit,TR-IFCN,2024-01-17,0,True,1.0,True
+293,Doğrula,TR-IFCN,2024-01-17,34,False,0.0,False
+293,Teyit,TR-IFCN,2024-01-18,35,False,0.0,False
+295,Doğrula,TR-IFCN,2024-01-19,0,True,1.0,True
+3399,Doğruluk Payı,TR-IFCN,2024-01-23,881,False,0.0,False
+3402,Doğruluk Payı,TR-IFCN,2024-01-23,99,False,0.0,False
+11147,Teyit,TR-IFCN,2024-01-24,560,False,0.0,False
+295,Teyit,TR-IFCN,2024-01-24,5,False,0.0,True
+3417,Teyit,TR-IFCN,2024-01-24,0,True,1.0,True
+292,Teyit,TR-IFCN,2024-01-24,9,False,0.0,True
+3144,Malumatfuruş,TR-nonIFCN,2024-01-25,169,False,0.0,False
+5940,Malumatfuruş,TR-nonIFCN,2024-01-25,1057,False,0.0,False
+284,EN-IFCN,EN-IFCN,2024-01-26,52,False,0.0,False
+281,Doğrula,TR-IFCN,2024-01-26,9,False,0.0,True
+5942,Malumatfuruş,TR-nonIFCN,2024-01-26,9,False,0.0,True
+11125,Malumatfuruş,TR-nonIFCN,2024-01-27,0,True,1.0,True
+11195,Doğruluk Payı,TR-IFCN,2024-01-29,26,False,0.0,True
+3411,Doğruluk Payı,TR-IFCN,2024-01-29,18,False,0.0,True
+11142,Teyit,TR-IFCN,2024-01-29,0,True,1.0,False
+3426,Teyit,TR-IFCN,2024-01-29,0,True,1.0,True
+11125,Teyit,TR-IFCN,2024-01-30,3,False,0.0,True
+282,Doğrula,TR-IFCN,2024-01-31,0,True,1.0,True
+3417,Doğruluk Payı,TR-IFCN,2024-01-31,7,False,0.0,True
+284,Doğrula,TR-IFCN,2024-02-01,58,False,0.0,False
+282,Teyit,TR-IFCN,2024-02-01,1,False,0.0,True
+1996,EN-IFCN,EN-IFCN,2024-02-02,861,False,0.0,False
+3503,EN-IFCN,EN-IFCN,2024-02-05,0,True,1.0,False
+3426,Doğruluk Payı,TR-IFCN,2024-02-05,7,False,0.0,True
+946,Teyit,TR-IFCN,2024-02-05,1084,False,0.0,False
+265,Malumatfuruş,TR-nonIFCN,2024-02-06,0,True,0.5,True
+265,Teyit,TR-IFCN,2024-02-06,0,True,0.5,True
+264,Doğrula,TR-IFCN,2024-02-07,0,True,1.0,True
+265,Doğrula,TR-IFCN,2024-02-07,1,False,0.0,True
+10256,EN-IFCN,EN-IFCN,2024-02-07,0,True,1.0,False
+3438,Teyit,TR-IFCN,2024-02-07,0,True,1.0,True
+265,Doğruluk Payı,TR-IFCN,2024-02-07,1,False,0.0,True
+265,EN-IFCN,EN-IFCN,2024-02-08,2,False,0.0,True
+5937,Malumatfuruş,TR-nonIFCN,2024-02-09,1361,False,0.0,False
+10997,Malumatfuruş,TR-nonIFCN,2024-02-09,0,True,1.0,False
+264,Teyit,TR-IFCN,2024-02-12,5,False,0.0,True
+28,Teyit,TR-IFCN,2024-02-12,0,True,1.0,False
+3435,Doğruluk Payı,TR-IFCN,2024-02-13,1770,False,0.0,False
+11387,Malumatfuruş,TR-nonIFCN,2024-02-13,708,False,0.0,False
+11107,Teyit,TR-IFCN,2024-02-14,519,False,0.0,False
+268,Malumatfuruş,TR-nonIFCN,2024-02-14,391,False,0.0,False
+268,Doğrula,TR-IFCN,2024-02-14,391,False,0.0,False
+3438,Doğruluk Payı,TR-IFCN,2024-02-19,12,False,0.0,True
+206,Teyit,TR-IFCN,2024-02-19,1013,False,0.0,False
+11097,Teyit,TR-IFCN,2024-02-19,151,False,0.0,False
+3437,Doğruluk Payı,TR-IFCN,2024-02-19,0,True,1.0,True
+3437,Teyit,TR-IFCN,2024-02-20,1,False,0.0,True
+11736,Malumatfuruş,TR-nonIFCN,2024-02-20,399,False,0.0,False
+1042,Doğruluk Payı,TR-IFCN,2024-02-20,1761,False,0.0,False
+3448,Doğruluk Payı,TR-IFCN,2024-02-21,1007,False,0.0,False
+11083,Teyit,TR-IFCN,2024-02-21,0,True,1.0,False
+30,Teyit,TR-IFCN,2024-02-22,0,True,1.0,False
+3458,Teyit,TR-IFCN,2024-02-22,126,False,0.0,False
+3451,Doğruluk Payı,TR-IFCN,2024-02-23,0,True,1.0,True
+11092,Teyit,TR-IFCN,2024-02-23,59,False,0.0,False
+9328,EN-IFCN,EN-IFCN,2024-02-23,0,True,0.5,True
+9328,Malumatfuruş,TR-nonIFCN,2024-02-23,0,True,0.5,True
+3458,Doğruluk Payı,TR-IFCN,2024-02-25,129,False,0.0,False
+13603,EN-IFCN,EN-IFCN,2024-02-26,1194,False,0.0,False
+3451,Teyit,TR-IFCN,2024-02-27,4,False,0.0,True
+252,Doğrula,TR-IFCN,2024-02-27,1550,False,0.0,False
+3467,Malumatfuruş,TR-nonIFCN,2024-02-27,0,True,1.0,True
+3448,Teyit,TR-IFCN,2024-02-28,1014,False,0.0,False
+253,Doğrula,TR-IFCN,2024-02-28,1795,False,0.0,False
+254,Teyit,TR-IFCN,2024-02-28,0,True,0.5,True
+2243,Teyit,TR-IFCN,2024-02-28,730,False,0.0,False
+254,Doğrula,TR-IFCN,2024-02-28,0,True,0.5,True
+255,Doğrula,TR-IFCN,2024-02-28,98,False,0.0,False
+14406,Malumatfuruş,TR-nonIFCN,2024-02-29,1563,False,0.0,False
+11047,Teyit,TR-IFCN,2024-03-04,0,True,1.0,False
+258,Doğrula,TR-IFCN,2024-03-05,48,False,0.0,False
+258,Teyit,TR-IFCN,2024-03-05,48,False,0.0,False
+3467,Doğruluk Payı,TR-IFCN,2024-03-05,7,False,0.0,True
+259,Teyit,TR-IFCN,2024-03-06,0,True,1.0,True
+259,Doğrula,TR-IFCN,2024-03-07,1,False,0.0,True
+11040,EN-IFCN,EN-IFCN,2024-03-08,0,True,1.0,True
+258,Doğruluk Payı,TR-IFCN,2024-03-08,51,False,0.0,False
+262,Malumatfuruş,TR-nonIFCN,2024-03-12,0,True,0.5,True
+260,Doğrula,TR-IFCN,2024-03-12,0,True,1.0,True
+262,Doğrula,TR-IFCN,2024-03-12,0,True,0.5,True
+917,EN-IFCN,EN-IFCN,2024-03-12,1146,False,0.0,False
+11040,Teyit,TR-IFCN,2024-03-13,5,False,0.0,True
+3478,Teyit,TR-IFCN,2024-03-18,0,True,0.5,True
+3478,Doğruluk Payı,TR-IFCN,2024-03-18,0,True,0.5,True
+10034,EN-IFCN,EN-IFCN,2024-03-19,1574,False,0.0,False
+260,Teyit,TR-IFCN,2024-03-19,7,False,0.0,True
+262,Teyit,TR-IFCN,2024-03-20,8,False,0.0,True
+242,Doğrula,TR-IFCN,2024-03-22,2463,False,0.0,False
+10389,Malumatfuruş,TR-nonIFCN,2024-03-24,0,True,1.0,False
+243,Teyit,TR-IFCN,2024-03-25,0,True,0.5,True
+11020,Teyit,TR-IFCN,2024-03-25,1006,False,0.0,False
+243,Doğrula,TR-IFCN,2024-03-25,0,True,0.5,True
+2077,EN-IFCN,EN-IFCN,2024-03-25,852,False,0.0,False
+11003,Teyit,TR-IFCN,2024-03-26,348,False,0.0,False
+3503,Doğruluk Payı,TR-IFCN,2024-03-26,50,False,0.0,False
+14953,Malumatfuruş,TR-nonIFCN,2024-03-27,2037,False,0.0,False
+3500,Doğruluk Payı,TR-IFCN,2024-03-27,0,True,1.0,True
+3513,Doğruluk Payı,TR-IFCN,2024-03-28,259,False,0.0,False
+3500,Teyit,TR-IFCN,2024-03-28,1,False,0.0,True
+3512,Doğruluk Payı,TR-IFCN,2024-03-28,0,True,1.0,True
+244,Teyit,TR-IFCN,2024-03-29,0,True,0.5,True
+244,Doğrula,TR-IFCN,2024-03-29,0,True,0.5,True
+3512,Teyit,TR-IFCN,2024-03-29,1,False,0.0,True
+10997,Teyit,TR-IFCN,2024-03-30,50,False,0.0,False
+199,Malumatfuruş,TR-nonIFCN,2024-03-30,0,True,1.0,False
+250,Doğrula,TR-IFCN,2024-04-01,0,True,1.0,True
+250,Teyit,TR-IFCN,2024-04-02,1,False,0.0,True
+230,Doğrula,TR-IFCN,2024-04-02,0,True,1.0,True
+5907,Malumatfuruş,TR-nonIFCN,2024-04-03,0,True,1.0,False
+3518,Doğruluk Payı,TR-IFCN,2024-04-04,507,False,0.0,False
+237,EN-IFCN,EN-IFCN,2024-04-04,0,True,1.0,False
+232,Doğrula,TR-IFCN,2024-04-04,1828,False,0.0,False
+12419,EN-IFCN,EN-IFCN,2024-04-05,561,False,0.0,False
+230,Teyit,TR-IFCN,2024-04-11,9,False,0.0,True
+1671,Malumatfuruş,TR-nonIFCN,2024-04-11,1134,False,0.0,False
+4221,Malumatfuruş,TR-nonIFCN,2024-04-14,0,True,1.0,False
+10970,Teyit,TR-IFCN,2024-04-14,0,True,1.0,False
+236,Teyit,TR-IFCN,2024-04-14,0,True,1.0,True
+10972,Teyit,TR-IFCN,2024-04-14,1268,False,0.0,False
+236,Doğrula,TR-IFCN,2024-04-15,1,False,0.0,True
+237,Doğrula,TR-IFCN,2024-04-15,11,False,0.0,False
+3540,EN-IFCN,EN-IFCN,2024-04-15,0,True,1.0,False
+3535,Doğruluk Payı,TR-IFCN,2024-04-15,0,True,1.0,True
+5899,EN-IFCN,EN-IFCN,2024-04-15,0,True,0.5,True
+5899,Malumatfuruş,TR-nonIFCN,2024-04-15,0,True,0.5,True
+10959,Teyit,TR-IFCN,2024-04-15,0,True,1.0,True
+291,Doğruluk Payı,TR-IFCN,2024-04-16,95,False,0.0,False
+3817,EN-IFCN,EN-IFCN,2024-04-16,0,True,1.0,False
+4221,EN-IFCN,EN-IFCN,2024-04-17,3,False,0.0,False
+7921,EN-IFCN,EN-IFCN,2024-04-17,1266,False,0.0,False
+2422,EN-IFCN,EN-IFCN,2024-04-17,665,False,0.0,False
+83,EN-IFCN,EN-IFCN,2024-04-17,1381,False,0.0,False
+14385,EN-IFCN,EN-IFCN,2024-04-17,1600,False,0.0,False
+10333,EN-IFCN,EN-IFCN,2024-04-17,0,True,1.0,False
+10227,EN-IFCN,EN-IFCN,2024-04-17,0,True,1.0,False
+13823,EN-IFCN,EN-IFCN,2024-04-17,1341,False,0.0,False
+14993,EN-IFCN,EN-IFCN,2024-04-17,2087,False,0.0,False
+4648,EN-IFCN,EN-IFCN,2024-04-18,2158,False,0.0,False
+3540,Doğruluk Payı,TR-IFCN,2024-04-18,3,False,0.0,False
+4221,Teyit,TR-IFCN,2024-04-19,5,False,0.0,False
+3535,EN-IFCN,EN-IFCN,2024-04-19,4,False,0.0,True
+220,Teyit,TR-IFCN,2024-04-19,0,True,1.0,True
+10959,EN-IFCN,EN-IFCN,2024-04-22,7,False,0.0,True
+3547,EN-IFCN,EN-IFCN,2024-04-22,0,True,1.0,True
+3585,EN-IFCN,EN-IFCN,2024-04-23,0,True,1.0,False
+3547,Doğruluk Payı,TR-IFCN,2024-04-23,1,False,0.0,True
+219,Malumatfuruş,TR-nonIFCN,2024-04-25,0,True,0.5,True
+220,Doğrula,TR-IFCN,2024-04-25,6,False,0.0,True
+219,Doğrula,TR-IFCN,2024-04-25,0,True,0.5,True
+793,EN-IFCN,EN-IFCN,2024-04-25,534,False,0.0,False
+3556,Doğruluk Payı,TR-IFCN,2024-04-27,0,True,1.0,False
+4630,EN-IFCN,EN-IFCN,2024-04-29,0,True,1.0,False
+14095,Malumatfuruş,TR-nonIFCN,2024-04-29,1473,False,0.0,False
+3585,Malumatfuruş,TR-nonIFCN,2024-04-29,6,False,0.0,False
+5892,Malumatfuruş,TR-nonIFCN,2024-04-30,1856,False,0.0,False
+222,Doğrula,TR-IFCN,2024-05-02,2726,False,0.0,False
+224,Doğrula,TR-IFCN,2024-05-02,1906,False,0.0,False
+10943,Teyit,TR-IFCN,2024-05-02,0,True,1.0,True
+3568,Doğruluk Payı,TR-IFCN,2024-05-03,0,True,1.0,True
+10943,EN-IFCN,EN-IFCN,2024-05-03,1,False,0.0,True
+3565,Doğruluk Payı,TR-IFCN,2024-05-06,0,True,1.0,True
+3568,Teyit,TR-IFCN,2024-05-06,3,False,0.0,True
+1174,EN-IFCN,EN-IFCN,2024-05-07,847,False,0.0,False
+225,Doğrula,TR-IFCN,2024-05-09,0,True,1.0,False
+226,Doğruluk Payı,TR-IFCN,2024-05-09,0,True,1.0,True
+10921,Malumatfuruş,TR-nonIFCN,2024-05-09,0,True,1.0,True
+10919,Teyit,TR-IFCN,2024-05-10,234,False,0.0,False
+227,Doğrula,TR-IFCN,2024-05-10,1498,False,0.0,False
+226,Doğrula,TR-IFCN,2024-05-10,1,False,0.0,True
+3642,Teyit,TR-IFCN,2024-05-11,0,True,1.0,False
+10921,Teyit,TR-IFCN,2024-05-11,2,False,0.0,True
+10924,Teyit,TR-IFCN,2024-05-13,0,True,1.0,True
+208,Doğrula,TR-IFCN,2024-05-13,0,True,1.0,True
+229,Doğrula,TR-IFCN,2024-05-13,1111,False,0.0,False
+3565,Teyit,TR-IFCN,2024-05-14,8,False,0.0,True
+10924,EN-IFCN,EN-IFCN,2024-05-14,1,False,0.0,True
+208,EN-IFCN,EN-IFCN,2024-05-16,3,False,0.0,True
+9401,Malumatfuruş,TR-nonIFCN,2024-05-17,359,False,0.0,False
+3642,EN-IFCN,EN-IFCN,2024-05-17,6,False,0.0,False
+210,Doğrula,TR-IFCN,2024-05-17,1206,False,0.0,False
+3590,Malumatfuruş,TR-nonIFCN,2024-05-20,0,True,0.3333333333333333,True
+3590,EN-IFCN,EN-IFCN,2024-05-20,0,True,0.3333333333333333,True
+3590,Teyit,TR-IFCN,2024-05-20,0,True,0.3333333333333333,True
+211,Doğrula,TR-IFCN,2024-05-20,2477,False,0.0,False
+3585,Doğruluk Payı,TR-IFCN,2024-05-21,28,False,0.0,False
+3591,Doğruluk Payı,TR-IFCN,2024-05-21,0,True,1.0,True
+10892,EN-IFCN,EN-IFCN,2024-05-21,0,True,1.0,True
+3568,EN-IFCN,EN-IFCN,2024-05-22,19,False,0.0,True
+3590,Doğrula,TR-IFCN,2024-05-22,2,False,0.0,True
+214,Doğrula,TR-IFCN,2024-05-23,1550,False,0.0,False
+1119,EN-IFCN,EN-IFCN,2024-05-23,827,False,0.0,False
+3590,Doğruluk Payı,TR-IFCN,2024-05-23,3,False,0.0,True
+216,Doğrula,TR-IFCN,2024-05-24,0,True,0.5,True
+215,Doğrula,TR-IFCN,2024-05-24,266,False,0.0,False
+10895,Teyit,TR-IFCN,2024-05-24,528,False,0.0,False
+3591,Teyit,TR-IFCN,2024-05-24,3,False,0.0,True
+216,Teyit,TR-IFCN,2024-05-24,0,True,0.5,True
+10892,Teyit,TR-IFCN,2024-05-24,3,False,0.0,True
+3611,Teyit,TR-IFCN,2024-05-24,0,True,1.0,True
+64,Teyit,TR-IFCN,2024-05-24,0,True,1.0,False
+10856,EN-IFCN,EN-IFCN,2024-05-27,0,True,1.0,True
+215,Teyit,TR-IFCN,2024-05-28,270,False,0.0,False
+3602,Doğruluk Payı,TR-IFCN,2024-05-28,158,False,0.0,False
+215,Doğruluk Payı,TR-IFCN,2024-05-29,271,False,0.0,False
+3603,Doğruluk Payı,TR-IFCN,2024-05-29,915,False,0.0,False
+694,Doğruluk Payı,TR-IFCN,2024-05-29,490,False,0.0,False
+10884,Teyit,TR-IFCN,2024-05-30,202,False,0.0,False
+3611,Doğruluk Payı,TR-IFCN,2024-05-31,7,False,0.0,True
+9789,EN-IFCN,EN-IFCN,2024-05-31,0,True,1.0,False
+894,Teyit,TR-IFCN,2024-06-03,714,False,0.0,False
+3626,Doğruluk Payı,TR-IFCN,2024-06-05,762,False,0.0,False
+199,Teyit,TR-IFCN,2024-06-05,67,False,0.0,False
+3620,Doğruluk Payı,TR-IFCN,2024-06-05,0,True,1.0,True
+3617,Doğruluk Payı,TR-IFCN,2024-06-05,731,False,0.0,False
+3620,Teyit,TR-IFCN,2024-06-06,1,False,0.0,True
+199,Doğrula,TR-IFCN,2024-06-07,69,False,0.0,False
+3620,EN-IFCN,EN-IFCN,2024-06-08,3,False,0.0,True
+3622,Teyit,TR-IFCN,2024-06-10,0,True,0.5,True
+3627,Doğruluk Payı,TR-IFCN,2024-06-10,0,True,1.0,True
+13901,Malumatfuruş,TR-nonIFCN,2024-06-10,1422,False,0.0,False
+3622,Doğruluk Payı,TR-IFCN,2024-06-10,0,True,0.5,True
+4069,Teyit,TR-IFCN,2024-06-11,0,True,1.0,False
+202,Doğrula,TR-IFCN,2024-06-12,507,False,0.0,False
+10034,Doğruluk Payı,TR-IFCN,2024-06-12,1659,False,0.0,False
+3627,Teyit,TR-IFCN,2024-06-13,3,False,0.0,True
+10856,Teyit,TR-IFCN,2024-06-14,18,False,0.0,True
+3642,Doğruluk Payı,TR-IFCN,2024-06-16,36,False,0.0,False
+3636,Doğruluk Payı,TR-IFCN,2024-06-16,0,True,1.0,True
+10843,Teyit,TR-IFCN,2024-06-17,1207,False,0.0,False
+10845,Teyit,TR-IFCN,2024-06-19,0,True,1.0,True
+10847,Teyit,TR-IFCN,2024-06-19,0,True,0.5,True
+10847,Malumatfuruş,TR-nonIFCN,2024-06-19,0,True,0.5,True
+10845,EN-IFCN,EN-IFCN,2024-06-20,1,False,0.0,True
+14933,Malumatfuruş,TR-nonIFCN,2024-06-21,2102,False,0.0,False
+10831,Teyit,TR-IFCN,2024-06-21,6196,False,0.0,False
+11047,EN-IFCN,EN-IFCN,2024-06-22,110,False,0.0,False
+3641,Doğruluk Payı,TR-IFCN,2024-06-24,0,True,1.0,True
+3641,Teyit,TR-IFCN,2024-06-25,1,False,0.0,True
+3636,Teyit,TR-IFCN,2024-06-25,9,False,0.0,True
+9433,Malumatfuruş,TR-nonIFCN,2024-06-26,1351,False,0.0,False
+3648,Doğruluk Payı,TR-IFCN,2024-06-26,188,False,0.0,False
+206,Doğrula,TR-IFCN,2024-06-27,1142,False,0.0,False
+3305,EN-IFCN,EN-IFCN,2024-06-27,220,False,0.0,False
+338,Teyit,TR-IFCN,2024-06-28,265,False,0.0,False
+10817,Malumatfuruş,TR-nonIFCN,2024-06-28,0,True,1.0,True
+799,Malumatfuruş,TR-nonIFCN,2024-06-28,1136,False,0.0,False
+3663,Doğruluk Payı,TR-IFCN,2024-06-30,1464,False,0.0,False
+3664,Teyit,TR-IFCN,2024-06-30,0,True,1.0,True
+1350,EN-IFCN,EN-IFCN,2024-07-01,1034,False,0.0,False
+3664,Doğruluk Payı,TR-IFCN,2024-07-01,1,False,0.0,True
+1862,Teyit,TR-IFCN,2024-07-02,1091,False,0.0,False
+10811,Malumatfuruş,TR-nonIFCN,2024-07-02,0,True,0.5,True
+10811,Teyit,TR-IFCN,2024-07-02,0,True,0.5,True
+3667,Doğruluk Payı,TR-IFCN,2024-07-03,0,True,0.5,True
+3706,EN-IFCN,EN-IFCN,2024-07-03,0,True,1.0,True
+10084,Teyit,TR-IFCN,2024-07-03,1333,False,0.0,False
+3667,Teyit,TR-IFCN,2024-07-03,0,True,0.5,True
+10555,EN-IFCN,EN-IFCN,2024-07-04,0,True,1.0,False
+10814,Teyit,TR-IFCN,2024-07-05,1038,False,0.0,False
+3670,Teyit,TR-IFCN,2024-07-06,0,True,1.0,True
+10817,Teyit,TR-IFCN,2024-07-06,8,False,0.0,True
+4148,Malumatfuruş,TR-nonIFCN,2024-07-06,0,True,1.0,False
+9439,Malumatfuruş,TR-nonIFCN,2024-07-06,2683,False,0.0,False
+3670,Doğruluk Payı,TR-IFCN,2024-07-08,2,False,0.0,True
+428,Doğruluk Payı,TR-IFCN,2024-07-08,1848,False,0.0,False
+3679,Doğruluk Payı,TR-IFCN,2024-07-09,0,True,1.0,True
+193,Doğrula,TR-IFCN,2024-07-09,1443,False,0.0,False
+3676,Doğruluk Payı,TR-IFCN,2024-07-09,0,True,1.0,True
+194,Doğrula,TR-IFCN,2024-07-09,320,False,0.0,False
+195,Doğrula,TR-IFCN,2024-07-11,0,True,0.5,True
+3679,Teyit,TR-IFCN,2024-07-11,2,False,0.0,True
+195,Teyit,TR-IFCN,2024-07-11,0,True,0.5,True
+3676,Teyit,TR-IFCN,2024-07-11,2,False,0.0,True
+10793,Teyit,TR-IFCN,2024-07-12,365,False,0.0,False
+357,Malumatfuruş,TR-nonIFCN,2024-07-12,267,False,0.0,False
+3681,Doğruluk Payı,TR-IFCN,2024-07-14,0,True,1.0,True
+3686,EN-IFCN,EN-IFCN,2024-07-16,0,True,1.0,True
+3681,Teyit,TR-IFCN,2024-07-17,3,False,0.0,True
+3699,Teyit,TR-IFCN,2024-07-19,0,True,1.0,True
+3686,Doğruluk Payı,TR-IFCN,2024-07-19,3,False,0.0,True
+175,Doğrula,TR-IFCN,2024-07-19,0,True,1.0,True
+177,Doğrula,TR-IFCN,2024-07-23,0,True,1.0,True
+175,Teyit,TR-IFCN,2024-07-23,4,False,0.0,True
+10034,Malumatfuruş,TR-nonIFCN,2024-07-23,1700,False,0.0,False
+10770,Teyit,TR-IFCN,2024-07-24,0,True,1.0,True
+177,Teyit,TR-IFCN,2024-07-24,1,False,0.0,True
+3699,Doğruluk Payı,TR-IFCN,2024-07-25,6,False,0.0,True
+3706,Doğruluk Payı,TR-IFCN,2024-07-25,22,False,0.0,True
+15189,EN-IFCN,EN-IFCN,2024-07-25,2395,False,0.0,False
+10758,Teyit,TR-IFCN,2024-07-26,612,False,0.0,False
+10770,EN-IFCN,EN-IFCN,2024-07-26,2,False,0.0,True
+10608,EN-IFCN,EN-IFCN,2024-07-28,0,True,1.0,False
+3708,Teyit,TR-IFCN,2024-07-29,0,True,0.5,True
+10764,Teyit,TR-IFCN,2024-07-29,1062,False,0.0,False
+3708,Doğruluk Payı,TR-IFCN,2024-07-29,0,True,0.5,True
+10748,Teyit,TR-IFCN,2024-07-29,2364,False,0.0,False
+255,Doğruluk Payı,TR-IFCN,2024-07-31,252,False,0.0,False
+181,Doğrula,TR-IFCN,2024-07-31,1282,False,0.0,False
+65,Teyit,TR-IFCN,2024-08-02,0,True,1.0,False
+3716,Doğruluk Payı,TR-IFCN,2024-08-02,520,False,0.0,False
+11477,Malumatfuruş,TR-nonIFCN,2024-08-06,334,False,0.0,False
+10728,Teyit,TR-IFCN,2024-08-06,0,True,1.0,True
+183,Teyit,TR-IFCN,2024-08-07,0,True,1.0,True
+4535,EN-IFCN,EN-IFCN,2024-08-08,2019,False,0.0,False
+182,Teyit,TR-IFCN,2024-08-09,0,True,0.3333333333333333,True
+183,Doğrula,TR-IFCN,2024-08-09,2,False,0.0,True
+10722,Teyit,TR-IFCN,2024-08-09,0,True,1.0,True
+182,Doğrula,TR-IFCN,2024-08-09,0,True,0.3333333333333333,True
+10728,EN-IFCN,EN-IFCN,2024-08-09,3,False,0.0,True
+182,Doğruluk Payı,TR-IFCN,2024-08-09,0,True,0.3333333333333333,True
+3724,Doğruluk Payı,TR-IFCN,2024-08-09,1492,False,0.0,False
+10722,Malumatfuruş,TR-nonIFCN,2024-08-10,1,False,0.0,True
+10719,Teyit,TR-IFCN,2024-08-12,0,True,1.0,True
+3311,Teyit,TR-IFCN,2024-08-13,267,False,0.0,False
+170,EN-IFCN,EN-IFCN,2024-08-15,0,True,1.0,False
+11003,Doğruluk Payı,TR-IFCN,2024-08-15,490,False,0.0,False
+184,Doğrula,TR-IFCN,2024-08-16,339,False,0.0,False
+10699,Teyit,TR-IFCN,2024-08-16,0,True,1.0,True
+2571,Teyit,TR-IFCN,2024-08-16,703,False,0.0,False
+2,Malumatfuruş,TR-nonIFCN,2024-08-18,0,True,1.0,False
+170,Doğruluk Payı,TR-IFCN,2024-08-19,4,False,0.0,False
+182,EN-IFCN,EN-IFCN,2024-08-19,10,False,0.0,True
+3378,EN-IFCN,EN-IFCN,2024-08-20,230,False,0.0,False
+10699,EN-IFCN,EN-IFCN,2024-08-20,4,False,0.0,True
+1682,Teyit,TR-IFCN,2024-08-20,1253,False,0.0,False
+165,Teyit,TR-IFCN,2024-08-21,0,True,1.0,True
+164,Doğrula,TR-IFCN,2024-08-22,1024,False,0.0,False
+3751,Doğruluk Payı,TR-IFCN,2024-08-23,1036,False,0.0,False
+168,Doğruluk Payı,TR-IFCN,2024-08-23,0,True,1.0,False
+165,Doğrula,TR-IFCN,2024-08-23,2,False,0.0,True
+165,Doğruluk Payı,TR-IFCN,2024-08-23,2,False,0.0,True
+164,Teyit,TR-IFCN,2024-08-23,1025,False,0.0,False
+170,Teyit,TR-IFCN,2024-08-26,11,False,0.0,False
+3759,Doğruluk Payı,TR-IFCN,2024-08-27,235,False,0.0,False
+3756,Doğruluk Payı,TR-IFCN,2024-08-27,0,True,1.0,False
+168,Teyit,TR-IFCN,2024-08-27,4,False,0.0,False
+10685,Malumatfuruş,TR-nonIFCN,2024-08-28,0,True,1.0,True
+3758,Doğruluk Payı,TR-IFCN,2024-08-29,912,False,0.0,False
+10685,Teyit,TR-IFCN,2024-09-02,5,False,0.0,True
+10719,EN-IFCN,EN-IFCN,2024-09-03,22,False,0.0,True
+166,Teyit,TR-IFCN,2024-09-07,0,True,1.0,False
+339,Teyit,TR-IFCN,2024-09-10,314,False,0.0,False
+3801,Malumatfuruş,TR-nonIFCN,2024-09-10,0,True,1.0,True
+3775,Teyit,TR-IFCN,2024-09-11,0,True,0.3333333333333333,True
+3772,Doğruluk Payı,TR-IFCN,2024-09-11,317,False,0.0,False
+3775,Malumatfuruş,TR-nonIFCN,2024-09-11,0,True,0.3333333333333333,True
+3775,Doğruluk Payı,TR-IFCN,2024-09-11,0,True,0.3333333333333333,True
+1965,EN-IFCN,EN-IFCN,2024-09-11,1094,False,0.0,False
+165,EN-IFCN,EN-IFCN,2024-09-12,22,False,0.0,True
+3801,Teyit,TR-IFCN,2024-09-12,2,False,0.0,True
+3774,Teyit,TR-IFCN,2024-09-13,0,True,0.5,True
+3774,Doğruluk Payı,TR-IFCN,2024-09-13,0,True,0.5,True
+2939,EN-IFCN,EN-IFCN,2024-09-16,509,False,0.0,False
+10645,Teyit,TR-IFCN,2024-09-16,1388,False,0.0,False
+3785,Malumatfuruş,TR-nonIFCN,2024-09-17,0,True,1.0,True
+332,Teyit,TR-IFCN,2024-09-17,316,False,0.0,False
+3785,Doğruluk Payı,TR-IFCN,2024-09-18,1,False,0.0,True
+3785,Teyit,TR-IFCN,2024-09-18,1,False,0.0,True
+3791,Doğruluk Payı,TR-IFCN,2024-09-19,0,True,0.3333333333333333,True
+3861,Teyit,TR-IFCN,2024-09-19,0,True,1.0,False
+3791,EN-IFCN,EN-IFCN,2024-09-19,0,True,0.3333333333333333,True
+3791,Teyit,TR-IFCN,2024-09-19,0,True,0.3333333333333333,True
+3585,Teyit,TR-IFCN,2024-09-20,150,False,0.0,False
+10623,Teyit,TR-IFCN,2024-09-22,0,True,1.0,True
+4217,Malumatfuruş,TR-nonIFCN,2024-09-23,0,True,1.0,False
+3793,Doğruluk Payı,TR-IFCN,2024-09-23,0,True,1.0,True
+3815,EN-IFCN,EN-IFCN,2024-09-24,0,True,1.0,False
+3802,Doğruluk Payı,TR-IFCN,2024-09-24,678,False,0.0,False
+3801,Doğruluk Payı,TR-IFCN,2024-09-24,14,False,0.0,True
+10538,EN-IFCN,EN-IFCN,2024-09-24,0,True,1.0,False
+3793,Teyit,TR-IFCN,2024-09-24,1,False,0.0,True
+3818,EN-IFCN,EN-IFCN,2024-09-26,0,True,1.0,False
+3807,Doğruluk Payı,TR-IFCN,2024-09-26,0,True,1.0,True
+10612,Teyit,TR-IFCN,2024-09-26,0,True,1.0,True
+3980,EN-IFCN,EN-IFCN,2024-09-27,0,True,1.0,False
+10623,EN-IFCN,EN-IFCN,2024-09-27,5,False,0.0,True
+3807,Teyit,TR-IFCN,2024-09-27,1,False,0.0,True
+10612,Malumatfuruş,TR-nonIFCN,2024-09-27,1,False,0.0,True
+3816,Malumatfuruş,TR-nonIFCN,2024-09-29,0,True,1.0,False
+3830,EN-IFCN,EN-IFCN,2024-09-30,0,True,1.0,True
+15,EN-IFCN,EN-IFCN,2024-09-30,0,True,1.0,False
+3815,Doğruluk Payı,TR-IFCN,2024-09-30,6,False,0.0,False
+3818,Doğruluk Payı,TR-IFCN,2024-09-30,4,False,0.0,False
+10606,Teyit,TR-IFCN,2024-09-30,0,True,1.0,True
+3816,EN-IFCN,EN-IFCN,2024-09-30,1,False,0.0,False
+3813,Doğruluk Payı,TR-IFCN,2024-10-01,260,False,0.0,False
+10608,Teyit,TR-IFCN,2024-10-01,65,False,0.0,False
+3816,Doğruluk Payı,TR-IFCN,2024-10-01,2,False,0.0,False
+3817,Doğruluk Payı,TR-IFCN,2024-10-02,169,False,0.0,False
+3822,Doğruluk Payı,TR-IFCN,2024-10-02,0,True,0.5,True
+12585,EN-IFCN,EN-IFCN,2024-10-02,837,False,0.0,False
+3812,Doğruluk Payı,TR-IFCN,2024-10-02,0,True,0.5,True
+10606,EN-IFCN,EN-IFCN,2024-10-02,2,False,0.0,True
+3822,Teyit,TR-IFCN,2024-10-02,0,True,0.5,True
+3812,Teyit,TR-IFCN,2024-10-02,0,True,0.5,True
+3823,Malumatfuruş,TR-nonIFCN,2024-10-02,0,True,1.0,True
+3822,EN-IFCN,EN-IFCN,2024-10-03,1,False,0.0,True
+5814,EN-IFCN,EN-IFCN,2024-10-03,0,True,0.5,True
+4250,EN-IFCN,EN-IFCN,2024-10-03,0,True,1.0,False
+5814,Malumatfuruş,TR-nonIFCN,2024-10-03,0,True,0.5,True
+3823,EN-IFCN,EN-IFCN,2024-10-03,1,False,0.0,True
+3823,Doğruluk Payı,TR-IFCN,2024-10-03,1,False,0.0,True
+3767,EN-IFCN,EN-IFCN,2024-10-04,304,False,0.0,False
+3821,Teyit,TR-IFCN,2024-10-04,0,True,0.5,True
+3821,Doğruluk Payı,TR-IFCN,2024-10-04,0,True,0.5,True
+105,Teyit,TR-IFCN,2024-10-04,361,False,0.0,False
+11003,EN-IFCN,EN-IFCN,2024-10-05,541,False,0.0,False
+3823,Teyit,TR-IFCN,2024-10-07,5,False,0.0,True
+4226,EN-IFCN,EN-IFCN,2024-10-07,0,True,1.0,False
+10589,Malumatfuruş,TR-nonIFCN,2024-10-07,0,True,1.0,True
+291,EN-IFCN,EN-IFCN,2024-10-07,269,False,0.0,False
+12490,EN-IFCN,EN-IFCN,2024-10-07,956,False,0.0,False
+10589,Teyit,TR-IFCN,2024-10-08,1,False,0.0,True
+3832,Doğruluk Payı,TR-IFCN,2024-10-09,0,True,1.0,True
+10574,EN-IFCN,EN-IFCN,2024-10-10,0,True,1.0,True
+3832,Teyit,TR-IFCN,2024-10-11,2,False,0.0,True
+3830,Doğruluk Payı,TR-IFCN,2024-10-11,11,False,0.0,True
+10574,Teyit,TR-IFCN,2024-10-12,2,False,0.0,True
+3847,Teyit,TR-IFCN,2024-10-14,0,True,1.0,True
+3837,Doğruluk Payı,TR-IFCN,2024-10-17,1808,False,0.0,False
+10558,Malumatfuruş,TR-nonIFCN,2024-10-18,0,True,1.0,True
+10557,Teyit,TR-IFCN,2024-10-18,0,True,1.0,True
+3861,EN-IFCN,EN-IFCN,2024-10-21,32,False,0.0,False
+10559,Teyit,TR-IFCN,2024-10-21,0,True,1.0,True
+10558,Teyit,TR-IFCN,2024-10-21,3,False,0.0,True
+10557,EN-IFCN,EN-IFCN,2024-10-21,3,False,0.0,True
+3847,Doğruluk Payı,TR-IFCN,2024-10-22,8,False,0.0,True
+10555,Teyit,TR-IFCN,2024-10-22,110,False,0.0,False
+105,Doğruluk Payı,TR-IFCN,2024-10-25,382,False,0.0,False
+4638,Teyit,TR-IFCN,2024-10-26,0,True,1.0,False
+9846,EN-IFCN,EN-IFCN,2024-10-29,0,True,1.0,False
+4638,EN-IFCN,EN-IFCN,2024-10-30,4,False,0.0,False
+10559,EN-IFCN,EN-IFCN,2024-10-30,9,False,0.0,True
+3863,Doğruluk Payı,TR-IFCN,2024-10-31,938,False,0.0,False
+3861,Doğruluk Payı,TR-IFCN,2024-11-01,43,False,0.0,False
+10538,Teyit,TR-IFCN,2024-11-01,38,False,0.0,False
+3813,Teyit,TR-IFCN,2024-11-01,291,False,0.0,False
+4634,EN-IFCN,EN-IFCN,2024-11-01,0,True,1.0,False
+3859,Doğruluk Payı,TR-IFCN,2024-11-04,1616,False,0.0,False
+3858,Doğruluk Payı,TR-IFCN,2024-11-04,0,True,1.0,True
+139,EN-IFCN,EN-IFCN,2024-11-04,0,True,1.0,False
+3858,Teyit,TR-IFCN,2024-11-05,1,False,0.0,True
+100,Doğruluk Payı,TR-IFCN,2024-11-08,1848,False,0.0,False
+166,Doğrula,TR-IFCN,2024-11-09,63,False,0.0,False
+3876,Doğruluk Payı,TR-IFCN,2024-11-11,1097,False,0.0,False
+3816,Teyit,TR-IFCN,2024-11-12,44,False,0.0,False
+963,Doğruluk Payı,TR-IFCN,2024-11-13,864,False,0.0,False
+168,Doğrula,TR-IFCN,2024-11-14,83,False,0.0,False
+4226,Teyit,TR-IFCN,2024-11-15,39,False,0.0,False
+11142,Malumatfuruş,TR-nonIFCN,2024-11-16,292,False,0.0,False
+10505,Teyit,TR-IFCN,2024-11-18,597,False,0.0,False
+3881,Doğruluk Payı,TR-IFCN,2024-11-18,0,True,1.0,True
+3881,EN-IFCN,EN-IFCN,2024-11-19,1,False,0.0,True
+3887,Doğruluk Payı,TR-IFCN,2024-11-19,0,True,1.0,True
+3929,Malumatfuruş,TR-nonIFCN,2024-11-19,0,True,1.0,True
+11403,EN-IFCN,EN-IFCN,2024-11-19,406,False,0.0,False
+3815,Teyit,TR-IFCN,2024-11-19,56,False,0.0,False
+10499,Teyit,TR-IFCN,2024-11-20,1673,False,0.0,False
+3881,Teyit,TR-IFCN,2024-11-21,3,False,0.0,True
+15,Doğruluk Payı,TR-IFCN,2024-11-21,52,False,0.0,False
+3887,Teyit,TR-IFCN,2024-11-21,2,False,0.0,True
+3889,Doğruluk Payı,TR-IFCN,2024-11-22,0,True,1.0,True
+2442,Malumatfuruş,TR-nonIFCN,2024-11-23,878,False,0.0,False
+3364,Teyit,TR-IFCN,2024-11-25,335,False,0.0,False
+3889,Teyit,TR-IFCN,2024-11-25,3,False,0.0,True
+3958,Teyit,TR-IFCN,2024-11-26,1169,False,0.0,False
+3900,Doğruluk Payı,TR-IFCN,2024-11-26,597,False,0.0,False
+3818,Teyit,TR-IFCN,2024-11-26,61,False,0.0,False
+2442,Teyit,TR-IFCN,2024-11-27,882,False,0.0,False
+169,Doğrula,TR-IFCN,2024-11-28,0,True,1.0,True
+10483,Teyit,TR-IFCN,2024-12-01,0,True,0.5,True
+10483,Malumatfuruş,TR-nonIFCN,2024-12-01,0,True,0.5,True
+3906,Doğruluk Payı,TR-IFCN,2024-12-02,0,True,1.0,True
+171,Teyit,TR-IFCN,2024-12-02,0,True,1.0,True
+3910,Teyit,TR-IFCN,2024-12-02,0,True,1.0,True
+170,Doğrula,TR-IFCN,2024-12-02,109,False,0.0,False
+10474,Malumatfuruş,TR-nonIFCN,2024-12-03,0,True,1.0,True
+3957,Malumatfuruş,TR-nonIFCN,2024-12-03,0,True,0.5,True
+3957,Teyit,TR-IFCN,2024-12-03,0,True,0.5,True
+3889,EN-IFCN,EN-IFCN,2024-12-03,11,False,0.0,True
+11580,EN-IFCN,EN-IFCN,2024-12-03,616,False,0.0,False
+3910,Doğruluk Payı,TR-IFCN,2024-12-03,1,False,0.0,True
+3917,Doğruluk Payı,TR-IFCN,2024-12-04,0,True,1.0,True
+10474,Teyit,TR-IFCN,2024-12-04,1,False,0.0,True
+4210,Teyit,TR-IFCN,2024-12-04,0,True,1.0,False
+3917,Teyit,TR-IFCN,2024-12-05,1,False,0.0,True
+169,Teyit,TR-IFCN,2024-12-05,7,False,0.0,True
+3906,Teyit,TR-IFCN,2024-12-05,3,False,0.0,True
+3919,Teyit,TR-IFCN,2024-12-06,0,True,0.3333333333333333,True
+3919,EN-IFCN,EN-IFCN,2024-12-06,0,True,0.3333333333333333,True
+171,Doğrula,TR-IFCN,2024-12-06,4,False,0.0,True
+3919,Doğruluk Payı,TR-IFCN,2024-12-06,0,True,0.3333333333333333,True
+10450,Teyit,TR-IFCN,2024-12-07,0,True,1.0,False
+428,Malumatfuruş,TR-nonIFCN,2024-12-09,2002,False,0.0,False
+119,Teyit,TR-IFCN,2024-12-10,0,True,1.0,False
+3922,Doğruluk Payı,TR-IFCN,2024-12-10,0,True,1.0,True
+13050,EN-IFCN,EN-IFCN,2024-12-10,1169,False,0.0,False
+3926,Doğruluk Payı,TR-IFCN,2024-12-10,0,True,1.0,True
+3922,Teyit,TR-IFCN,2024-12-11,1,False,0.0,True
+3929,Doğruluk Payı,TR-IFCN,2024-12-12,23,False,0.0,True
+10415,Malumatfuruş,TR-nonIFCN,2024-12-14,0,True,1.0,True
+155,Teyit,TR-IFCN,2024-12-16,0,True,1.0,True
+155,Doğrula,TR-IFCN,2024-12-17,1,False,0.0,True
+10415,Teyit,TR-IFCN,2024-12-17,3,False,0.0,True
+3926,Teyit,TR-IFCN,2024-12-17,7,False,0.0,True
+3942,Teyit,TR-IFCN,2024-12-18,0,True,1.0,True
+5603,EN-IFCN,EN-IFCN,2024-12-19,0,True,1.0,False
+3942,Doğruluk Payı,TR-IFCN,2024-12-19,1,False,0.0,True
+3949,Doğruluk Payı,TR-IFCN,2024-12-20,0,True,1.0,True
+3950,Doğruluk Payı,TR-IFCN,2024-12-23,360,False,0.0,False
+3949,Teyit,TR-IFCN,2024-12-23,3,False,0.0,True
+325,Doğruluk Payı,TR-IFCN,2024-12-23,1856,False,0.0,False
+3957,Doğruluk Payı,TR-IFCN,2024-12-25,22,False,0.0,True
+3958,Doğruluk Payı,TR-IFCN,2024-12-27,1200,False,0.0,False
+6625,EN-IFCN,EN-IFCN,2024-12-27,1174,False,0.0,False
+798,EN-IFCN,EN-IFCN,2024-12-28,774,False,0.0,False
+10084,Doğrula,TR-IFCN,2024-12-30,1513,False,0.0,False
+5907,EN-IFCN,EN-IFCN,2024-12-31,272,False,0.0,False
+3996,Teyit,TR-IFCN,2025-01-02,0,True,1.0,True
+3961,Doğruluk Payı,TR-IFCN,2025-01-03,0,True,1.0,True
+3963,Doğruluk Payı,TR-IFCN,2025-01-03,0,True,1.0,True
+11448,EN-IFCN,EN-IFCN,2025-01-03,473,False,0.0,False
+10389,Teyit,TR-IFCN,2025-01-06,288,False,0.0,False
+3966,Doğruluk Payı,TR-IFCN,2025-01-06,0,True,1.0,True
+3961,Teyit,TR-IFCN,2025-01-07,4,False,0.0,True
+3966,Teyit,TR-IFCN,2025-01-07,1,False,0.0,True
+3969,Teyit,TR-IFCN,2025-01-07,0,True,0.5,True
+3963,Teyit,TR-IFCN,2025-01-07,4,False,0.0,True
+3969,Doğruluk Payı,TR-IFCN,2025-01-07,0,True,0.5,True
+3974,Doğruluk Payı,TR-IFCN,2025-01-10,0,True,1.0,True
+3969,EN-IFCN,EN-IFCN,2025-01-13,6,False,0.0,True
+157,Teyit,TR-IFCN,2025-01-13,0,True,0.5,True
+157,Doğrula,TR-IFCN,2025-01-13,0,True,0.5,True
+3974,Teyit,TR-IFCN,2025-01-13,3,False,0.0,True
+10376,Malumatfuruş,TR-nonIFCN,2025-01-14,0,True,1.0,True
+3979,EN-IFCN,EN-IFCN,2025-01-15,0,True,1.0,True
+10369,Teyit,TR-IFCN,2025-01-15,0,True,1.0,True
+157,Doğruluk Payı,TR-IFCN,2025-01-15,2,False,0.0,True
+10450,Malumatfuruş,TR-nonIFCN,2025-01-15,39,False,0.0,False
+3980,Doğruluk Payı,TR-IFCN,2025-01-15,110,False,0.0,False
+3974,EN-IFCN,EN-IFCN,2025-01-16,6,False,0.0,True
+3979,Doğruluk Payı,TR-IFCN,2025-01-16,1,False,0.0,True
+3979,Teyit,TR-IFCN,2025-01-17,2,False,0.0,True
+10376,Teyit,TR-IFCN,2025-01-17,3,False,0.0,True
+3996,Doğruluk Payı,TR-IFCN,2025-01-20,18,False,0.0,True
+10505,Doğruluk Payı,TR-IFCN,2025-01-20,660,False,0.0,False
+10369,EN-IFCN,EN-IFCN,2025-01-21,6,False,0.0,True
+3998,Malumatfuruş,TR-nonIFCN,2025-01-22,0,True,1.0,True
+3998,Doğruluk Payı,TR-IFCN,2025-01-24,2,False,0.0,True
+397,Teyit,TR-IFCN,2025-01-28,904,False,0.0,False
+4003,Teyit,TR-IFCN,2025-01-29,0,True,1.0,True
+4003,Doğruluk Payı,TR-IFCN,2025-01-30,1,False,0.0,True
+13541,Malumatfuruş,TR-nonIFCN,2025-02-05,1507,False,0.0,False
+10346,Malumatfuruş,TR-nonIFCN,2025-02-07,0,True,1.0,True
+10344,Teyit,TR-IFCN,2025-02-07,427,False,0.0,False
+4020,Doğruluk Payı,TR-IFCN,2025-02-09,1892,False,0.0,False
+11339,Malumatfuruş,TR-nonIFCN,2025-02-10,466,False,0.0,False
+158,Teyit,TR-IFCN,2025-02-10,0,True,1.0,True
+10346,Teyit,TR-IFCN,2025-02-10,3,False,0.0,True
+10333,Teyit,TR-IFCN,2025-02-12,301,False,0.0,False
+158,Doğrula,TR-IFCN,2025-02-13,3,False,0.0,True
+2784,Malumatfuruş,TR-nonIFCN,2025-02-16,754,False,0.0,False
+13549,Doğruluk Payı,TR-IFCN,2025-02-17,1529,False,0.0,False
+139,Teyit,TR-IFCN,2025-02-17,105,False,0.0,False
+4040,Teyit,TR-IFCN,2025-02-19,0,True,1.0,True
+4040,Doğruluk Payı,TR-IFCN,2025-02-20,1,False,0.0,True
+13000,Malumatfuruş,TR-nonIFCN,2025-02-20,1216,False,0.0,False
+856,Malumatfuruş,TR-nonIFCN,2025-02-22,1304,False,0.0,False
+225,Malumatfuruş,TR-nonIFCN,2025-02-24,291,False,0.0,False
+3556,Teyit,TR-IFCN,2025-02-24,303,False,0.0,False
+10325,Teyit,TR-IFCN,2025-02-25,824,False,0.0,False
+10310,Teyit,TR-IFCN,2025-02-26,1856,False,0.0,False
+4054,Doğruluk Payı,TR-IFCN,2025-02-26,2205,False,0.0,False
+10312,Teyit,TR-IFCN,2025-03-04,1000,False,0.0,False
+4069,Doğruluk Payı,TR-IFCN,2025-03-07,269,False,0.0,False
+4079,Doğruluk Payı,TR-IFCN,2025-03-12,1974,False,0.0,False
+3372,Teyit,TR-IFCN,2025-03-13,436,False,0.0,False
+12608,Doğruluk Payı,TR-IFCN,2025-03-17,1012,False,0.0,False
+4088,Teyit,TR-IFCN,2025-03-20,0,True,0.5,True
+4088,Doğruluk Payı,TR-IFCN,2025-03-20,0,True,0.5,True
+4092,Doğruluk Payı,TR-IFCN,2025-03-21,0,True,1.0,True
+4092,Teyit,TR-IFCN,2025-03-22,1,False,0.0,True
+4096,Doğruluk Payı,TR-IFCN,2025-03-25,0,True,0.5,True
+4096,Teyit,TR-IFCN,2025-03-25,0,True,0.5,True
+4105,Doğruluk Payı,TR-IFCN,2025-03-26,488,False,0.0,False
+4109,Doğruluk Payı,TR-IFCN,2025-03-27,0,True,1.0,True
+4109,Teyit,TR-IFCN,2025-03-28,1,False,0.0,True
+162,Teyit,TR-IFCN,2025-03-29,0,True,1.0,True
+162,Doğrula,TR-IFCN,2025-04-02,4,False,0.0,True
+143,Teyit,TR-IFCN,2025-04-03,0,True,1.0,True
+143,Doğrula,TR-IFCN,2025-04-04,1,False,0.0,True
+1524,Teyit,TR-IFCN,2025-04-07,0,True,1.0,False
+145,Doğrula,TR-IFCN,2025-04-07,0,True,1.0,True
+125,Doğruluk Payı,TR-IFCN,2025-04-08,1875,False,0.0,False
+147,Doğrula,TR-IFCN,2025-04-09,0,True,1.0,True
+10256,Teyit,TR-IFCN,2025-04-10,428,False,0.0,False
+147,Teyit,TR-IFCN,2025-04-10,1,False,0.0,True
+4117,Doğruluk Payı,TR-IFCN,2025-04-10,2439,False,0.0,False
+145,Doğruluk Payı,TR-IFCN,2025-04-10,3,False,0.0,True
+1825,Teyit,TR-IFCN,2025-04-11,1396,False,0.0,False
+330,Doğruluk Payı,TR-IFCN,2025-04-11,525,False,0.0,False
+149,Doğrula,TR-IFCN,2025-04-11,2209,False,0.0,False
+151,Doğrula,TR-IFCN,2025-04-15,0,True,0.5,True
+151,Teyit,TR-IFCN,2025-04-15,0,True,0.5,True
+10242,Teyit,TR-IFCN,2025-04-16,546,False,0.0,False
+253,Malumatfuruş,TR-nonIFCN,2025-04-20,2212,False,0.0,False
+13663,Malumatfuruş,TR-nonIFCN,2025-04-21,1638,False,0.0,False
+4286,Teyit,TR-IFCN,2025-04-22,0,True,1.0,False
+134,Doğrula,TR-IFCN,2025-04-22,1119,False,0.0,False
+10221,Malumatfuruş,TR-nonIFCN,2025-04-23,0,True,1.0,True
+4286,Malumatfuruş,TR-nonIFCN,2025-04-23,1,False,0.0,False
+135,Doğrula,TR-IFCN,2025-04-24,0,True,0.5,True
+135,Doğruluk Payı,TR-IFCN,2025-04-24,0,True,0.5,True
+4148,Doğruluk Payı,TR-IFCN,2025-04-24,292,False,0.0,False
+136,Doğrula,TR-IFCN,2025-04-25,0,True,1.0,True
+3716,Malumatfuruş,TR-nonIFCN,2025-04-27,788,False,0.0,False
+136,Teyit,TR-IFCN,2025-04-28,3,False,0.0,True
+4157,Doğruluk Payı,TR-IFCN,2025-04-28,990,False,0.0,False
+138,Doğrula,TR-IFCN,2025-04-29,0,True,1.0,False
+139,Doğrula,TR-IFCN,2025-04-30,177,False,0.0,False
+10221,Teyit,TR-IFCN,2025-05-02,9,False,0.0,True
+4161,Doğruluk Payı,TR-IFCN,2025-05-05,0,True,1.0,True
+3716,Teyit,TR-IFCN,2025-05-05,796,False,0.0,False
+141,Doğrula,TR-IFCN,2025-05-06,2500,False,0.0,False
+142,Doğrula,TR-IFCN,2025-05-06,0,True,0.5,True
+4161,Teyit,TR-IFCN,2025-05-06,1,False,0.0,True
+142,Malumatfuruş,TR-nonIFCN,2025-05-06,0,True,0.5,True
+10227,Teyit,TR-IFCN,2025-05-07,385,False,0.0,False
+4177,Doğruluk Payı,TR-IFCN,2025-05-13,0,True,1.0,True
+125,Doğrula,TR-IFCN,2025-05-13,1910,False,0.0,False
+2422,Teyit,TR-IFCN,2025-05-13,1056,False,0.0,False
+4184,Teyit,TR-IFCN,2025-05-14,0,True,1.0,True
+127,Doğrula,TR-IFCN,2025-05-14,0,True,0.5,True
+4177,Teyit,TR-IFCN,2025-05-14,1,False,0.0,True
+127,Doğruluk Payı,TR-IFCN,2025-05-14,0,True,0.5,True
+4184,Doğruluk Payı,TR-IFCN,2025-05-15,1,False,0.0,True
+129,Doğrula,TR-IFCN,2025-05-16,0,True,0.5,True
+129,Teyit,TR-IFCN,2025-05-16,0,True,0.5,True
+110,Teyit,TR-IFCN,2025-05-20,0,True,1.0,True
+110,Doğrula,TR-IFCN,2025-05-21,1,False,0.0,True
+3716,Doğrula,TR-IFCN,2025-05-22,813,False,0.0,False
+4196,Teyit,TR-IFCN,2025-05-23,0,True,0.5,True
+4196,Doğruluk Payı,TR-IFCN,2025-05-23,0,True,0.5,True
+115,Doğrula,TR-IFCN,2025-05-28,0,True,1.0,True
+115,Teyit,TR-IFCN,2025-05-29,1,False,0.0,True
+118,Teyit,TR-IFCN,2025-05-30,0,True,1.0,True
+4203,Teyit,TR-IFCN,2025-06-02,0,True,0.5,True
+4203,Doğruluk Payı,TR-IFCN,2025-06-02,0,True,0.5,True
+118,Doğrula,TR-IFCN,2025-06-02,3,False,0.0,True
+3756,Teyit,TR-IFCN,2025-06-03,280,False,0.0,False
+4210,Doğruluk Payı,TR-IFCN,2025-06-03,181,False,0.0,False
+119,Doğrula,TR-IFCN,2025-06-03,175,False,0.0,False
+4216,Doğruluk Payı,TR-IFCN,2025-06-04,1195,False,0.0,False
+4217,Doğruluk Payı,TR-IFCN,2025-06-04,254,False,0.0,False
+100,Doğrula,TR-IFCN,2025-06-11,2063,False,0.0,False
+4221,Doğruluk Payı,TR-IFCN,2025-06-13,425,False,0.0,False
+3540,Teyit,TR-IFCN,2025-06-16,427,False,0.0,False
+4643,Teyit,TR-IFCN,2025-06-16,0,True,1.0,False
+4230,Doğruluk Payı,TR-IFCN,2025-06-16,0,True,1.0,True
+4230,Teyit,TR-IFCN,2025-06-17,1,False,0.0,True
+4226,Doğruluk Payı,TR-IFCN,2025-06-17,253,False,0.0,False
+4250,Doğruluk Payı,TR-IFCN,2025-06-17,257,False,0.0,False
+105,Doğrula,TR-IFCN,2025-06-18,618,False,0.0,False
+11003,Doğrula,TR-IFCN,2025-06-19,798,False,0.0,False
+107,Teyit,TR-IFCN,2025-06-20,0,True,1.0,True
+894,Malumatfuruş,TR-nonIFCN,2025-06-20,1096,False,0.0,False
+107,Doğrula,TR-IFCN,2025-06-22,2,False,0.0,True
+4254,Doğruluk Payı,TR-IFCN,2025-06-24,839,False,0.0,False
+93,Malumatfuruş,TR-nonIFCN,2025-07-01,0,True,1.0,True
+93,Doğrula,TR-IFCN,2025-07-03,2,False,0.0,True
+4274,Doğruluk Payı,TR-IFCN,2025-07-09,0,True,1.0,True
+4274,Teyit,TR-IFCN,2025-07-11,2,False,0.0,True
+4286,Doğruluk Payı,TR-IFCN,2025-07-18,87,False,0.0,False
+79,Teyit,TR-IFCN,2025-07-21,0,True,1.0,True
+4291,Doğruluk Payı,TR-IFCN,2025-07-22,0,True,1.0,True
+79,Doğrula,TR-IFCN,2025-07-22,1,False,0.0,True
+82,Malumatfuruş,TR-nonIFCN,2025-07-23,3534,False,0.0,False
+80,Doğrula,TR-IFCN,2025-07-23,1743,False,0.0,False
+4291,Teyit,TR-IFCN,2025-07-23,1,False,0.0,True
+10119,Malumatfuruş,TR-nonIFCN,2025-07-25,0,True,0.5,True
+82,Doğrula,TR-IFCN,2025-07-25,3536,False,0.0,False
+10119,Teyit,TR-IFCN,2025-07-25,0,True,0.5,True
+10124,Malumatfuruş,TR-nonIFCN,2025-07-27,0,True,1.0,True
+83,Doğrula,TR-IFCN,2025-07-28,1848,False,0.0,False
+10124,Teyit,TR-IFCN,2025-07-28,1,False,0.0,True
+85,Doğrula,TR-IFCN,2025-07-30,0,True,1.0,True
+85,Teyit,TR-IFCN,2025-08-02,3,False,0.0,True
+45,Malumatfuruş,TR-nonIFCN,2025-08-07,0,True,1.0,False
+13273,Doğrula,TR-IFCN,2025-08-12,2896,False,0.0,False
+70,Doğrula,TR-IFCN,2025-08-13,0,True,0.5,True
+70,Teyit,TR-IFCN,2025-08-13,0,True,0.5,True
+72,Teyit,TR-IFCN,2025-08-13,0,True,1.0,True
+73,Malumatfuruş,TR-nonIFCN,2025-08-15,0,True,1.0,True
+72,Doğrula,TR-IFCN,2025-08-15,2,False,0.0,True
+73,Teyit,TR-IFCN,2025-08-18,3,False,0.0,True
+73,Doğrula,TR-IFCN,2025-08-18,3,False,0.0,True
+4328,Doğruluk Payı,TR-IFCN,2025-08-19,1466,False,0.0,False
+74,Doğrula,TR-IFCN,2025-08-19,0,True,1.0,True
+74,Teyit,TR-IFCN,2025-08-20,1,False,0.0,True
+52,Malumatfuruş,TR-nonIFCN,2025-08-20,0,True,1.0,False
+4341,Doğruluk Payı,TR-IFCN,2025-08-26,0,True,1.0,False
+13398,Doğruluk Payı,TR-IFCN,2025-08-26,1658,False,0.0,False
+4344,Doğruluk Payı,TR-IFCN,2025-08-27,631,False,0.0,False
+4351,Doğruluk Payı,TR-IFCN,2025-09-05,0,True,1.0,True
+4403,Doğrula,TR-IFCN,2025-09-05,0,True,1.0,True
+4351,Teyit,TR-IFCN,2025-09-09,4,False,0.0,True
+4370,Doğruluk Payı,TR-IFCN,2025-09-11,0,True,1.0,True
+4370,Teyit,TR-IFCN,2025-09-12,1,False,0.0,True
+64,Doğrula,TR-IFCN,2025-09-12,476,False,0.0,False
+10086,Malumatfuruş,TR-nonIFCN,2025-09-13,0,True,1.0,True
+65,Doğrula,TR-IFCN,2025-09-15,409,False,0.0,False
+4373,Teyit,TR-IFCN,2025-09-15,0,True,1.0,True
+10086,Teyit,TR-IFCN,2025-09-15,2,False,0.0,True
+45,Doğrula,TR-IFCN,2025-09-16,40,False,0.0,False
+4373,Doğruluk Payı,TR-IFCN,2025-09-16,1,False,0.0,True
+47,Doğrula,TR-IFCN,2025-09-19,0,True,1.0,False
+4397,Doğruluk Payı,TR-IFCN,2025-09-29,0,True,1.0,True
+35,Malumatfuruş,TR-nonIFCN,2025-09-30,0,True,1.0,True
+4397,Teyit,TR-IFCN,2025-09-30,1,False,0.0,True
+52,Doğrula,TR-IFCN,2025-10-02,43,False,0.0,False
+9740,Malumatfuruş,TR-nonIFCN,2025-10-02,765,False,0.0,False
+4403,Doğruluk Payı,TR-IFCN,2025-10-03,28,False,0.0,True
+4403,Teyit,TR-IFCN,2025-10-03,28,False,0.0,True
+4341,Malumatfuruş,TR-nonIFCN,2025-10-06,41,False,0.0,False
+33,Doğrula,TR-IFCN,2025-10-15,0,True,1.0,True
+34,Doğrula,TR-IFCN,2025-10-15,723,False,0.0,False
+4424,Doğruluk Payı,TR-IFCN,2025-10-16,647,False,0.0,False
+35,Doğrula,TR-IFCN,2025-10-20,20,False,0.0,True
+34,Doğruluk Payı,TR-IFCN,2025-10-21,729,False,0.0,False
+4441,Malumatfuruş,TR-nonIFCN,2025-10-22,0,True,1.0,True
+35,Teyit,TR-IFCN,2025-10-23,23,False,0.0,True
+10069,Teyit,TR-IFCN,2025-10-23,0,True,1.0,True
+1158,Teyit,TR-IFCN,2025-10-27,1365,False,0.0,False
+4441,Doğruluk Payı,TR-IFCN,2025-10-27,5,False,0.0,True
+33,Doğruluk Payı,TR-IFCN,2025-10-30,15,False,0.0,True
+4459,Malumatfuruş,TR-nonIFCN,2025-11-02,0,True,1.0,True
+10048,Malumatfuruş,TR-nonIFCN,2025-11-02,0,True,1.0,True
+4453,Doğruluk Payı,TR-IFCN,2025-11-06,0,True,1.0,True
+401,Malumatfuruş,TR-nonIFCN,2025-11-08,1697,False,0.0,False
+4460,Doğruluk Payı,TR-IFCN,2025-11-10,0,True,1.0,True
+4453,Teyit,TR-IFCN,2025-11-10,4,False,0.0,True
+460,Malumatfuruş,TR-nonIFCN,2025-11-10,871,False,0.0,False
+4455,Doğruluk Payı,TR-IFCN,2025-11-11,0,True,1.0,True
+11323,Doğrula,TR-IFCN,2025-11-11,733,False,0.0,False
+4459,Doğruluk Payı,TR-IFCN,2025-11-12,10,False,0.0,True
+4455,Teyit,TR-IFCN,2025-11-13,2,False,0.0,True
+4460,Teyit,TR-IFCN,2025-11-14,4,False,0.0,True
+4459,Teyit,TR-IFCN,2025-11-14,12,False,0.0,True
+10069,Malumatfuruş,TR-nonIFCN,2025-11-15,23,False,0.0,True
+1524,Doğruluk Payı,TR-IFCN,2025-11-17,224,False,0.0,False
+10048,Teyit,TR-IFCN,2025-11-18,16,False,0.0,True
+4469,Doğruluk Payı,TR-IFCN,2025-11-19,0,True,1.0,False
+28,Doğrula,TR-IFCN,2025-11-28,655,False,0.0,False
+10022,Malumatfuruş,TR-nonIFCN,2025-11-28,0,True,0.5,True
+10022,Teyit,TR-IFCN,2025-11-28,0,True,0.5,True
+4492,Doğruluk Payı,TR-IFCN,2025-11-29,0,True,1.0,True
+30,Doğrula,TR-IFCN,2025-12-01,648,False,0.0,False
+30,Malumatfuruş,TR-nonIFCN,2025-12-01,648,False,0.0,False
+4491,Teyit,TR-IFCN,2025-12-04,0,True,0.5,True
+4492,Teyit,TR-IFCN,2025-12-04,5,False,0.0,True
+4491,Doğruluk Payı,TR-IFCN,2025-12-04,0,True,0.5,True
+31,Doğrula,TR-IFCN,2025-12-09,0,True,1.0,True
+138,Malumatfuruş,TR-nonIFCN,2025-12-09,224,False,0.0,False
+31,Teyit,TR-IFCN,2025-12-10,1,False,0.0,True
+11083,Malumatfuruş,TR-nonIFCN,2025-12-18,666,False,0.0,False
+9985,Malumatfuruş,TR-nonIFCN,2025-12-19,0,True,1.0,True
+9985,Teyit,TR-IFCN,2025-12-24,5,False,0.0,True
+47,Malumatfuruş,TR-nonIFCN,2025-12-25,97,False,0.0,False
+727,Doğruluk Payı,TR-IFCN,2025-12-25,3282,False,0.0,False
+4528,Doğruluk Payı,TR-IFCN,2025-12-26,1233,False,0.0,False
+9789,Malumatfuruş,TR-nonIFCN,2025-12-31,579,False,0.0,False
+9966,Malumatfuruş,TR-nonIFCN,2026-01-01,0,True,1.0,True
+32,Teyit,TR-IFCN,2026-01-03,0,True,1.0,True
+32,Doğrula,TR-IFCN,2026-01-04,1,False,0.0,True
+32,Doğruluk Payı,TR-IFCN,2026-01-05,2,False,0.0,True
+11,Doğrula,TR-IFCN,2026-01-05,2534,False,0.0,False
+4535,Doğruluk Payı,TR-IFCN,2026-01-05,2534,False,0.0,False
+4542,Doğruluk Payı,TR-IFCN,2026-01-06,0,True,1.0,True
+12,Teyit,TR-IFCN,2026-01-06,0,True,0.5,True
+12,Doğrula,TR-IFCN,2026-01-06,0,True,0.5,True
+4542,Teyit,TR-IFCN,2026-01-07,1,False,0.0,True
+9966,Teyit,TR-IFCN,2026-01-07,6,False,0.0,True
+14,Doğrula,TR-IFCN,2026-01-09,2307,False,0.0,False
+15,Teyit,TR-IFCN,2026-01-13,470,False,0.0,False
+15,Doğrula,TR-IFCN,2026-01-14,471,False,0.0,False
+4557,Doğruluk Payı,TR-IFCN,2026-01-14,0,True,1.0,True
+4557,Teyit,TR-IFCN,2026-01-15,1,False,0.0,True
+17,Teyit,TR-IFCN,2026-01-16,0,True,1.0,True
+4568,Malumatfuruş,TR-nonIFCN,2026-01-18,0,True,1.0,True
+732,Teyit,TR-IFCN,2026-01-19,1113,False,0.0,False
+17,Doğrula,TR-IFCN,2026-01-19,3,False,0.0,True
+18,Doğrula,TR-IFCN,2026-01-20,0,True,1.0,True
+18,Teyit,TR-IFCN,2026-01-21,1,False,0.0,True
+4579,Teyit,TR-IFCN,2026-01-22,0,True,1.0,True
+4568,Doğruluk Payı,TR-IFCN,2026-01-26,8,False,0.0,True
+4579,Doğruluk Payı,TR-IFCN,2026-01-27,5,False,0.0,True
+5603,Malumatfuruş,TR-nonIFCN,2026-01-27,404,False,0.0,False
+19,Doğrula,TR-IFCN,2026-01-28,2547,False,0.0,False
+21,Teyit,TR-IFCN,2026-02-02,0,True,1.0,True
+0,Teyit,TR-IFCN,2026-02-02,0,True,1.0,True
+20,Teyit,TR-IFCN,2026-02-02,0,True,0.5,True
+20,Doğrula,TR-IFCN,2026-02-02,0,True,0.5,True
+20,Malumatfuruş,TR-nonIFCN,2026-02-03,1,False,0.0,True
+21,Doğrula,TR-IFCN,2026-02-04,2,False,0.0,True
+0,Doğrula,TR-IFCN,2026-02-04,2,False,0.0,True
+4593,Teyit,TR-IFCN,2026-02-04,0,True,0.5,True
+4593,Doğruluk Payı,TR-IFCN,2026-02-04,0,True,0.5,True
+4604,Malumatfuruş,TR-nonIFCN,2026-02-08,0,True,1.0,True
+4604,Doğruluk Payı,TR-IFCN,2026-02-09,1,False,0.0,True
+21,Doğruluk Payı,TR-IFCN,2026-02-09,7,False,0.0,True
+3,Teyit,TR-IFCN,2026-02-12,0,True,0.5,True
+2,Doğrula,TR-IFCN,2026-02-12,543,False,0.0,False
+3,Doğrula,TR-IFCN,2026-02-12,0,True,0.5,True
+4,Teyit,TR-IFCN,2026-02-17,0,True,0.5,True
+4,Doğrula,TR-IFCN,2026-02-17,0,True,0.5,True
+4616,Malumatfuruş,TR-nonIFCN,2026-02-18,0,True,1.0,True
+5,Doğrula,TR-IFCN,2026-02-19,2572,False,0.0,False
+4469,Malumatfuruş,TR-nonIFCN,2026-02-21,94,False,0.0,False
+4616,Doğruluk Payı,TR-IFCN,2026-02-23,5,False,0.0,True
+9878,Teyit,TR-IFCN,2026-02-23,1045,False,0.0,False
+8,Doğrula,TR-IFCN,2026-02-26,0,True,1.0,True
+8,Teyit,TR-IFCN,2026-02-27,1,False,0.0,True
+369,Malumatfuruş,TR-nonIFCN,2026-02-27,871,False,0.0,False
+9855,Teyit,TR-IFCN,2026-02-28,778,False,0.0,False
+237,Teyit,TR-IFCN,2026-02-28,695,False,0.0,False
+4628,Teyit,TR-IFCN,2026-03-01,0,True,1.0,True
+4630,Teyit,TR-IFCN,2026-03-01,671,False,0.0,False
+4634,Teyit,TR-IFCN,2026-03-01,485,False,0.0,False
+4643,Doğruluk Payı,TR-IFCN,2026-03-02,259,False,0.0,False
+4634,Doğruluk Payı,TR-IFCN,2026-03-02,486,False,0.0,False
+4630,Doğruluk Payı,TR-IFCN,2026-03-02,672,False,0.0,False
+4628,Doğruluk Payı,TR-IFCN,2026-03-02,1,False,0.0,True
+9846,Teyit,TR-IFCN,2026-03-02,489,False,0.0,False
+4638,Doğruluk Payı,TR-IFCN,2026-03-03,493,False,0.0,False
+4221,Doğrula,TR-IFCN,2026-03-03,688,False,0.0,False
+4652,Teyit,TR-IFCN,2026-03-03,0,True,1.0,True
+361,Doğruluk Payı,TR-IFCN,2026-03-04,879,False,0.0,False
+9837,Teyit,TR-IFCN,2026-03-04,859,False,0.0,False
+4250,Teyit,TR-IFCN,2026-03-04,517,False,0.0,False
+10970,Malumatfuruş,TR-nonIFCN,2026-03-06,691,False,0.0,False
+4648,Doğruluk Payı,TR-IFCN,2026-03-06,2845,False,0.0,False
+4652,Doğruluk Payı,TR-IFCN,2026-03-09,6,False,0.0,True

@@ -1,0 +1,178 @@
+{
+  "random_seed": 42,
+  "input": {
+    "facturk_csv": "../data/FACTurk.csv",
+    "factors_csv": "../data/FACTors.csv",
+    "dmm_parquet": "../data/dmm.parquet",
+    "group_mapping_csv": "config/group_mapping.csv",
+    "dogrula_dates_csv": "resources/dogrula_publication_dates.csv"
+  },
+  "output": {
+    "base_dir": "outputs_v3",
+    "tables_dir": "outputs_v3/tables",
+    "logs_dir": "outputs_v3/logs",
+    "cache_dir": "outputs_v3/cache",
+    "embedding_cache_dir": "outputs_v3/claim_embeddings",
+    "figures_dir": "../figures"
+  },
+  "groups": {
+    "codes": {
+      "IFCN Turkish independent": "TR-IFCN",
+      "Non-IFCN Turkish independent": "TR-nonIFCN",
+      "Government sources": "TR-State",
+      "English IFCN sources": "EN-IFCN"
+    },
+    "order": [
+      "TR-IFCN",
+      "TR-nonIFCN",
+      "TR-State",
+      "EN-IFCN"
+    ],
+    "turkish": [
+      "TR-IFCN",
+      "TR-nonIFCN",
+      "TR-State"
+    ],
+    "undated": [
+      "TR-State"
+    ]
+  },
+  "production": {
+    "common_window_start": "2016-01",
+    "common_window_end": "2024-12",
+    "last_complete_year": {
+      "TR-IFCN": 2025,
+      "TR-nonIFCN": 2025,
+      "EN-IFCN": 2024
+    },
+    "dormant_min_months": 3,
+    "peak_robust_z": 3.5
+  },
+  "overlap": {
+    "exact_min_len": 20,
+    "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "embedding_batch_size": 256,
+    "primary_threshold": 0.86,
+    "sensitivity_thresholds": [
+      0.8,
+      0.9
+    ],
+    "episode_window_days": 30,
+    "validation_sample_per_pair": 50,
+    "min_pairs_for_agreement": 20
+  },
+  "stats": {
+    "alpha": 0.05
+  },
+  "text": {
+    "en_sample_size": 10000,
+    "en_sample_min_per_org": 100,
+    "doc_embedding_max_seq_length": 128,
+    "bertopic_min_topic_size": 50,
+    "bertopic_nr_topics": null,
+    "stability_seeds": [
+      1,
+      2,
+      3
+    ],
+    "topic_drift_min_docs_per_year": 100,
+    "topic_emergence_share": 0.03,
+    "events": [
+      {
+        "name": "COVID-19 pandemic",
+        "month": "2020-03",
+        "keywords": [
+          "covid",
+          "koronavirüs",
+          "coronavirus",
+          "aşı",
+          "vaccine"
+        ]
+      },
+      {
+        "name": "Russian invasion of Ukraine",
+        "month": "2022-02",
+        "keywords": [
+          "ukrayna",
+          "ukraine",
+          "rusya",
+          "russia",
+          "putin"
+        ]
+      },
+      {
+        "name": "Kahramanmaraş earthquakes",
+        "month": "2023-02",
+        "keywords": [
+          "deprem",
+          "earthquake",
+          "kahramanmaraş",
+          "hatay"
+        ]
+      },
+      {
+        "name": "Türkiye general elections",
+        "month": "2023-05",
+        "keywords": [
+          "seçim",
+          "oy",
+          "election",
+          "ysk",
+          "sandık",
+          "aday",
+          "ince"
+        ]
+      },
+      {
+        "name": "Israel-Gaza war",
+        "month": "2023-10",
+        "keywords": [
+          "gazze",
+          "israil",
+          "gaza",
+          "israel",
+          "hamas"
+        ]
+      }
+    ],
+    "event_exclude_topics": [66],
+    "event_window_before": 6,
+    "event_window_after": 12,
+    "ner_models": {
+      "tr": "akdeniz27/bert-base-turkish-cased-ner",
+      "en": "dslim/bert-base-NER"
+    },
+    "ner_batch_size": 32,
+    "sentiment_model": "cardiffnlp/twitter-xlm-roberta-base-sentiment",
+    "sentiment_window_tokens": 128,
+    "sentiment_max_windows": 1,
+    "actor_sentences_per_cell": "all",
+    "mattr_window": 50,
+    "semantic_umap_docs_per_group": 2500,
+    "semantic_knn": 10,
+    "semantic_bootstrap": 200,
+    "semantic_n_clusters": 4,
+    "ner_source": "title_and_claim",
+    "ner_tr_cache": "outputs_v3/cache/ner_tr_claims_v2.csv",
+    "gazetteer_min_doc_freq": 3,
+    "sentiment_docs_per_group": "all",
+    "torch_threads": 12,
+    "en_full_text": true,
+    "stanza_tr_package": "boun",
+    "stanza_pos_output": "outputs_v3/cache/stanza_tr_pos.parquet",
+    "topic_fit_on_sample": true,
+    "ner_en_full_output": "outputs_v3/cache/ner_en_all_claims.parquet",
+    "sentiment_docs_output": "outputs_v3/cache/sentiment_all_docs.parquet",
+    "sentiment_actor_output": "outputs_v3/cache/sentiment_actor_all.parquet",
+    "gazetteer_min_median_score": {
+      "en": {
+        "single": 0.8,
+        "multi": 0.9
+      },
+      "tr": {
+        "single": 0.0,
+        "multi": 0.0
+      }
+    }
+  }
+}

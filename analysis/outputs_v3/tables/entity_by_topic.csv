@@ -1,0 +1,497 @@
+topic,label,entity_key,n_docs,entity
+0,ORGANISATION,facebook,4687,Facebook
+0,ORGANISATION,twitter,2675,Twitter
+0,ORGANISATION,youtube,2433,YouTube
+0,LOCATION,ısrael,2163,Israel
+0,LOCATION,ukraine,2039,Ukraine
+0,LOCATION,russia,1977,Russia
+0,ORGANISATION,google,1790,Google
+0,ORGANISATION,hamas,1765,Hamas
+1,ORGANISATION,facebook,4853,Facebook
+1,ORGANISATION,twitter,2256,Twitter
+1,ORGANISATION,cdc,1990,CDC
+1,LOCATION,u.s,1863,U.S
+1,ORGANISATION,world health organization,1698,World Health Organization
+1,ORGANISATION,centers for disease control and prevention,1413,Centers for Disease Control and Prevention
+1,ORGANISATION,afp,1266,AFP
+1,ORGANISATION,pfizer,1264,Pfizer
+2,ORGANISATION,facebook,8973,Facebook
+2,LOCATION,ındia,7914,India
+2,ORGANISATION,twitter,6382,Twitter
+2,ORGANISATION,youtube,5572,YouTube
+2,ORGANISATION,google,4800,Google
+2,ORGANISATION,bjp,4171,BJP
+2,ORGANISATION,ındian,4106,Indian
+2,ORGANISATION,whatsapp,3888,WhatsApp
+3,ORGANISATION,facebook,362,Facebook
+3,ORGANISATION,twitter,280,Twitter
+3,PERSON,recep tayyip erdoğan,268,Recep Tayyip Erdoğan
+3,LOCATION,türkiye,227,Türkiye
+3,ORGANISATION,chp,194,CHP
+3,ORGANISATION,ak parti,149,AK Parti
+3,LOCATION,u.s,138,U.S
+3,ORGANISATION,cumhurbaşkanlığı,126,Cumhurbaşkanlığı
+4,ORGANISATION,facebook,707,Facebook
+4,ORGANISATION,youtube,487,YouTube
+4,ORGANISATION,twitter,415,Twitter
+4,ORGANISATION,google,388,Google
+4,ORGANISATION,afp,285,AFP
+4,LOCATION,japan,188,Japan
+4,LOCATION,turkey,184,Turkey
+4,LOCATION,türkiye,179,Türkiye
+5,ORGANISATION,twitter,116,Twitter
+5,ORGANISATION,facebook,108,Facebook
+5,LOCATION,istanbul,103,İstanbul
+5,LOCATION,türkiye,98,Türkiye
+5,ORGANISATION,hürriyet,84,Hürriyet
+5,ORGANISATION,cumhuriyet,51,Cumhuriyet
+5,PERSON,cemal süreya,51,Cemal Süreya
+5,ORGANISATION,google,50,Google
+6,PERSON,donald trump,3711,Donald Trump
+6,LOCATION,u.s,1820,U.S
+6,ORGANISATION,facebook,1386,Facebook
+6,ORGANISATION,twitter,1042,Twitter
+6,LOCATION,white house,1026,White House
+6,LOCATION,united states,865,United States
+6,PERSON,hillary clinton,694,Hillary Clinton
+6,PERSON,barack obama,660,Barack Obama
+7,ORGANISATION,nasa,636,NASA
+7,ORGANISATION,facebook,433,Facebook
+7,LOCATION,earth,381,Earth
+7,ORGANISATION,twitter,226,Twitter
+7,ORGANISATION,youtube,206,YouTube
+7,ORGANISATION,google,159,Google
+7,LOCATION,dünya,156,Dünya
+7,LOCATION,mars,152,Mars
+8,ORGANISATION,facebook,307,Facebook
+8,ORGANISATION,twitter,255,Twitter
+8,PERSON,cristiano ronaldo,175,Cristiano Ronaldo
+8,ORGANISATION,fıfa,173,FIFA
+8,ORGANISATION,youtube,156,YouTube
+8,LOCATION,qatar,144,Qatar
+8,ORGANISATION,google,141,Google
+8,PERSON,lionel messi,127,Lionel Messi
+9,LOCATION,england,410,England
+9,LOCATION,northern ıreland,315,Northern Ireland
+9,LOCATION,ıreland,299,Ireland
+9,ORGANISATION,labour,288,Labour
+9,LOCATION,scotland,264,Scotland
+9,ORGANISATION,ınternational fact-checking network,243,International Fact-Checking Network
+9,ORGANISATION,nhs,227,NHS
+9,ORGANISATION,factcheck,220,FactCheck
+10,ORGANISATION,facebook,354,Facebook
+10,ORGANISATION,twitter,197,Twitter
+10,ORGANISATION,youtube,122,YouTube
+10,ORGANISATION,google,110,Google
+10,LOCATION,ındia,63,India
+10,ORGANISATION,afp,60,AFP
+10,ORGANISATION,whatsapp,49,WhatsApp
+10,LOCATION,türkiye,47,Türkiye
+11,ORGANISATION,facebook,819,Facebook
+11,ORGANISATION,social media post,449,Social Media Post
+11,PERSON,manmohan singh,262,Manmohan Singh
+11,ORGANISATION,fda,160,FDA
+11,LOCATION,ındia,154,India
+11,ORGANISATION,youtube,141,YouTube
+11,LOCATION,africa,135,Africa
+11,LOCATION,new delhi,119,New Delhi
+12,LOCATION,nigeria,1993,Nigeria
+12,ORGANISATION,facebook,1495,Facebook
+12,LOCATION,africa,696,Africa
+12,ORGANISATION,twitter,642,Twitter
+12,PERSON,bola tinubu,497,Bola Tinubu
+12,ORGANISATION,afp,486,AFP
+12,PERSON,muhammadu buhari,459,Muhammadu Buhari
+12,LOCATION,lagos,379,Lagos
+13,ORGANISATION,facebook,1254,Facebook
+13,PERSON,rodrigo duterte,1103,Rodrigo Duterte
+13,LOCATION,philippines,881,Philippines
+13,LOCATION,philippine,791,Philippine
+13,ORGANISATION,youtube,525,YouTube
+13,ORGANISATION,ınternational fact-checking network,453,International Fact-Checking Network
+13,ORGANISATION,senate,339,Senate
+13,PERSON,marcos jr,338,Marcos Jr
+14,LOCATION,u.s,1044,U.S
+14,ORGANISATION,senate,922,Senate
+14,ORGANISATION,house,753,House
+14,ORGANISATION,congress,739,Congress
+14,ORGANISATION,gop,498,GOP
+14,ORGANISATION,act,467,ACT
+14,ORGANISATION,factcheck,444,FactCheck
+14,PERSON,barack obama,391,Barack Obama
+15,ORGANISATION,facebook,363,Facebook
+15,ORGANISATION,twitter,191,Twitter
+15,LOCATION,california,144,California
+15,ORGANISATION,afp,133,AFP
+15,ORGANISATION,google,133,Google
+15,ORGANISATION,youtube,105,YouTube
+15,LOCATION,hawaii,103,Hawaii
+15,LOCATION,maui,84,Maui
+16,ORGANISATION,facebook,157,Facebook
+16,ORGANISATION,twitter,98,Twitter
+16,LOCATION,u.s,74,U.S
+16,ORGANISATION,department of education,66,Department of Education
+16,LOCATION,england,60,England
+16,ORGANISATION,whatsapp,54,WhatsApp
+16,LOCATION,türkiye,48,Türkiye
+16,ORGANISATION,milli eğitim bakanlığı,41,Milli Eğitim Bakanlığı
+17,ORGANISATION,facebook,134,Facebook
+17,LOCATION,türkiye,92,Türkiye
+17,ORGANISATION,twitter,84,Twitter
+17,ORGANISATION,act,66,ACT
+17,ORGANISATION,prime,49,Prime
+17,LOCATION,u.s,38,U.S
+17,LOCATION,abd,36,ABD
+17,LOCATION,ındia,36,India
+18,PERSON,joe biden,1661,Joe Biden
+18,PERSON,donald trump,876,Donald Trump
+18,LOCATION,u.s,865,U.S
+18,LOCATION,white house,715,White House
+18,ORGANISATION,facebook,666,Facebook
+18,ORGANISATION,twitter,389,Twitter
+18,LOCATION,united states,384,United States
+18,LOCATION,america,261,America
+19,ORGANISATION,youtube,110,YouTube
+19,ORGANISATION,facebook,87,Facebook
+19,ORGANISATION,google,53,Google
+19,ORGANISATION,tiktok,42,TikTok
+19,ORGANISATION,twitter,42,Twitter
+19,ORGANISATION,ınstagram,37,Instagram
+19,LOCATION,türkiye,32,Türkiye
+19,LOCATION,istanbul,18,İstanbul
+20,ORGANISATION,facebook,288,Facebook
+20,ORGANISATION,twitter,134,Twitter
+20,ORGANISATION,youtube,122,YouTube
+20,ORGANISATION,google,100,Google
+20,ORGANISATION,afp,56,AFP
+20,ORGANISATION,reddit,54,Reddit
+20,LOCATION,ındia,51,India
+20,ORGANISATION,ınstagram,44,Instagram
+21,ORGANISATION,facebook,1272,Facebook
+21,LOCATION,kenya,1251,Kenya
+21,PERSON,william ruto,585,William Ruto
+21,LOCATION,africa,554,Africa
+21,ORGANISATION,twitter,538,Twitter
+21,LOCATION,nairobi,396,Nairobi
+21,PERSON,raila odinga,341,Raila Odinga
+21,PERSON,uhuru kenyatta,268,Uhuru Kenyatta
+22,ORGANISATION,facebook,80,Facebook
+22,ORGANISATION,twitter,77,Twitter
+22,LOCATION,istanbul,44,İstanbul
+22,LOCATION,türkiye,40,Türkiye
+22,ORGANISATION,chp,37,CHP
+22,ORGANISATION,ınstagram,27,Instagram
+22,PERSON,ekrem imamoğlu,27,Ekrem İmamoğlu
+22,PERSON,kemal kılıçdaroğlu,26,Kemal Kılıçdaroğlu
+23,ORGANISATION,facebook,127,Facebook
+23,ORGANISATION,youtube,120,YouTube
+23,ORGANISATION,twitter,71,Twitter
+23,ORGANISATION,tiktok,60,TikTok
+23,ORGANISATION,google,54,Google
+23,LOCATION,china,43,China
+23,ORGANISATION,ınstagram,29,Instagram
+23,ORGANISATION,ımage,26,Image
+24,LOCATION,wisconsin,1201,Wisconsin
+24,LOCATION,milwaukee,569,Milwaukee
+24,PERSON,scott walker,534,Scott Walker
+24,LOCATION,u.s,530,U.S
+24,ORGANISATION,journal,369,Journal
+24,ORGANISATION,senate,321,Senate
+24,LOCATION,madison,310,Madison
+24,ORGANISATION,gop,304,GOP
+25,ORGANISATION,facebook,73,Facebook
+25,ORGANISATION,twitter,50,Twitter
+25,ORGANISATION,act,37,ACT
+25,LOCATION,u.s,33,U.S
+25,ORGANISATION,congress,29,Congress
+25,LOCATION,united states,27,United States
+25,LOCATION,türkiye,25,Türkiye
+25,ORGANISATION,google,23,Google
+26,ORGANISATION,facebook,179,Facebook
+26,ORGANISATION,youtube,128,YouTube
+26,ORGANISATION,twitter,75,Twitter
+26,ORGANISATION,google,59,Google
+26,ORGANISATION,tiktok,37,TikTok
+26,ORGANISATION,whatsapp,30,WhatsApp
+26,LOCATION,new york,29,New York
+26,ORGANISATION,ınstagram,29,Instagram
+27,ORGANISATION,facebook,310,Facebook
+27,LOCATION,china,213,China
+27,LOCATION,philippines,212,Philippines
+27,LOCATION,philippine,183,Philippine
+27,ORGANISATION,youtube,173,YouTube
+27,LOCATION,west philippine sea,130,West Philippine Sea
+27,LOCATION,south china sea,113,South China Sea
+27,LOCATION,united states,107,United States
+28,ORGANISATION,facebook,222,Facebook
+28,ORGANISATION,twitter,75,Twitter
+28,LOCATION,u.s,57,U.S
+28,ORGANISATION,google,55,Google
+28,ORGANISATION,ımage,53,Image
+28,ORGANISATION,youtube,51,YouTube
+28,LOCATION,ındia,42,India
+28,LOCATION,türkiye,32,Türkiye
+29,PERSON,mustafa kemal atatürk,108,Mustafa Kemal Atatürk
+29,LOCATION,istanbul,44,İstanbul
+29,LOCATION,türkiye,31,Türkiye
+29,LOCATION,ankara,29,Ankara
+29,ORGANISATION,cumhuriyet,26,Cumhuriyet
+29,ORGANISATION,twitter,26,Twitter
+29,LOCATION,dünya,21,Dünya
+29,LOCATION,abd,17,ABD
+30,ORGANISATION,act,769,ACT
+30,LOCATION,u.s,561,U.S
+30,ORGANISATION,congress,469,Congress
+30,ORGANISATION,house,462,House
+30,ORGANISATION,senate,419,Senate
+30,PERSON,barack obama,390,Barack Obama
+30,ORGANISATION,congressional budget office,367,Congressional Budget Office
+30,ORGANISATION,factcheck,334,FactCheck
+31,ORGANISATION,facebook,96,Facebook
+31,ORGANISATION,google,61,Google
+31,ORGANISATION,twitter,60,Twitter
+31,ORGANISATION,youtube,30,YouTube
+31,ORGANISATION,ımage,30,Image
+31,LOCATION,türkiye,25,Türkiye
+31,LOCATION,new york,23,New York
+31,LOCATION,ındia,23,India
+32,ORGANISATION,youtube,44,YouTube
+32,ORGANISATION,tiktok,42,TikTok
+32,ORGANISATION,facebook,34,Facebook
+32,LOCATION,türkiye,31,Türkiye
+32,ORGANISATION,ınstagram,31,Instagram
+32,ORGANISATION,google,28,Google
+32,LOCATION,abd,18,ABD
+32,LOCATION,istanbul,15,İstanbul
+33,LOCATION,earth,372,Earth
+33,ORGANISATION,facebook,265,Facebook
+33,ORGANISATION,ıpcc,216,IPCC
+33,ORGANISATION,nasa,203,NASA
+33,LOCATION,u.s,185,U.S
+33,ORGANISATION,ıntergovernmental panel on climate change,167,Intergovernmental Panel on Climate Change
+33,ORGANISATION,noaa,139,NOAA
+33,LOCATION,united states,133,United States
+34,ORGANISATION,facebook,39,Facebook
+34,ORGANISATION,cumhuriyet,26,Cumhuriyet
+34,ORGANISATION,twitter,24,Twitter
+34,ORGANISATION,hdp,20,HDP
+34,ORGANISATION,youtube,18,YouTube
+34,LOCATION,türkiye,17,Türkiye
+34,PERSON,selahattin demirtaş,12,Selahattin Demirtaş
+34,LOCATION,istanbul,11,İstanbul
+35,LOCATION,u.s,403,U.S
+35,LOCATION,united states,259,United States
+35,ORGANISATION,facebook,233,Facebook
+35,LOCATION,florida,210,Florida
+35,LOCATION,texas,197,Texas
+35,ORGANISATION,fbı,165,FBI
+35,ORGANISATION,senate,155,Senate
+35,LOCATION,america,150,America
+36,LOCATION,china,355,China
+36,ORGANISATION,facebook,310,Facebook
+36,ORGANISATION,afp,249,AFP
+36,ORGANISATION,twitter,240,Twitter
+36,ORGANISATION,google,186,Google
+36,ORGANISATION,youtube,158,YouTube
+36,LOCATION,hong kong,150,Hong Kong
+36,LOCATION,beijing,126,Beijing
+37,LOCATION,liberia,264,Liberia
+37,ORGANISATION,facebook,151,Facebook
+37,PERSON,george weah,103,George Weah
+37,PERSON,joseph boakai,88,Joseph Boakai
+37,ORGANISATION,whatsapp,66,WhatsApp
+37,ORGANISATION,cdc,53,CDC
+37,ORGANISATION,unity party,53,Unity Party
+37,LOCATION,africa,51,Africa
+38,ORGANISATION,facebook,106,Facebook
+38,ORGANISATION,google,50,Google
+38,ORGANISATION,twitter,50,Twitter
+38,ORGANISATION,youtube,35,YouTube
+38,ORGANISATION,afp,33,AFP
+38,LOCATION,ıslam,24,Islam
+38,LOCATION,istanbul,22,İstanbul
+38,LOCATION,ındia,22,India
+39,ORGANISATION,facebook,180,Facebook
+39,LOCATION,u.s,164,U.S
+39,ORGANISATION,ınformation,106,Information
+39,LOCATION,united states,94,United States
+39,ORGANISATION,twitter,92,Twitter
+39,LOCATION,russia,67,Russia
+39,PERSON,joe biden,60,Joe Biden
+39,LOCATION,ukraine,59,Ukraine
+40,PERSON,elon musk,544,Elon Musk
+40,ORGANISATION,facebook,292,Facebook
+40,ORGANISATION,twitter,289,Twitter
+40,ORGANISATION,tesla,209,Tesla
+40,PERSON,donald trump,166,Donald Trump
+40,ORGANISATION,spacex,111,SpaceX
+40,ORGANISATION,meta,109,Meta
+40,ORGANISATION,threads,85,Threads
+41,ORGANISATION,facebook,473,Facebook
+41,LOCATION,ındia,393,India
+41,ORGANISATION,youtube,337,YouTube
+41,ORGANISATION,google,283,Google
+41,ORGANISATION,twitter,277,Twitter
+41,ORGANISATION,ımage,267,Image
+41,ORGANISATION,whatsapp,153,WhatsApp
+41,LOCATION,hyderabad,140,Hyderabad
+42,ORGANISATION,facebook,159,Facebook
+42,ORGANISATION,twitter,59,Twitter
+42,ORGANISATION,youtube,56,YouTube
+42,ORGANISATION,google,48,Google
+42,ORGANISATION,afp,40,AFP
+42,LOCATION,australia,38,Australia
+42,LOCATION,california,37,California
+42,LOCATION,florida,32,Florida
+43,LOCATION,south africa,373,South Africa
+43,LOCATION,africa,323,Africa
+43,LOCATION,south,305,South
+43,ORGANISATION,facebook,115,Facebook
+43,LOCATION,zimbabwe,114,Zimbabwe
+43,ORGANISATION,twitter,98,Twitter
+43,LOCATION,cape town,94,Cape Town
+43,ORGANISATION,afp,84,AFP
+44,ORGANISATION,facebook,139,Facebook
+44,ORGANISATION,twitter,55,Twitter
+44,ORGANISATION,youtube,47,YouTube
+44,LOCATION,ındia,42,India
+44,ORGANISATION,google,41,Google
+44,LOCATION,u.s,37,U.S
+44,ORGANISATION,afp,35,AFP
+44,LOCATION,united states,31,United States
+45,PERSON,jeffrey epstein,215,Jeffrey Epstein
+45,PERSON,donald trump,84,Donald Trump
+45,ORGANISATION,facebook,83,Facebook
+45,PERSON,ghislaine maxwell,79,Ghislaine Maxwell
+45,LOCATION,u.s,72,U.S
+45,LOCATION,new york,60,New York
+45,LOCATION,abd,57,ABD
+45,PERSON,bill clinton,47,Bill Clinton
+46,PERSON,pope francis,174,Pope Francis
+46,ORGANISATION,facebook,138,Facebook
+46,LOCATION,vatican,120,Vatican
+46,ORGANISATION,twitter,62,Twitter
+46,PERSON,god,47,God
+46,ORGANISATION,youtube,41,YouTube
+46,PERSON,papa francis,35,Papa Francis
+46,LOCATION,rome,34,Rome
+47,LOCATION,türkiye,61,Türkiye
+47,LOCATION,iran,17,İran
+47,LOCATION,israil,13,İsrail
+47,PERSON,recep tayyip erdoğan,13,Recep Tayyip Erdoğan
+47,LOCATION,abd,12,ABD
+47,LOCATION,suriye,11,Suriye
+47,ORGANISATION,nato,10,NATO
+47,LOCATION,türkiye cumhuriyeti,9,Türkiye Cumhuriyeti
+48,ORGANISATION,facebook,321,Facebook
+48,ORGANISATION,cdc,158,CDC
+48,ORGANISATION,centers for disease control and prevention,110,Centers for Disease Control and Prevention
+48,ORGANISATION,twitter,105,Twitter
+48,LOCATION,u.s,94,U.S
+48,ORGANISATION,world health organization,92,World Health Organization
+48,ORGANISATION,afp,85,AFP
+48,LOCATION,ındia,48,India
+49,PERSON,kamala harris,558,Kamala Harris
+49,PERSON,donald trump,335,Donald Trump
+49,ORGANISATION,facebook,270,Facebook
+49,LOCATION,u.s,241,U.S
+49,PERSON,joe biden,173,Joe Biden
+49,LOCATION,california,145,California
+49,LOCATION,united states,107,United States
+49,ORGANISATION,twitter,96,Twitter
+50,PERSON,mustafa kemal atatürk,62,Mustafa Kemal Atatürk
+50,LOCATION,türkiye,37,Türkiye
+50,LOCATION,ankara,28,Ankara
+50,ORGANISATION,cumhuriyet,26,Cumhuriyet
+50,LOCATION,istanbul,22,İstanbul
+50,LOCATION,dünya,13,Dünya
+50,ORGANISATION,tbmm,13,TBMM
+50,LOCATION,izmir,12,İzmir
+51,LOCATION,ısrael,52,Israel
+51,LOCATION,gaza,45,Gaza
+51,ORGANISATION,facebook,45,Facebook
+51,ORGANISATION,hamas,39,Hamas
+51,ORGANISATION,al jazeera,37,Al Jazeera
+51,LOCATION,gazze,33,Gazze
+51,ORGANISATION,twitter,31,Twitter
+51,ORGANISATION,youtube,29,YouTube
+52,PERSON,george floyd,113,George Floyd
+52,LOCATION,minneapolis,100,Minneapolis
+52,ORGANISATION,facebook,94,Facebook
+52,ORGANISATION,twitter,66,Twitter
+52,PERSON,donald trump,62,Donald Trump
+52,PERSON,derek chauvin,53,Derek Chauvin
+52,ORGANISATION,the simpsons,45,The Simpsons
+52,ORGANISATION,youtube,42,YouTube
+53,LOCATION,australia,164,Australia
+53,ORGANISATION,facebook,145,Facebook
+53,ORGANISATION,aap,144,AAP
+53,ORGANISATION,aap factcheck,113,AAP FactCheck
+53,ORGANISATION,abc,77,ABC
+53,LOCATION,sydney,72,Sydney
+53,ORGANISATION,abc news,69,ABC News
+53,ORGANISATION,act,63,ACT
+54,ORGANISATION,twitter,71,Twitter
+54,ORGANISATION,ınstagram,25,Instagram
+54,ORGANISATION,facebook,16,Facebook
+54,LOCATION,türkiye,13,Türkiye
+54,ORGANISATION,google,10,Google
+54,ORGANISATION,whatsapp,9,WhatsApp
+54,PERSON,recep tayyip erdoğan,7,Recep Tayyip Erdoğan
+54,LOCATION,istanbul,6,İstanbul
+55,ORGANISATION,hamas,69,Hamas
+55,LOCATION,israil,46,İsrail
+55,LOCATION,gazze,27,Gazze
+55,ORGANISATION,şifa hastanesi,18,Şifa Hastanesi
+55,LOCATION,ısrael,12,Israel
+55,ORGANISATION,endonezya hastanesi,11,Endonezya Hastanesi
+55,LOCATION,filistin,10,Filistin
+55,LOCATION,gaza,10,Gaza
+56,ORGANISATION,hamas,77,Hamas
+56,LOCATION,gazze,56,Gazze
+56,LOCATION,ısrael,30,Israel
+56,LOCATION,israil,28,İsrail
+56,LOCATION,gaza,24,Gaza
+56,LOCATION,gazze şeridi,21,Gazze Şeridi
+56,LOCATION,u.s,14,U.S
+56,ORGANISATION,birleşmiş milletler,14,Birleşmiş Milletler
+57,ORGANISATION,facebook,24,Facebook
+57,ORGANISATION,nhs,21,NHS
+57,LOCATION,england,20,England
+57,LOCATION,türkiye,16,Türkiye
+57,ORGANISATION,twitter,14,Twitter
+57,ORGANISATION,department of health,12,Department of Health
+57,ORGANISATION,sağlık bakanlığı,12,Sağlık Bakanlığı
+57,LOCATION,ankara,11,Ankara
+58,LOCATION,gazze,52,Gazze
+58,LOCATION,israil,43,İsrail
+58,LOCATION,gaza,30,Gaza
+58,LOCATION,ısrael,27,Israel
+58,ORGANISATION,facebook,23,Facebook
+58,ORGANISATION,twitter,21,Twitter
+58,ORGANISATION,youtube,21,YouTube
+58,ORGANISATION,google,16,Google
+59,LOCATION,france,160,France
+59,LOCATION,paris,126,Paris
+59,ORGANISATION,facebook,105,Facebook
+59,ORGANISATION,twitter,96,Twitter
+59,ORGANISATION,youtube,66,YouTube
+59,ORGANISATION,google,54,Google
+59,PERSON,emmanuel macron,51,Emmanuel Macron
+59,ORGANISATION,afp,41,AFP
+60,LOCATION,u.s,483,U.S
+60,PERSON,donald trump,410,Donald Trump
+60,LOCATION,united states,400,United States
+60,LOCATION,mexico,260,Mexico
+60,ORGANISATION,department of homeland security,171,Department of Homeland Security
+60,LOCATION,texas,166,Texas
+60,ORGANISATION,border patrol,162,Border Patrol
+60,ORGANISATION,congress,155,Congress
+61,ORGANISATION,queen,162,Queen
+61,ORGANISATION,facebook,141,Facebook
+61,ORGANISATION,royal family,92,Royal Family
+61,ORGANISATION,twitter,87,Twitter
+61,PERSON,stephen king,80,Stephen King
+61,LOCATION,london,63,London
+61,LOCATION,buckingham palace,56,Buckingham Palace
+61,ORGANISATION,bbc,54,BBC

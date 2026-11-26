@@ -1,0 +1,47 @@
+group,organisation,n_docs,hclust_cluster,dendrogram_order
+EN-IFCN,AFP Fact Check,11799,1,25
+EN-IFCN,AP News,182,1,5
+EN-IFCN,Africa Check,6316,1,3
+EN-IFCN,Australian Associated Press,1474,2,37
+EN-IFCN,BOOM,2780,1,23
+EN-IFCN,Check Your Fact,1727,1,11
+EN-IFCN,DFRAC_ORG,2463,1,19
+EN-IFCN,DigitEye India | Fact Checkers,743,1,17
+EN-IFCN,Dubawa,1662,1,4
+EN-IFCN,FACTLY,4783,1,22
+EN-IFCN,FactCheck.org,4154,1,6
+EN-IFCN,FactCheckNI,258,3,41
+EN-IFCN,FactCheckZW,176,1,2
+EN-IFCN,First Check,304,2,34
+EN-IFCN,Full Fact,4533,3,44
+EN-IFCN,Grass Fact Check,923,3,39
+EN-IFCN,India Today,2928,1,20
+EN-IFCN,Lead Stories,497,1,10
+EN-IFCN,MindaNews,100,1,13
+EN-IFCN,Myth Detector,1686,1,27
+EN-IFCN,NewsMeter,4161,1,18
+EN-IFCN,NewsMobile,6223,1,21
+EN-IFCN,PA Fact Check,249,3,45
+EN-IFCN,PolitiFact,20977,1,7
+EN-IFCN,PressOnePH,258,1,14
+EN-IFCN,RMIT ABC Fact Check,138,3,40
+EN-IFCN,Science Feedback,1216,2,38
+EN-IFCN,Snopes,19792,1,8
+EN-IFCN,THIP Media,1834,2,35
+EN-IFCN,The Dispatch,902,1,12
+EN-IFCN,The Ferret,124,3,42
+EN-IFCN,The Stage Media Liberia,197,1,1
+EN-IFCN,TheJournal.ie,828,3,43
+EN-IFCN,USA TODAY,96,1,9
+EN-IFCN,VERA Files,2879,1,15
+EN-IFCN,Vishvas News,1786,1,16
+EN-IFCN,WebQoof,5985,1,24
+EN-IFCN,Wisconsin Watch,537,4,0
+EN-IFCN,annie lab,323,1,26
+TR-IFCN,Doğrula,1519,1,30
+TR-IFCN,Doğruluk Payı,3137,1,28
+TR-IFCN,Teyit,5754,1,31
+TR-State,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,2775,1,32
+TR-nonIFCN,Günün Yalanları,938,1,33
+TR-nonIFCN,Malumatfuruş,4228,1,29
+TR-nonIFCN,Yalansavar,190,2,36
