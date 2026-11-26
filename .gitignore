@@ -32,7 +32,14 @@ outdir/
 # Internal planning notes
 Turkish Fact-Checking Platforms Analysis.md
 
-# Preprint build outputs (regenerate with make_preprint.py)
-preprint/figures/
-preprint/*.pdf
-preprint/*.zip
+# Paper, supplement, title page, preprint, and journal template files (not published in this repository)
+paper.tex
+supplement.tex
+titlepage.tex
+main.bib
+elektr.cls
+elksty.tex
+elk-creative.eps
+elk-creative-eps-converted-to.pdf
+make_preprint.py
+preprint/
