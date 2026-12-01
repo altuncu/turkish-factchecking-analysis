@@ -670,7 +670,7 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 1646,2,2,facturk-ac0557b3ea3c9cf2,Doğruluk Payı,TR-IFCN,2021-02-17 16:10:44+00:00,"Fotoğrafta deprem sonrası yıkılan binanın Iraklı bir müteahhit, merdivenin ise Japon şirket tarafından yapıldığı",false
 1653,2,2,facturk-139617e9602ff671,Doğruluk Payı,TR-IFCN,2021-02-20 12:43:00+00:00,COVID-19’un pandemi olmadığı,false
 1658,2,2,facturk-022e6bb3f8446526,Doğruluk Payı,TR-IFCN,2021-02-25 11:58:17+00:00,Fotoğrafın Romanya’da Covid-19 önlemleri karşıtı protestoları gösterdiği,false
-1663,2,2,facturk-57b3396961d77a8d,Doğruluk Payı,TR-IFCN,2021-02-26 13:57:08+00:00,Atatürk’ün Zağnos Paşa Camii’nde hutbe verdiği ve fotoğrafı,false
+1663,2,2,facturk-57b3396961d77a8d,Doğruluk Payı,TR-IFCN,2021-02-26 13:57:08+00:00,Atatürk’ün Zağnos Paşa Camii’nde hutbe verdiği ve fotoğrafı,mixed
 1664,2,2,facturk-eb8a6b17f04e2130,Doğruluk Payı,TR-IFCN,2021-02-26 17:07:49+00:00,Suriyelilerin Eminönü'nde toplanıp denize atlama yarışması yaptığı,false
 1666,5,11,facturk-7502485932eadf09,Doğruluk Payı,TR-IFCN,2021-03-01 20:15:53+00:00,Görselde yer alan COVID-19 aşılarının etkinlik oranlarının olduğu,true
 1668,2,2,facturk-64a68844f1cd0afd,Doğruluk Payı,TR-IFCN,2021-03-01 11:41:14+00:00,Sol elin kendini dezenfekte edebilme özelliği ve sağ elde uyku baloncukları olduğu,false
@@ -678,11 +678,11 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 1672,2,2,facturk-21d246d6f33c796d,Doğruluk Payı,TR-IFCN,2021-03-05 16:35:13+00:00,İngiliz Mareşal Birdwood'un Atatürk'ün cenazesini ayakta selamladığı,true
 1676,2,2,facturk-68eb1fa0eb3e8f07,Doğruluk Payı,TR-IFCN,2021-03-04 16:08:55+00:00,Fotoğrafın Boğaziçi Köprüsü’nün açılışını gösterdiği,false
 1678,2,2,facturk-ab3d5ee33c19dad6,Doğruluk Payı,TR-IFCN,2021-03-09 10:21:59+00:00,Ördeklerin vakvaklamasının yankı yapmadığı,false
-1680,2,2,facturk-a47793c3bc0e2cc3,Doğruluk Payı,TR-IFCN,2021-03-11 19:56:42+00:00,Türk Ülkelerinin Yıllık GSYH Büyüme Oranlarına Dair İddialar,false
+1680,2,2,facturk-a47793c3bc0e2cc3,Doğruluk Payı,TR-IFCN,2021-03-11 19:56:42+00:00,Türk Ülkelerinin Yıllık GSYH Büyüme Oranlarına Dair İddialar,mixed
 1682,2,2,facturk-eacdad7988a92028,Doğruluk Payı,TR-IFCN,2021-03-16 16:40:09+00:00,Görselin Kâbe'nin ilk fotoğrafı olduğu,false
 1690,2,2,facturk-80721d962b0db9dd,Doğruluk Payı,TR-IFCN,2021-03-19 15:40:22+00:00,İran Şah'ının eşine 145 kişinin aşık olduğu ve 13 kişinin uğruna intihar ettiği,false
 1691,2,2,facturk-7909d9ad4f46fbbb,Doğruluk Payı,TR-IFCN,2021-03-18 12:40:13+00:00,İskoçya’da tuvalet ihtiyacını gidermek isteyen birinin eve alınmasının kanunen bir zorunluluk olduğu,false
-1696,2,2,facturk-eb3e784ae7cf02cc,Doğruluk Payı,TR-IFCN,2021-03-23 15:13:12+00:00,"1914 yılında 1 Osmanlı Lirası’nın 3,7 ABD Doları’na eşit olduğu",false
+1696,2,2,facturk-eb3e784ae7cf02cc,Doğruluk Payı,TR-IFCN,2021-03-23 15:13:12+00:00,"1914 yılında 1 Osmanlı Lirası’nın 3,7 ABD Doları’na eşit olduğu",mixed
 1698,2,2,facturk-cfec3a42b5633d2b,Doğruluk Payı,TR-IFCN,2021-03-25 10:25:44+00:00,İsviçre Sağlık Bakanı’nın bir hastanede cansız mankenleri ziyaret ettiği,false
 1702,2,2,facturk-05da82900062ea06,Doğruluk Payı,TR-IFCN,2021-03-24 17:17:05+00:00,Türkiye’nin kişi başına düşen gıda israfında dünya üçüncüsü olduğu,false
 1703,2,2,facturk-391df64896a8fe0d,Doğruluk Payı,TR-IFCN,2021-03-25 13:23:41+00:00,En mutlu iller sıralamasında ilk sırada yer aldığı iddia edilen Yozgat'ın şebeke suyuna son 2 yıldır antidepresan karıştırıldığı,false
@@ -709,14 +709,14 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 799,4,4,facturk-9a9934b0e8ab333f,Doğruluk Payı,TR-IFCN,2021-05-25 10:27:20+00:00,"Papa Francis, David Rockefeller ve John Rothschild’ın elini öptü",false
 1814,3,3,facturk-7fa6ea39f5ede6c6,Doğruluk Payı,TR-IFCN,2021-06-02 12:04:27+00:00,Ekrem İmamoğlu haç kolyesi taktı,false
 1820,2,2,facturk-b6d51babc9527316,Doğruluk Payı,TR-IFCN,2021-06-11 16:11:00+00:00,Nişasta bazlı şeker kotası %5’e çıkarıldı,false
-1195,5,5,facturk-0f74374c839b3fcf,Doğruluk Payı,TR-IFCN,2021-06-07 10:21:57+00:00,Çin kendi yapay güneşini üretti,false
+1195,5,5,facturk-0f74374c839b3fcf,Doğruluk Payı,TR-IFCN,2021-06-07 10:21:57+00:00,Çin kendi yapay güneşini üretti,mixed
 1822,2,2,facturk-09fe527d9f8e2eec,Doğruluk Payı,TR-IFCN,2021-06-11 16:42:04+00:00,Covid-19 aşıları iç organlara zarar verebiliyor,false
 1825,2,2,facturk-963ef4b764dde3f2,Doğruluk Payı,TR-IFCN,2021-06-15 16:40:13+00:00,Video Marmara Denizi'ne atık boşaltan gemiyi gösteriyor,false
 1828,3,3,facturk-408681575db6e7d8,Doğruluk Payı,TR-IFCN,2021-06-15 16:35:23+00:00,NASA Güneş’in en net fotoğrafını paylaştı,false
 1833,2,2,facturk-c7b0acc8acaa72a2,Doğruluk Payı,TR-IFCN,2021-06-24 15:26:02+00:00,Barış Özcan salgın desteği konusunda Hollanda ve Türkiye'yi kıyaslayan bir tweet paylaştı,false
-1834,2,2,facturk-361d1d6066dc3196,Doğruluk Payı,TR-IFCN,2021-06-17 10:26:57+00:00,"Fotoğraf, 1914’te savaşa giden bir çocuğun geride bıraktığı bir bisikletin etrafında büyüyen bir ağacı gösteriyor",false
+1834,2,2,facturk-361d1d6066dc3196,Doğruluk Payı,TR-IFCN,2021-06-17 10:26:57+00:00,"Fotoğraf, 1914’te savaşa giden bir çocuğun geride bıraktığı bir bisikletin etrafında büyüyen bir ağacı gösteriyor",mixed
 1837,2,2,facturk-0f57e39485b45b21,Doğruluk Payı,TR-IFCN,2021-06-23 15:37:54+00:00,Paylaşım yumurta çiçeğini gösteriyor,false
-1459,3,3,facturk-d6e7c104ff787937,Doğruluk Payı,TR-IFCN,2021-06-25 16:03:13+00:00,Katarlı gençler Türkiye'de sınavsız tıp eğitimi alabilecekler,false
+1459,3,3,facturk-d6e7c104ff787937,Doğruluk Payı,TR-IFCN,2021-06-25 16:03:13+00:00,Katarlı gençler Türkiye'de sınavsız tıp eğitimi alabilecekler,mixed
 1842,2,2,facturk-395ab17dbebd49e2,Doğruluk Payı,TR-IFCN,2021-06-25 11:17:50+00:00,"Emir Berke Zincidi, Youtube’da “Ülkece Neyi Yanlış Yapıyoruz” başlıklı bir video yayınladı",false
 193,3,3,facturk-84440080310e599b,Doğruluk Payı,TR-IFCN,2021-06-28 12:32:26+00:00,"Fotoğraf, Mardin’deki Starbucks’ı gösteriyor",false
 1849,2,2,facturk-732847bcb22467ce,Doğruluk Payı,TR-IFCN,2021-06-29 15:47:20+00:00,Hindistan hükümeti yeni ortayan çıkan Delta varyantını inkâr ediyor,false
@@ -729,8 +729,8 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 13180,4,5,facturk-e4db75b6fec252ce,Doğruluk Payı,TR-IFCN,2021-07-08 12:26:37+00:00,Mike Tyson “Aşıya değil Allah’a güveniyorum” yazan bir tişört giymiştir,false
 1876,3,3,facturk-d2a0b3ad684192b2,Doğruluk Payı,TR-IFCN,2021-07-13 15:51:17+00:00,"Fotoğraf, Mustafa Kemal Atatürk'ün vefatından 3 ay öncesini gösteriyor",false
 1877,2,2,facturk-a5333c39ed397d64,Doğruluk Payı,TR-IFCN,2021-07-12 17:26:22+00:00,Viroloji tarihinde hiçbir zaman bir virüs daha tehlikeli hale gelmemiştir. Virüsler mutasyona uğradıkça daha bulaşıcı ve daha az ölümcül hale gelirler,false
-1880,2,2,facturk-7aa597d2c28f8779,Doğruluk Payı,TR-IFCN,2021-07-14 15:35:47+00:00,Türkiye’nin kitap okuma haritası yayınlandı,false
-1885,3,3,facturk-4748bbc6477eb87c,Doğruluk Payı,TR-IFCN,2021-07-14 17:16:16+00:00,Fotoğraf Ay’da kasklarını çıkaran astronotları göstermektedir,false
+1880,2,2,facturk-7aa597d2c28f8779,Doğruluk Payı,TR-IFCN,2021-07-14 15:35:47+00:00,Türkiye’nin kitap okuma haritası yayınlandı,mixed
+1885,3,3,facturk-4748bbc6477eb87c,Doğruluk Payı,TR-IFCN,2021-07-14 17:16:16+00:00,Fotoğraf Ay’da kasklarını çıkaran astronotları göstermektedir,mixed
 1888,2,2,facturk-ffcbd1043ecc9ff0,Doğruluk Payı,TR-IFCN,2021-07-27 14:33:15+00:00,"2020 İslamilik Endeksi’ne göre, İslam’a en uygun yaşayan ülkeler sıralamasında Türkiye 100. sırada yer alıyor",true
 1425,2,2,facturk-19b68051cbef578d,Doğruluk Payı,TR-IFCN,2021-07-27 15:28:30+00:00,"FDA, PCR testlerinin işe yaramadığını ve kullanımdan kaldırılması gerektiğini belirtti",false
 1898,2,2,facturk-135213e0a53047b5,Doğruluk Payı,TR-IFCN,2021-07-28 15:42:02+00:00,Kanada’da aşı olan pilotlara uçuş izni verilmiyor,false
@@ -777,10 +777,10 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 2020,2,2,facturk-cb862e1b7e885a3a,Doğruluk Payı,TR-IFCN,2021-10-12 17:09:15+00:00,"Fotoğraf, Covid-19 Aşısı sebebiyle simsiyah gözlerle doğan insanüstü bebeği göstermektedir",false
 1275,2,2,facturk-8923d42e85555229,Doğruluk Payı,TR-IFCN,2021-10-15 16:29:07+00:00,"Videodaki bebek, hamile bir kadına yapılan mRNA aşısı nedeniyle dört bacaklı doğmuş",false
 742,4,4,facturk-8ff8e2adafc09b07,Doğruluk Payı,TR-IFCN,2021-10-18 10:25:55+00:00,"Video, miyozin proteininin mutluluk hormonu endorfini taşıdığını gösteriyor",false
-2027,2,2,facturk-9e866966ec4f6b58,Doğruluk Payı,TR-IFCN,2021-10-19 14:53:25+00:00,Türkiye’de bir tıp fakültesi öğrencisi kan uyuşmazlığı tedavisinde kesin çözümü buldu,false
+2027,2,2,facturk-9e866966ec4f6b58,Doğruluk Payı,TR-IFCN,2021-10-19 14:53:25+00:00,Türkiye’de bir tıp fakültesi öğrencisi kan uyuşmazlığı tedavisinde kesin çözümü buldu,mixed
 2028,5,5,facturk-8ebeb0c9d5f76a21,Doğruluk Payı,TR-IFCN,2021-10-18 10:47:19+00:00,"Video, Hz. Muhammed karikatürleri çizen Lars Vilks’in öldüğü kazayı gösteriyor",false
 2029,2,2,facturk-6acab1cec1520703,Doğruluk Payı,TR-IFCN,2021-10-19 10:19:18+00:00,"Fotoğraf, Paris Hilton’ın üzerinde “Stop Being Poor” yazan bir tişört giydiğini gösteriyor",false
-1258,3,3,facturk-ace3a47e6c4b2648,Doğruluk Payı,TR-IFCN,2021-10-19 16:04:16+00:00,Fotoğraf Bergama Zeus Tapınağı’nın Berlin’de ve Türkiye’de bulunan kısımlarını gösteriyor,false
+1258,3,3,facturk-ace3a47e6c4b2648,Doğruluk Payı,TR-IFCN,2021-10-19 16:04:16+00:00,Fotoğraf Bergama Zeus Tapınağı’nın Berlin’de ve Türkiye’de bulunan kısımlarını gösteriyor,mixed
 2034,2,2,facturk-8efd8900cfac7b47,Doğruluk Payı,TR-IFCN,2021-10-26 10:42:32+00:00,“Ölüler yaşayanlardan daha çok çiçek alır çünkü pişmanlık minnetten daha güçlüdür.” şeklindeki alıntı Anne Frank’e aittir,false
 1026,3,3,facturk-516036929ccd60ef,Doğruluk Payı,TR-IFCN,2021-10-25 11:46:07+00:00,"A Haber, “A Haber’i izleyenler diğer kanalları izleyenlerden daha eğitimli” alt bandı ile bir haber yaptı",false
 1274,4,5,facturk-c44194768751c8d9,Doğruluk Payı,TR-IFCN,2021-10-28 10:37:53+00:00,Hindistan’da 5G kulesi yakıldı,false
@@ -826,13 +826,13 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 2167,2,2,facturk-37a9e091b29f642f,Doğruluk Payı,TR-IFCN,2022-01-18 18:17:12+00:00,Görselin Adnan Ötüken İl Halk Kütüphanesinden bir fotoğraf olduğu,false
 2169,3,3,facturk-7f714ac770879c47,Doğruluk Payı,TR-IFCN,2022-01-20 10:27:31+00:00,Aşılar Covid-19 salgınından önce üretildi,false
 1172,2,2,facturk-5dac757b8db69e10,Doğruluk Payı,TR-IFCN,2022-01-26 11:05:37+00:00,"Türkiye’de karda kayan çocukların şikayet edilmesi üzerine olay yerine gelen polis, çocuklarla birlikte karda kayıyor",false
-2192,3,3,facturk-81069e99e3b4e74d,Doğruluk Payı,TR-IFCN,2022-01-27 11:57:19+00:00,Fotoğraflar Viyana ve İstanbul’u gösteriyor,false
+2192,3,3,facturk-81069e99e3b4e74d,Doğruluk Payı,TR-IFCN,2022-01-27 11:57:19+00:00,Fotoğraflar Viyana ve İstanbul’u gösteriyor,mixed
 2194,2,2,facturk-833584c929583771,Doğruluk Payı,TR-IFCN,2022-01-27 11:31:57+00:00,"İbn-i Sina, narkozu icat etti",false
 2197,2,2,facturk-1ad9b561ec50fe12,Doğruluk Payı,TR-IFCN,2022-01-28 16:33:31+00:00,DSÖ hatırlatma dozu uygulamasının “anlamsız” olduğunu söyledi,false
 2199,3,3,facturk-d1f0c85aef4268a5,Doğruluk Payı,TR-IFCN,2022-01-30 14:00:04+00:00,"Video, Tonga volkanik patlamasının ardından oluşan tsunamiyi gösteriyor",false
 2200,2,2,facturk-a3a50c9122f6e86d,Doğruluk Payı,TR-IFCN,2022-01-28 16:22:40+00:00,"Video, Google’ın Metaverse için tasarladığı artırılmış gerçeklik gözlüğünü gösteriyor",false
 2201,2,2,facturk-62f79904a85b857b,Doğruluk Payı,TR-IFCN,2022-01-30 14:57:35+00:00,445 kg’lık bir adamın X-Ray görünümü görseldeki gibidir,false
-1186,4,4,facturk-9ea7d0cd0cc21e60,Doğruluk Payı,TR-IFCN,2022-01-28 16:29:24+00:00,"Fotoğraf, bir insan hücresinin çekilmiş en net görseli",false
+1186,4,4,facturk-9ea7d0cd0cc21e60,Doğruluk Payı,TR-IFCN,2022-01-28 16:29:24+00:00,"Fotoğraf, bir insan hücresinin çekilmiş en net görseli",mixed
 176,4,8,facturk-062b4ea44436b2e8,Doğruluk Payı,TR-IFCN,2022-02-03 12:21:33+00:00,"Fotoğraflar Türkiye'nin birçok ilinde gözlemlenen, yeşil ışık saçan bir göktaşını gösteriyor",false
 2206,2,2,facturk-59f49f5c1980132a,Doğruluk Payı,TR-IFCN,2022-02-14 11:29:51+00:00,görseldeki kolyenin Antik Mısır’dan 4 bin yıllık kolyeyi gösterdiği ve Kahire Müzesi’nde bulunduğu,false
 731,3,3,facturk-c80c4a36472947d5,Doğruluk Payı,TR-IFCN,2022-02-14 16:33:48+00:00,Bir Instagram hesabı tarafından 7 Ocak 2022 tarihinde paylaşılan fotoğrafta dünyanın en siyah ve beyaz tenli kişileri olduğu,false
@@ -840,7 +840,7 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 1120,3,3,facturk-b8557e5f6b1f255b,Doğruluk Payı,TR-IFCN,2022-02-22 10:45:53+00:00,ki görselin tomografi sırasında panik atak geçiren bir hastaya ait olduğu iddia edildi,false
 1121,2,2,facturk-262043202c00d850,Doğruluk Payı,TR-IFCN,2022-02-16 10:51:02+00:00,“zıvanadan çıkmak” deyiminin 1960’larda trafik polislerinin içinde durduğu “zıvana” adlı silindirik varilden geldiği,false
 2225,2,2,facturk-359b0d8af1bdcc94,Doğruluk Payı,TR-IFCN,2022-02-17 14:46:33+00:00,görselde yer alan MRI görüntüsünün bir anne ve bebeğin oksitosin salınımını gösterdiği iddia edildi,false
-2226,2,2,facturk-a4601ff33e889339,Doğruluk Payı,TR-IFCN,2022-02-22 11:05:17+00:00,"Türkmenistan’da elektrik, doğalgaz ve suyun ücretsiz olduğu iddia edildi",false
+2226,2,2,facturk-a4601ff33e889339,Doğruluk Payı,TR-IFCN,2022-02-22 11:05:17+00:00,"Türkmenistan’da elektrik, doğalgaz ve suyun ücretsiz olduğu iddia edildi",mixed
 2230,2,2,facturk-a4faf2984b62e000,Doğruluk Payı,TR-IFCN,2022-02-28 10:26:44+00:00,videodaki patlamanın Ukrayna’da çekildiği,false
 12490,5,8,facturk-deb75632d2f6c334,Doğruluk Payı,TR-IFCN,2022-02-24 11:34:05+00:00,ki videonun Rus ordusunun Kharkiv’a indiği anı gösterdiği,false
 1119,4,4,facturk-195b84c2b462b114,Doğruluk Payı,TR-IFCN,2022-02-28 10:59:17+00:00,yeni bir HIV varyantının ortaya çıktığı ve buna Covid-19 aşılarının sebep olduğu iddia edildi,false
@@ -974,7 +974,7 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 2603,2,2,facturk-7095084698ab3bf3,Doğruluk Payı,TR-IFCN,2022-09-28 15:12:35+00:00,"Almanya’nın tüm Covid-19 aşılarını durdurduğunu, tavsiye etmediğini ve güvenli olmadığını belirttiği iddia edildi",false
 862,2,2,facturk-5cb2111b2a414fb3,Doğruluk Payı,TR-IFCN,2022-09-30 16:58:47+00:00,Bir Twitter hesabı tarafından 23 Eylül 2022 tarihinde paylaşılan videonun Malezya'da çekilen bir şampuan reklamı olduğu,false
 401,5,6,facturk-35408613edb82568,Doğruluk Payı,TR-IFCN,2022-09-30 16:51:35+00:00,Bir Twitter hesabı tarafından 26 Eylül 2022 tarihinde paylaşılan videonun yapay zeka robotu ile yapılan bir röportajı gösterdiği,false
-2621,2,2,facturk-f2122cd31e56aaa8,Doğruluk Payı,TR-IFCN,2022-10-14 15:21:58+00:00,"polis intiharlarının araştırılmasına dair önergenin AK Parti, MHP ve HDP oylarıyla reddedildiği",false
+2621,2,2,facturk-f2122cd31e56aaa8,Doğruluk Payı,TR-IFCN,2022-10-14 15:21:58+00:00,"polis intiharlarının araştırılmasına dair önergenin AK Parti, MHP ve HDP oylarıyla reddedildiği",mixed
 2623,2,2,facturk-9ce2b0de5c37ec66,Doğruluk Payı,TR-IFCN,2022-10-17 13:03:16+00:00,fotoğrafın Albert Einstein’ı elektro gitar çalarken gösterdiği iddia edildi,false
 823,2,2,facturk-7558478804e7eaf7,Doğruluk Payı,TR-IFCN,2022-10-17 14:49:23+00:00,Bir Twitter hesabı tarafından 17 Ekim 2022 tarihinde paylaşılan videonun Almanya’da hayat pahalılığını protesto eden göstericilere polisin müdahalesini gösterdiği iddia edildi,false
 843,3,3,facturk-ceb88a2faa6ecd57,Doğruluk Payı,TR-IFCN,2022-10-19 16:47:51+00:00,Bir Twitter hesabı tarafından 15 Ekim 2022 tarihinde paylaşılan videoda Rusya Devlet Başkanı Vladimir Putin’in “artık sadece Türkiye’ye gaz vereceğiz.” dediği iddia edildi,false
@@ -1117,7 +1117,7 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 3191,2,2,facturk-24f6490672e8d8d9,Doğruluk Payı,TR-IFCN,2023-09-12 17:15:46+00:00,Bir Twitter (X) hesabı tarafından 25 Ağustos 2023 tarihinde yapılan paylaşımda Katar prensesinin İngiltere’de yedi erkekle seks yaparken yakalandığı,false
 3194,4,6,facturk-a6a2e3b5d81fb211,Doğruluk Payı,TR-IFCN,2023-09-14 16:43:08+00:00,videonun Libya’da meydana gelen sel felaketinde çekildiği,false
 3203,2,2,facturk-eba15ffafb7986b6,Doğruluk Payı,TR-IFCN,2023-09-20 16:50:04+00:00,futbolcu Cristiano Ronaldo’nun otelini Fas’ta yaşanan depremin ardından Faslı depremzedeler için açtığı iddia edildi,false
-1666,5,11,facturk-129e2f9649178617,Doğruluk Payı,TR-IFCN,2023-09-21 13:02:34+00:00,COVID-19 aşısının dozunun arttığı kişilerin COVID’e yakalanma ihtimalleri artıyor,false
+1666,5,11,facturk-129e2f9649178617,Doğruluk Payı,TR-IFCN,2023-09-21 13:02:34+00:00,COVID-19 aşısının dozunun arttığı kişilerin COVID’e yakalanma ihtimalleri artıyor,mixed
 11441,4,4,facturk-20437f679fca6f40,Doğruluk Payı,TR-IFCN,2023-09-25 12:19:17+00:00,camide rakı içildiğini gösteren fotoğrafın orijinal olduğu,false
 373,2,2,facturk-3baada6d81820303,Doğruluk Payı,TR-IFCN,2023-10-02 16:17:32+00:00,fotoğrafın Malezya’da aynı anda çakan 32 şimşeği gösterdiği iddia edildi,false
 3229,2,2,facturk-55bd37171f5f7e75,Doğruluk Payı,TR-IFCN,2023-10-05 13:57:09+00:00,"Bir Facebook hesabının 7 Eylül 2023’te yaptığı paylaşımda, bir IMF raporunda Türkiye’den “en neşeli fakirleşen ülke” olarak bahsedildiği iddia edildi",false
@@ -1153,7 +1153,7 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 3360,2,2,facturk-85eeb3cf7bad24e4,Doğruluk Payı,TR-IFCN,2023-12-22 15:19:56+00:00,"A Haber’in ""ABD'yi TL Korkusu Sardı"" şeklinde haber yaptığı iddia edildi",true
 3364,2,2,facturk-8548b404826b232b,Doğruluk Payı,TR-IFCN,2023-12-26 13:00:36+00:00,fotoğrafın Yemen’deki Husilerin İsrail’e gitmekte olan Maersk firmasına ait bir gemiye yaptığı saldırı sonrasını gösterdiği iddia edildi,false
 3366,2,2,facturk-4bb3b29c9aaf89dc,Doğruluk Payı,TR-IFCN,2023-12-28 12:36:49+00:00,Edinburgh Üniversitesi’nin Filistinlilerden Balfour Deklarasyonu nedeniyle özür dilediği iddia edildi,false
-3372,2,2,facturk-d29e6a616c3d86bb,Doğruluk Payı,TR-IFCN,2024-01-02 17:43:11+00:00,ki videonun yapay gıda üretim sürecini gösterdiği,false
+3372,2,2,facturk-d29e6a616c3d86bb,Doğruluk Payı,TR-IFCN,2024-01-02 17:43:11+00:00,ki videonun yapay gıda üretim sürecini gösterdiği,mixed
 3378,2,2,facturk-8d9b7d84615875bc,Doğruluk Payı,TR-IFCN,2024-01-03 11:39:12+00:00,videonun 1 Ocak’ta Japonya’da gerçekleşen 7.6 büyüklüğündeki depremin ardından yaşanan tsunamiyi gösterdiği iddia edildi,false
 300,3,3,facturk-1ab63f075b6dc3c0,Doğruluk Payı,TR-IFCN,2024-01-15 12:28:52+00:00,Atatürk’ün Suud Kralı’na bir mektup yazdığı,false
 3399,3,3,facturk-353057f7e17909e1,Doğruluk Payı,TR-IFCN,2024-01-23 12:38:16+00:00,"fotoğrafın Teksas’ta yer alan, 20 gidiş ve 20 geliş olmak üzere 40 şeritli bir yolu gösterdiği iddia edildi",false
@@ -1226,7 +1226,7 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 11003,5,7,facturk-21a64e1daf87bb80,Doğruluk Payı,TR-IFCN,2024-08-15 15:16:51+00:00,videonun İsrail’e yönelik bir saldırıyı gösterdiği,false
 165,4,4,facturk-42543242288f0aea,Doğruluk Payı,TR-IFCN,2024-08-23 11:51:04+00:00,Bir Facebook hesabı tarafından 13 Ağustos 2024 tarihinde paylaşılan gönderide NASA tarafından paylaşılan Mars yüzeyini gösteren fotoğrafın aslında Cezayir’den olduğu iddia edildi,false
 168,3,3,facturk-283803c4427631e1,Doğruluk Payı,TR-IFCN,2024-08-23 17:12:21+00:00,görselin Pompeii’deki antik freskleri gösterdiği,false
-3751,2,2,facturk-e7c5f388b7cd2506,Doğruluk Payı,TR-IFCN,2024-08-23 15:18:58+00:00,"Almanya’daki otoyol, tünel ve köprülerden geçişin ücretsiz olduğu",false
+3751,2,2,facturk-e7c5f388b7cd2506,Doğruluk Payı,TR-IFCN,2024-08-23 15:18:58+00:00,"Almanya’daki otoyol, tünel ve köprülerden geçişin ücretsiz olduğu",mixed
 3756,2,2,facturk-d3b54bc542af75ee,Doğruluk Payı,TR-IFCN,2024-08-27 16:22:13+00:00,videonun Ukrayna ile Rusya arasındaki savaşta drone saldırılarını gösterdiğini iddia edildi,false
 3758,2,2,facturk-a113a90fed005d98,Doğruluk Payı,TR-IFCN,2024-08-29 15:42:47+00:00,Kiev’e yapılan füze saldırısını gösteren videonun güncel olduğu,false
 3759,2,2,facturk-62cff2753d83f11d,Doğruluk Payı,TR-IFCN,2024-08-27 10:22:31+00:00,Bir X hesabı tarafından 12 Ağustos 2024 tarihinde paylaşılan videonun Japonya’da yaşanan depremden sonra oluşan tsunamiyi gösterdiği,false
@@ -1311,7 +1311,7 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 330,2,2,facturk-8ed5296d25a085cf,Doğruluk Payı,TR-IFCN,2025-04-11 10:21:28+00:00,videonun kızıyla evlenen bir babayı gösterdiği iddia edildi,false
 135,2,2,facturk-6040b900adc81ca0,Doğruluk Payı,TR-IFCN,2025-04-24 14:23:21+00:00,videonun İstanbul depremi nedeniyle sallanan bir deniz otobüsünü gösterdiği,false
 4148,2,2,facturk-55f0b8047c0142a9,Doğruluk Payı,TR-IFCN,2025-04-24 15:55:18+00:00,Kurtuluş Savaşı'nda Yunan başkomutanını esir alanın Afyonlu Ahmet Çavuş olduğu,false
-4157,2,2,facturk-fab89aac4c981500,Doğruluk Payı,TR-IFCN,2025-04-28 17:30:55+00:00,İsveçli bilim insanlarının iklim değişikliği ile mücadele için insan eti yenmesini önerdiği iddia edildi,false
+4157,2,2,facturk-fab89aac4c981500,Doğruluk Payı,TR-IFCN,2025-04-28 17:30:55+00:00,İsveçli bilim insanlarının iklim değişikliği ile mücadele için insan eti yenmesini önerdiği iddia edildi,mixed
 4161,2,2,facturk-c48b1fa08413cc82,Doğruluk Payı,TR-IFCN,2025-05-05 15:54:06+00:00,videonun 1985’te Alaska’daki megatsunamiden kurtulan bir tekneyi gösterdiği,false
 4177,2,2,facturk-89a7e62cc1db8080,Doğruluk Payı,TR-IFCN,2025-05-13 12:07:01+00:00,videonun teknedeki insanların dev dalgalar altında kaldığı anları gösterdiği,false
 127,2,2,facturk-13ee47ac5f549fba,Doğruluk Payı,TR-IFCN,2025-05-14 10:33:35+00:00,"Bir Instagram hesabı tarafından 8 Mayıs 2025 tarihinde paylaşılan videoda, Amazon Nehri’nde bulunan dünyanın en büyük anakonda cinsindeki yılanı gösterdiği",false
@@ -1359,7 +1359,7 @@ cluster,n_nodes,n_records,record_id,node,group,date,claim,verdict_normalized
 32,3,3,facturk-1a183d9a889cb0aa,Doğruluk Payı,TR-IFCN,2026-01-05 17:37:43+00:00,Bir X hesabı tarafından 3 Ocak 2026’da paylaşılan gönderide görselin Venezuella Devlet Başkanı Nicolas Maduro’nun ABD tarafından tutuklandığı anı gösterdiği,false
 4542,2,2,facturk-89eb7bc5f6b2a0f9,Doğruluk Payı,TR-IFCN,2026-01-06 17:18:37+00:00,Bir X hesabı tarafından 5 Ocak 2026’da paylaşılan gönderide görselin Hugo Chavez’in mezarının bombalandığını gösterdiği,false
 4557,2,2,facturk-859460ae40e8c779,Doğruluk Payı,TR-IFCN,2026-01-14 17:14:46+00:00,videonun hapishanede volta atan Maduro’yu gösterdiği,false
-4568,2,2,facturk-8f5df611785cb4f9,Doğruluk Payı,TR-IFCN,2026-01-26 12:47:40+00:00,videonun 2 kardeşini öldürdüğü için 100 Yıl hapis cezası alan çocuğu gösterdiği,false
+4568,2,2,facturk-8f5df611785cb4f9,Doğruluk Payı,TR-IFCN,2026-01-26 12:47:40+00:00,videonun 2 kardeşini öldürdüğü için 100 Yıl hapis cezası alan çocuğu gösterdiği,mixed
 4579,2,2,facturk-e29e6888ee672d3a,Doğruluk Payı,TR-IFCN,2026-01-27 14:14:20+00:00,görselin Suriye Gençlik ve Spor Bakanını gösterdiği,false
 4593,2,2,facturk-7e3ecb5531ee61e6,Doğruluk Payı,TR-IFCN,2026-02-04 15:05:51+00:00,görselin Volodomir Zelenski ve Epstein’i gösterdiği iddia edildi,false
 21,3,3,facturk-60a8b9f4efbff6fd,Doğruluk Payı,TR-IFCN,2026-02-09 14:48:56+00:00,videonun Donald Trump ve Jeffrey Epstein’in çocukları izlediği anları gösterdiği,false

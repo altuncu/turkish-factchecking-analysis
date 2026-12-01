@@ -44,6 +44,13 @@ VERDICT_MAP = {
     "other": "other",
 }
 
+# Study-level corrections of the dataset-level normalisation, keyed by the lower-cased original verdict.
+# Doğruluk Payı's "Kısmen Yanlış" (partly false) is a graded label like FACTors' "partially true" and is
+# therefore normalised as "mixed" (FACTurk assigns "False").
+ORIGINAL_VERDICT_OVERRIDES = {
+    "kısmen yanlış": "mixed",
+}
+
 
 def _normalize_verdict(rating, original) -> str:
     """Map the normalised ratings of FACTurk and FACTors, which share the same six-value scheme, onto common labels.
@@ -56,6 +63,9 @@ def _normalize_verdict(rating, original) -> str:
         if pd.isna(original) or str(original).strip() == "":
             return "unlabelled"
         rating = original
+    o = str(original).strip().lower() if not pd.isna(original) else ""
+    if o in ORIGINAL_VERDICT_OVERRIDES:
+        return ORIGINAL_VERDICT_OVERRIDES[o]
     t = str(rating).strip().lower()
     if t == "unknown":
         # "Unknown" is the counterpart of "unverifiable" when the organisation itself could not reach a verdict

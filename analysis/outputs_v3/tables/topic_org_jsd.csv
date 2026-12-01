@@ -6,10 +6,10 @@ AFP Fact Check,BOOM,0.3728081658496911
 AFP Fact Check,Check Your Fact,0.4518963441329894
 AFP Fact Check,DFRAC_ORG,0.371159383002156
 AFP Fact Check,DigitEye India | Fact Checkers,0.3167982731192057
-AFP Fact Check,Doğrula,0.3204119475960225
+AFP Fact Check,Doğrula,0.32041194759602254
 AFP Fact Check,Doğruluk Payı,0.3133571547377846
-AFP Fact Check,Dubawa,0.4477107478799313
-AFP Fact Check,FACTLY,0.3280027333719721
+AFP Fact Check,Dubawa,0.44771074787993137
+AFP Fact Check,FACTLY,0.32800273337197217
 AFP Fact Check,FactCheck.org,0.5214927401513567
 AFP Fact Check,FactCheckNI,0.8351765255761688
 AFP Fact Check,FactCheckZW,0.6911927982254245
@@ -22,28 +22,28 @@ AFP Fact Check,Lead Stories,0.48581897047165
 AFP Fact Check,Malumatfuruş,0.4267975160533601
 AFP Fact Check,MindaNews,0.701210393031423
 AFP Fact Check,Myth Detector,0.4542934459982595
-AFP Fact Check,NewsMeter,0.3179941743348495
+AFP Fact Check,NewsMeter,0.31799417433484956
 AFP Fact Check,NewsMobile,0.297426802116151
 AFP Fact Check,PA Fact Check,0.5734125427245383
 AFP Fact Check,PolitiFact,0.456939362816705
 AFP Fact Check,PressOnePH,0.6494969094702481
 AFP Fact Check,RMIT ABC Fact Check,0.7857405608527239
 AFP Fact Check,Science Feedback,0.5562571501476514
-AFP Fact Check,Snopes,0.3286206526380968
+AFP Fact Check,Snopes,0.32862065263809687
 AFP Fact Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6243725628886485
 AFP Fact Check,THIP Media,0.5847569892164995
-AFP Fact Check,Teyit,0.3080318303163692
-AFP Fact Check,The Dispatch,0.4327396381683813
+AFP Fact Check,Teyit,0.30803183031636927
+AFP Fact Check,The Dispatch,0.43273963816838135
 AFP Fact Check,The Ferret,0.7301315693639947
-AFP Fact Check,The Stage Media Liberia,0.9580754491698196
+AFP Fact Check,The Stage Media Liberia,0.9580754491698195
 AFP Fact Check,TheJournal.ie,0.4866962600307778
 AFP Fact Check,USA TODAY,0.519453193253071
 AFP Fact Check,VERA Files,0.4808622199814747
-AFP Fact Check,Vishvas News,0.3232259298798535
-AFP Fact Check,WebQoof,0.3171144689850593
+AFP Fact Check,Vishvas News,0.32322592987985355
+AFP Fact Check,WebQoof,0.31711446898505935
 AFP Fact Check,Wisconsin Watch,0.8347248669703446
 AFP Fact Check,Yalansavar,0.5247211443236084
-AFP Fact Check,annie lab,0.2767646766658276
+AFP Fact Check,annie lab,0.27676467666582766
 AP News,Africa Check,0.9052471010687844
 AP News,Australian Associated Press,0.8139555183247642
 AP News,BOOM,0.8833378853071161
@@ -55,16 +55,16 @@ AP News,Doğruluk Payı,0.8131374230821428
 AP News,Dubawa,0.910153051825136
 AP News,FACTLY,0.8907209060457424
 AP News,FactCheck.org,0.7284145222427587
-AP News,FactCheckNI,0.9506748014558316
-AP News,FactCheckZW,0.9505054378501824
-AP News,First Check,0.9065771981384748
+AP News,FactCheckNI,0.9506748014558315
+AP News,FactCheckZW,0.9505054378501823
+AP News,First Check,0.9065771981384747
 AP News,Full Fact,0.8241365631034496
 AP News,Grass Fact Check,0.9277425720225078
 AP News,Günün Yalanları,0.8903228683615221
 AP News,India Today,0.8509219112128941
 AP News,Lead Stories,0.6863311966192259
 AP News,Malumatfuruş,0.8557686916565741
-AP News,MindaNews,0.9641150443856924
+AP News,MindaNews,0.9641150443856923
 AP News,Myth Detector,0.8448629693970031
 AP News,NewsMeter,0.8802871078179089
 AP News,NewsMobile,0.8667790015735239
@@ -75,7 +75,7 @@ AP News,RMIT ABC Fact Check,0.9528699974931252
 AP News,Science Feedback,0.9123871542479391
 AP News,Snopes,0.7244684290876746
 AP News,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.8676806927004763
-AP News,THIP Media,0.9207773997272132
+AP News,THIP Media,0.9207773997272133
 AP News,Teyit,0.8150036668008604
 AP News,The Dispatch,0.7138891210037617
 AP News,The Ferret,0.9359096237686622
@@ -85,7 +85,7 @@ AP News,USA TODAY,0.748182933666274
 AP News,VERA Files,0.9052143488625468
 AP News,Vishvas News,0.9023063371445862
 AP News,WebQoof,0.870193015856938
-AP News,Wisconsin Watch,0.9012533590134396
+AP News,Wisconsin Watch,0.9012533590134397
 AP News,Yalansavar,0.9098496260228996
 AP News,annie lab,0.8061448359557559
 Africa Check,Australian Associated Press,0.6180580671155913
@@ -122,7 +122,7 @@ Africa Check,THIP Media,0.6812514801819515
 Africa Check,Teyit,0.6453636845162998
 Africa Check,The Dispatch,0.7225861340667865
 Africa Check,The Ferret,0.8092818254439452
-Africa Check,The Stage Media Liberia,0.9493297379060516
+Africa Check,The Stage Media Liberia,0.9493297379060515
 Africa Check,TheJournal.ie,0.6948892622575542
 Africa Check,USA TODAY,0.7852201329197391
 Africa Check,VERA Files,0.748032835748158
@@ -148,7 +148,7 @@ Australian Associated Press,Grass Fact Check,0.6895913631007111
 Australian Associated Press,Günün Yalanları,0.6819410085785099
 Australian Associated Press,India Today,0.6059049449518022
 Australian Associated Press,Lead Stories,0.5179448717108746
-Australian Associated Press,Malumatfuruş,0.4938836938962146
+Australian Associated Press,Malumatfuruş,0.49388369389621467
 Australian Associated Press,MindaNews,0.8848469528301676
 Australian Associated Press,Myth Detector,0.4559260019972256
 Australian Associated Press,NewsMeter,0.6181381849984033
@@ -157,8 +157,8 @@ Australian Associated Press,PA Fact Check,0.4635246468182216
 Australian Associated Press,PolitiFact,0.4600760163976518
 Australian Associated Press,PressOnePH,0.7941320554740435
 Australian Associated Press,RMIT ABC Fact Check,0.4575642719323727
-Australian Associated Press,Science Feedback,0.2801258879594155
-Australian Associated Press,Snopes,0.4081319320657074
+Australian Associated Press,Science Feedback,0.28012588795941556
+Australian Associated Press,Snopes,0.40813193206570747
 Australian Associated Press,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6805580253695713
 Australian Associated Press,THIP Media,0.4471748193335834
 Australian Associated Press,Teyit,0.387080557085872
@@ -171,29 +171,29 @@ Australian Associated Press,VERA Files,0.5894242293025388
 Australian Associated Press,Vishvas News,0.5829337986198683
 Australian Associated Press,WebQoof,0.6449549591785646
 Australian Associated Press,Wisconsin Watch,0.8326042624537884
-Australian Associated Press,Yalansavar,0.4281367817487946
-Australian Associated Press,annie lab,0.3816131762175073
+Australian Associated Press,Yalansavar,0.42813678174879466
+Australian Associated Press,annie lab,0.38161317621750734
 BOOM,Check Your Fact,0.6649238522611585
-BOOM,DFRAC_ORG,0.0214678078659743
-BOOM,DigitEye India | Fact Checkers,0.0695432183637489
+BOOM,DFRAC_ORG,0.02146780786597438
+BOOM,DigitEye India | Fact Checkers,0.06954321836374898
 BOOM,Doğrula,0.6228664068406495
 BOOM,Doğruluk Payı,0.635111020151234
 BOOM,Dubawa,0.7901384436221337
-BOOM,FACTLY,0.03084312919955
+BOOM,FACTLY,0.030843129199550075
 BOOM,FactCheck.org,0.8208583983772999
 BOOM,FactCheckNI,0.9504101329596308
-BOOM,FactCheckZW,0.929913612644916
+BOOM,FactCheckZW,0.9299136126449161
 BOOM,First Check,0.8312021340297713
 BOOM,Full Fact,0.706064910264733
 BOOM,Grass Fact Check,0.8399519443355515
 BOOM,Günün Yalanları,0.8060954110100649
-BOOM,India Today,0.0408629162061393
+BOOM,India Today,0.04086291620613934
 BOOM,Lead Stories,0.7341594600927479
 BOOM,Malumatfuruş,0.6703448226902193
 BOOM,MindaNews,0.9099650973061784
 BOOM,Myth Detector,0.7183953362013611
-BOOM,NewsMeter,0.0540104817512695
-BOOM,NewsMobile,0.025626232181742
+BOOM,NewsMeter,0.05401048175126953
+BOOM,NewsMobile,0.025626232181742033
 BOOM,PA Fact Check,0.7448068138161728
 BOOM,PolitiFact,0.7629993289053665
 BOOM,PressOnePH,0.8900364759554446
@@ -209,8 +209,8 @@ BOOM,The Stage Media Liberia,0.9791368295204022
 BOOM,TheJournal.ie,0.7763171136578471
 BOOM,USA TODAY,0.7750942265050247
 BOOM,VERA Files,0.8136175054154471
-BOOM,Vishvas News,0.098863017430292
-BOOM,WebQoof,0.0207524507051325
+BOOM,Vishvas News,0.09886301743029205
+BOOM,WebQoof,0.020752450705132527
 BOOM,Wisconsin Watch,0.9147634949264762
 BOOM,Yalansavar,0.8240406921486314
 BOOM,annie lab,0.6451488418766469
@@ -228,7 +228,7 @@ Check Your Fact,Full Fact,0.5904154114670692
 Check Your Fact,Grass Fact Check,0.7680086966782611
 Check Your Fact,Günün Yalanları,0.7543316573614514
 Check Your Fact,India Today,0.5770988450675576
-Check Your Fact,Lead Stories,0.1253500884568166
+Check Your Fact,Lead Stories,0.12535008845681667
 Check Your Fact,Malumatfuruş,0.5633875513034757
 Check Your Fact,MindaNews,0.8794511093671078
 Check Your Fact,Myth Detector,0.5405249206727231
@@ -238,12 +238,12 @@ Check Your Fact,PA Fact Check,0.5988890249892708
 Check Your Fact,PolitiFact,0.3692138104633201
 Check Your Fact,PressOnePH,0.8126913906292355
 Check Your Fact,RMIT ABC Fact Check,0.8421704668737092
-Check Your Fact,Science Feedback,0.9030559250614928
+Check Your Fact,Science Feedback,0.9030559250614927
 Check Your Fact,Snopes,0.2441179528728326
 Check Your Fact,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.5930799555844368
 Check Your Fact,THIP Media,0.894471348445464
 Check Your Fact,Teyit,0.4412990277805655
-Check Your Fact,The Dispatch,0.257816051925486
+Check Your Fact,The Dispatch,0.25781605192548607
 Check Your Fact,The Ferret,0.8761096967874232
 Check Your Fact,The Stage Media Liberia,0.9878824777688988
 Check Your Fact,TheJournal.ie,0.6534622946352748
@@ -253,50 +253,50 @@ Check Your Fact,Vishvas News,0.7541555704460325
 Check Your Fact,WebQoof,0.6591996768734774
 Check Your Fact,Wisconsin Watch,0.7949225654007552
 Check Your Fact,Yalansavar,0.7896758292427406
-Check Your Fact,annie lab,0.4721358268498472
-DFRAC_ORG,DigitEye India | Fact Checkers,0.0825495615230922
+Check Your Fact,annie lab,0.47213582684984723
+DFRAC_ORG,DigitEye India | Fact Checkers,0.08254956152309229
 DFRAC_ORG,Doğrula,0.6011933016438208
 DFRAC_ORG,Doğruluk Payı,0.608201103228593
 DFRAC_ORG,Dubawa,0.7926593527564177
-DFRAC_ORG,FACTLY,0.046068224027593
+DFRAC_ORG,FACTLY,0.04606822402759304
 DFRAC_ORG,FactCheck.org,0.8206679434334673
 DFRAC_ORG,FactCheckNI,0.9545745993976538
-DFRAC_ORG,FactCheckZW,0.9315662650665176
+DFRAC_ORG,FactCheckZW,0.9315662650665177
 DFRAC_ORG,First Check,0.8580502929164437
 DFRAC_ORG,Full Fact,0.6970517276130691
 DFRAC_ORG,Grass Fact Check,0.8016933914698583
 DFRAC_ORG,Günün Yalanları,0.7957311807648947
-DFRAC_ORG,India Today,0.0455663106678429
+DFRAC_ORG,India Today,0.045566310667842905
 DFRAC_ORG,Lead Stories,0.718473294601844
 DFRAC_ORG,Malumatfuruş,0.6557060166576145
 DFRAC_ORG,MindaNews,0.9211465164379936
 DFRAC_ORG,Myth Detector,0.6667467274280994
-DFRAC_ORG,NewsMeter,0.0755645752064381
-DFRAC_ORG,NewsMobile,0.0337521041832874
+DFRAC_ORG,NewsMeter,0.07556457520643811
+DFRAC_ORG,NewsMobile,0.03375210418328748
 DFRAC_ORG,PA Fact Check,0.7177448701244007
 DFRAC_ORG,PolitiFact,0.7540138409797016
 DFRAC_ORG,PressOnePH,0.8789130442401427
 DFRAC_ORG,RMIT ABC Fact Check,0.8597902679253169
-DFRAC_ORG,Science Feedback,0.9297460927897884
+DFRAC_ORG,Science Feedback,0.9297460927897885
 DFRAC_ORG,Snopes,0.6565526039723221
 DFRAC_ORG,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.7252719041880262
 DFRAC_ORG,THIP Media,0.8695224955259027
 DFRAC_ORG,Teyit,0.6076486855508516
 DFRAC_ORG,The Dispatch,0.7489969603669148
-DFRAC_ORG,The Ferret,0.9040861875632576
+DFRAC_ORG,The Ferret,0.9040861875632575
 DFRAC_ORG,The Stage Media Liberia,0.9804901920609568
 DFRAC_ORG,TheJournal.ie,0.7685796177283548
 DFRAC_ORG,USA TODAY,0.755475456296153
 DFRAC_ORG,VERA Files,0.8135951744460346
-DFRAC_ORG,Vishvas News,0.1222589040081254
-DFRAC_ORG,WebQoof,0.0386290553133166
-DFRAC_ORG,Wisconsin Watch,0.916138262480388
+DFRAC_ORG,Vishvas News,0.12225890400812547
+DFRAC_ORG,WebQoof,0.03862905531331663
+DFRAC_ORG,Wisconsin Watch,0.9161382624803881
 DFRAC_ORG,Yalansavar,0.8441602192135931
 DFRAC_ORG,annie lab,0.6187555807324141
 DigitEye India | Fact Checkers,Doğrula,0.6082776341021696
 DigitEye India | Fact Checkers,Doğruluk Payı,0.608459229710466
 DigitEye India | Fact Checkers,Dubawa,0.7563162603473024
-DigitEye India | Fact Checkers,FACTLY,0.0431232926596756
+DigitEye India | Fact Checkers,FACTLY,0.04312329265967567
 DigitEye India | Fact Checkers,FactCheck.org,0.7087004920120248
 DigitEye India | Fact Checkers,FactCheckNI,0.8849723937109777
 DigitEye India | Fact Checkers,FactCheckZW,0.8981560165737212
@@ -304,12 +304,12 @@ DigitEye India | Fact Checkers,First Check,0.6898031631549241
 DigitEye India | Fact Checkers,Full Fact,0.6071821274620831
 DigitEye India | Fact Checkers,Grass Fact Check,0.8018061258128313
 DigitEye India | Fact Checkers,Günün Yalanları,0.7836031173228972
-DigitEye India | Fact Checkers,India Today,0.0615363564073769
+DigitEye India | Fact Checkers,India Today,0.06153635640737694
 DigitEye India | Fact Checkers,Lead Stories,0.6643162334101453
 DigitEye India | Fact Checkers,Malumatfuruş,0.6550416287586014
-DigitEye India | Fact Checkers,MindaNews,0.9338948853587395
+DigitEye India | Fact Checkers,MindaNews,0.9338948853587397
 DigitEye India | Fact Checkers,Myth Detector,0.6619161289477091
-DigitEye India | Fact Checkers,NewsMeter,0.0510252800516893
+DigitEye India | Fact Checkers,NewsMeter,0.05102528005168935
 DigitEye India | Fact Checkers,NewsMobile,0.0424945654639384
 DigitEye India | Fact Checkers,PA Fact Check,0.7261715259357715
 DigitEye India | Fact Checkers,PolitiFact,0.6696218020670301
@@ -322,30 +322,30 @@ DigitEye India | Fact Checkers,THIP Media,0.7199368470294595
 DigitEye India | Fact Checkers,Teyit,0.6045027456352821
 DigitEye India | Fact Checkers,The Dispatch,0.6542145519681286
 DigitEye India | Fact Checkers,The Ferret,0.8169490104914803
-DigitEye India | Fact Checkers,The Stage Media Liberia,0.9767688252641792
+DigitEye India | Fact Checkers,The Stage Media Liberia,0.9767688252641793
 DigitEye India | Fact Checkers,TheJournal.ie,0.6728896891234346
 DigitEye India | Fact Checkers,USA TODAY,0.713686894180535
 DigitEye India | Fact Checkers,VERA Files,0.7496997042167798
-DigitEye India | Fact Checkers,Vishvas News,0.0498299654653502
-DigitEye India | Fact Checkers,WebQoof,0.0405807489873024
+DigitEye India | Fact Checkers,Vishvas News,0.04982996546535026
+DigitEye India | Fact Checkers,WebQoof,0.04058074898730245
 DigitEye India | Fact Checkers,Wisconsin Watch,0.8939960518879072
 DigitEye India | Fact Checkers,Yalansavar,0.7171869725094584
 DigitEye India | Fact Checkers,annie lab,0.5693399551026537
-Doğrula,Doğruluk Payı,0.1083535479287014
+Doğrula,Doğruluk Payı,0.10835354792870142
 Doğrula,Dubawa,0.6062755092937058
 Doğrula,FACTLY,0.5637926309814685
 Doğrula,FactCheck.org,0.6174110166304005
 Doğrula,FactCheckNI,0.8464832822235127
 Doğrula,FactCheckZW,0.8092299827518151
 Doğrula,First Check,0.7017421661799514
-Doğrula,Full Fact,0.4011603937383448
+Doğrula,Full Fact,0.40116039373834483
 Doğrula,Grass Fact Check,0.5790267232056474
 Doğrula,Günün Yalanları,0.3481822099706101
-Doğrula,India Today,0.4824330317656337
-Doğrula,Lead Stories,0.4937370354541778
-Doğrula,Malumatfuruş,0.1438280331244746
+Doğrula,India Today,0.48243303176563374
+Doğrula,Lead Stories,0.49373703545417785
+Doğrula,Malumatfuruş,0.14382803312447462
 Doğrula,MindaNews,0.7405576954617081
-Doğrula,Myth Detector,0.3738752379006039
+Doğrula,Myth Detector,0.37387523790060395
 Doğrula,NewsMeter,0.5905185039660548
 Doğrula,NewsMobile,0.5393709097864835
 Doğrula,PA Fact Check,0.5053823969320145
@@ -353,13 +353,13 @@ Doğrula,PolitiFact,0.5101423458850388
 Doğrula,PressOnePH,0.7840576147139122
 Doğrula,RMIT ABC Fact Check,0.8223983926029922
 Doğrula,Science Feedback,0.6642697705084619
-Doğrula,Snopes,0.2956241836551445
-Doğrula,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.3891015663140771
+Doğrula,Snopes,0.29562418365514453
+Doğrula,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.38910156631407716
 Doğrula,THIP Media,0.7142753781034378
-Doğrula,Teyit,0.0472464207900127
-Doğrula,The Dispatch,0.4859045178053416
+Doğrula,Teyit,0.04724642079001276
+Doğrula,The Dispatch,0.48590451780534166
 Doğrula,The Ferret,0.7223854912039382
-Doğrula,The Stage Media Liberia,0.9638652989611244
+Doğrula,The Stage Media Liberia,0.9638652989611245
 Doğrula,TheJournal.ie,0.5023756303240339
 Doğrula,USA TODAY,0.5019343525218427
 Doğrula,VERA Files,0.6224373932298608
@@ -374,12 +374,12 @@ Doğruluk Payı,FactCheck.org,0.5988260590238632
 Doğruluk Payı,FactCheckNI,0.8488636908566389
 Doğruluk Payı,FactCheckZW,0.7833015850513003
 Doğruluk Payı,First Check,0.6144682809519868
-Doğruluk Payı,Full Fact,0.3922150836923164
+Doğruluk Payı,Full Fact,0.39221508369231645
 Doğruluk Payı,Grass Fact Check,0.6089227118468248
-Doğruluk Payı,Günün Yalanları,0.4839744421196403
-Doğruluk Payı,India Today,0.4873626252152437
+Doğruluk Payı,Günün Yalanları,0.48397444211964036
+Doğruluk Payı,India Today,0.48736262521524376
 Doğruluk Payı,Lead Stories,0.4949383092845472
-Doğruluk Payı,Malumatfuruş,0.2405551968254459
+Doğruluk Payı,Malumatfuruş,0.24055519682544596
 Doğruluk Payı,MindaNews,0.7966281293841324
 Doğruluk Payı,Myth Detector,0.3637597662856372
 Doğruluk Payı,NewsMeter,0.5691752929159143
@@ -389,21 +389,21 @@ Doğruluk Payı,PolitiFact,0.5131367697250148
 Doğruluk Payı,PressOnePH,0.7918708806121089
 Doğruluk Payı,RMIT ABC Fact Check,0.8288426174687802
 Doğruluk Payı,Science Feedback,0.603223555931197
-Doğruluk Payı,Snopes,0.3348772965431942
+Doğruluk Payı,Snopes,0.33487729654319426
 Doğruluk Payı,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.4660445862827215
 Doğruluk Payı,THIP Media,0.6265263968646397
-Doğruluk Payı,Teyit,0.119332534195264
+Doğruluk Payı,Teyit,0.11933253419526402
 Doğruluk Payı,The Dispatch,0.4626689191085037
 Doğruluk Payı,The Ferret,0.727692986814212
-Doğruluk Payı,The Stage Media Liberia,0.9588989111841596
+Doğruluk Payı,The Stage Media Liberia,0.9588989111841595
 Doğruluk Payı,TheJournal.ie,0.4966347100578804
-Doğruluk Payı,USA TODAY,0.4872355772348148
+Doğruluk Payı,USA TODAY,0.48723557723481487
 Doğruluk Payı,VERA Files,0.6178607170050547
 Doğruluk Payı,Vishvas News,0.6039911329156986
 Doğruluk Payı,WebQoof,0.5858360465933454
 Doğruluk Payı,Wisconsin Watch,0.8619971077312192
 Doğruluk Payı,Yalansavar,0.4267974717625238
-Doğruluk Payı,annie lab,0.3588282085280114
+Doğruluk Payı,annie lab,0.35882820852801145
 Dubawa,FACTLY,0.7280650564536757
 Dubawa,FactCheck.org,0.785831577601798
 Dubawa,FactCheckNI,0.8881116339787007
@@ -440,19 +440,19 @@ Dubawa,Wisconsin Watch,0.909919581019859
 Dubawa,Yalansavar,0.7286589999737192
 Dubawa,annie lab,0.6673033809024256
 FACTLY,FactCheck.org,0.7901126134202258
-FACTLY,FactCheckNI,0.9077289721332824
+FACTLY,FactCheckNI,0.9077289721332823
 FACTLY,FactCheckZW,0.8921422375069124
 FACTLY,First Check,0.752348538761779
 FACTLY,Full Fact,0.6250081215840112
 FACTLY,Grass Fact Check,0.8025069150912026
 FACTLY,Günün Yalanları,0.7344455555828531
-FACTLY,India Today,0.0430624727364893
+FACTLY,India Today,0.04306247273648932
 FACTLY,Lead Stories,0.7167321662526777
 FACTLY,Malumatfuruş,0.5985871195878344
-FACTLY,MindaNews,0.90119907512595
+FACTLY,MindaNews,0.9011990751259501
 FACTLY,Myth Detector,0.6870193521302486
-FACTLY,NewsMeter,0.0314386970931558
-FACTLY,NewsMobile,0.0166443079231677
+FACTLY,NewsMeter,0.031438697093155804
+FACTLY,NewsMobile,0.016644307923167782
 FACTLY,PA Fact Check,0.7058085423966751
 FACTLY,PolitiFact,0.7245233262462195
 FACTLY,PressOnePH,0.8599474935765347
@@ -464,49 +464,49 @@ FACTLY,THIP Media,0.7697151475470639
 FACTLY,Teyit,0.5566096984478666
 FACTLY,The Dispatch,0.7431108660671817
 FACTLY,The Ferret,0.8498194907290111
-FACTLY,The Stage Media Liberia,0.9744092467234368
+FACTLY,The Stage Media Liberia,0.9744092467234369
 FACTLY,TheJournal.ie,0.7138522390306692
 FACTLY,USA TODAY,0.7749974039568628
 FACTLY,VERA Files,0.7607004105985252
-FACTLY,Vishvas News,0.0551634997736224
-FACTLY,WebQoof,0.0140332393659854
-FACTLY,Wisconsin Watch,0.9113195997695248
+FACTLY,Vishvas News,0.05516349977362245
+FACTLY,WebQoof,0.014033239365985481
+FACTLY,Wisconsin Watch,0.9113195997695247
 FACTLY,Yalansavar,0.7330240589183001
 FACTLY,annie lab,0.596689119343945
 FactCheck.org,FactCheckNI,0.8536867353502667
-FactCheck.org,FactCheckZW,0.9019133210352056
+FactCheck.org,FactCheckZW,0.9019133210352057
 FactCheck.org,First Check,0.6597286178455974
 FactCheck.org,Full Fact,0.5715137422782396
 FactCheck.org,Grass Fact Check,0.7394557422118431
 FactCheck.org,Günün Yalanları,0.7815576932486401
 FactCheck.org,India Today,0.7230155662220974
-FactCheck.org,Lead Stories,0.4133340725471328
+FactCheck.org,Lead Stories,0.41333407254713284
 FactCheck.org,Malumatfuruş,0.6959794603925273
 FactCheck.org,MindaNews,0.9632757996842558
 FactCheck.org,Myth Detector,0.5811749304825733
 FactCheck.org,NewsMeter,0.7710922928092938
 FactCheck.org,NewsMobile,0.7600433219579251
 FactCheck.org,PA Fact Check,0.691926275798763
-FactCheck.org,PolitiFact,0.0858837584403385
+FactCheck.org,PolitiFact,0.08588375844033852
 FactCheck.org,PressOnePH,0.8822762473233707
 FactCheck.org,RMIT ABC Fact Check,0.8234232603567093
 FactCheck.org,Science Feedback,0.5731471772830268
-FactCheck.org,Snopes,0.3233214772090635
+FactCheck.org,Snopes,0.32332147720906357
 FactCheck.org,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.8364248985586928
 FactCheck.org,THIP Media,0.7015167437722531
 FactCheck.org,Teyit,0.6089576667259049
-FactCheck.org,The Dispatch,0.1954800609861108
+FactCheck.org,The Dispatch,0.19548006098611087
 FactCheck.org,The Ferret,0.7717724131767794
-FactCheck.org,The Stage Media Liberia,0.9808862869069108
+FactCheck.org,The Stage Media Liberia,0.9808862869069107
 FactCheck.org,TheJournal.ie,0.5552771431844598
-FactCheck.org,USA TODAY,0.4173164748243649
+FactCheck.org,USA TODAY,0.41731647482436496
 FactCheck.org,VERA Files,0.7442883819117967
 FactCheck.org,Vishvas News,0.7461703000660486
 FactCheck.org,WebQoof,0.7585555646979442
 FactCheck.org,Wisconsin Watch,0.7426077316066528
 FactCheck.org,Yalansavar,0.6977795840754817
 FactCheck.org,annie lab,0.5991229083709217
-FactCheckNI,FactCheckZW,0.9387839942928092
+FactCheckNI,FactCheckZW,0.9387839942928093
 FactCheckNI,First Check,0.8046153054458357
 FactCheckNI,Full Fact,0.279021178567605
 FactCheckNI,Grass Fact Check,0.8754457503007377
@@ -514,24 +514,24 @@ FactCheckNI,Günün Yalanları,0.8696830644913823
 FactCheckNI,India Today,0.8997366370732989
 FactCheckNI,Lead Stories,0.9005758279370004
 FactCheckNI,Malumatfuruş,0.8584503684428886
-FactCheckNI,MindaNews,0.989490703044894
+FactCheckNI,MindaNews,0.9894907030448941
 FactCheckNI,Myth Detector,0.8307106993021963
 FactCheckNI,NewsMeter,0.9071681799935478
-FactCheckNI,NewsMobile,0.9090581531240004
+FactCheckNI,NewsMobile,0.9090581531240005
 FactCheckNI,PA Fact Check,0.2909308532415933
 FactCheckNI,PolitiFact,0.8466301778751933
 FactCheckNI,PressOnePH,0.9554736500977375
 FactCheckNI,RMIT ABC Fact Check,0.6687995213972895
 FactCheckNI,Science Feedback,0.7829986565207974
 FactCheckNI,Snopes,0.8589898038996402
-FactCheckNI,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.930727235281326
+FactCheckNI,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.9307272352813261
 FactCheckNI,THIP Media,0.8166243947233107
 FactCheckNI,Teyit,0.8258112555923464
 FactCheckNI,The Dispatch,0.8117312311526295
-FactCheckNI,The Ferret,0.0922539113066089
+FactCheckNI,The Ferret,0.09225391130660893
 FactCheckNI,The Stage Media Liberia,0.9850030541873572
-FactCheckNI,TheJournal.ie,0.2062116340008155
-FactCheckNI,USA TODAY,0.9068590262779276
+FactCheckNI,TheJournal.ie,0.20621163400081555
+FactCheckNI,USA TODAY,0.9068590262779277
 FactCheckNI,VERA Files,0.8589587966573715
 FactCheckNI,Vishvas News,0.8687933011209816
 FactCheckNI,WebQoof,0.9039963684462118
@@ -542,7 +542,7 @@ FactCheckZW,First Check,0.8765436712851953
 FactCheckZW,Full Fact,0.8430534382055372
 FactCheckZW,Grass Fact Check,0.8833960500807565
 FactCheckZW,Günün Yalanları,0.8203569668541661
-FactCheckZW,India Today,0.905574412527252
+FactCheckZW,India Today,0.9055744125272519
 FactCheckZW,Lead Stories,0.8771370566804243
 FactCheckZW,Malumatfuruş,0.8362408309134799
 FactCheckZW,MindaNews,0.949626609822828
@@ -552,14 +552,14 @@ FactCheckZW,NewsMobile,0.8975722268448206
 FactCheckZW,PA Fact Check,0.8689874945011176
 FactCheckZW,PolitiFact,0.8653590044959378
 FactCheckZW,PressOnePH,0.9299965815068382
-FactCheckZW,RMIT ABC Fact Check,0.9587829459852588
-FactCheckZW,Science Feedback,0.9123938714844704
+FactCheckZW,RMIT ABC Fact Check,0.9587829459852587
+FactCheckZW,Science Feedback,0.9123938714844705
 FactCheckZW,Snopes,0.8276286147778397
 FactCheckZW,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.8489314669223704
-FactCheckZW,THIP Media,0.9030485180138584
+FactCheckZW,THIP Media,0.9030485180138585
 FactCheckZW,Teyit,0.8005916109837127
 FactCheckZW,The Dispatch,0.863549389462722
-FactCheckZW,The Ferret,0.9318728259494125
+FactCheckZW,The Ferret,0.9318728259494123
 FactCheckZW,The Stage Media Liberia,0.920513850222338
 FactCheckZW,TheJournal.ie,0.8621491051818337
 FactCheckZW,USA TODAY,0.8974440261452132
@@ -583,20 +583,20 @@ First Check,PA Fact Check,0.7921879019456766
 First Check,PolitiFact,0.6888874953212274
 First Check,PressOnePH,0.916751370523021
 First Check,RMIT ABC Fact Check,0.8804671633786291
-First Check,Science Feedback,0.3303653781514014
+First Check,Science Feedback,0.33036537815140143
 First Check,Snopes,0.6603809288249507
-First Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.9201503067759472
-First Check,THIP Media,0.0286784320613343
+First Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.9201503067759471
+First Check,THIP Media,0.028678432061334386
 First Check,Teyit,0.6671159292815593
 First Check,The Dispatch,0.6261768333263587
 First Check,The Ferret,0.7180397625548679
-First Check,The Stage Media Liberia,0.9793542568394596
+First Check,The Stage Media Liberia,0.9793542568394595
 First Check,TheJournal.ie,0.5817544320835939
 First Check,USA TODAY,0.7711015887163085
 First Check,VERA Files,0.6809340742702781
 First Check,Vishvas News,0.57967625083361
 First Check,WebQoof,0.7328672612008515
-First Check,Wisconsin Watch,0.920164293030718
+First Check,Wisconsin Watch,0.9201642930307181
 First Check,Yalansavar,0.4477051454087162
 First Check,annie lab,0.656239921624195
 Full Fact,Grass Fact Check,0.6485313443497287
@@ -605,7 +605,7 @@ Full Fact,India Today,0.5780969251020105
 Full Fact,Lead Stories,0.556782945525782
 Full Fact,Malumatfuruş,0.4844059566585752
 Full Fact,MindaNews,0.8975816136852313
-Full Fact,Myth Detector,0.4573896741097895
+Full Fact,Myth Detector,0.45738967410978953
 Full Fact,NewsMeter,0.6058546897980146
 Full Fact,NewsMobile,0.6120977741583088
 Full Fact,PA Fact Check,0.1587487421734732
@@ -613,12 +613,12 @@ Full Fact,PolitiFact,0.5172559808463482
 Full Fact,PressOnePH,0.833663790373435
 Full Fact,RMIT ABC Fact Check,0.6064253669444652
 Full Fact,Science Feedback,0.5058844352748473
-Full Fact,Snopes,0.4482893677362802
+Full Fact,Snopes,0.44828936773628025
 Full Fact,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6262283697643916
 Full Fact,THIP Media,0.5566617628274257
-Full Fact,Teyit,0.3746093052646035
-Full Fact,The Dispatch,0.481878668844328
-Full Fact,The Ferret,0.1977050361621523
+Full Fact,Teyit,0.37460930526460356
+Full Fact,The Dispatch,0.48187866884432806
+Full Fact,The Ferret,0.19770503616215238
 Full Fact,The Stage Media Liberia,0.9709165847239692
 Full Fact,TheJournal.ie,0.0617646951484441
 Full Fact,USA TODAY,0.6153060687211842
@@ -627,7 +627,7 @@ Full Fact,Vishvas News,0.5851569854265952
 Full Fact,WebQoof,0.6231256441645343
 Full Fact,Wisconsin Watch,0.8721723838744576
 Full Fact,Yalansavar,0.5207399221899696
-Full Fact,annie lab,0.4387320430693608
+Full Fact,annie lab,0.43873204306936087
 Grass Fact Check,Günün Yalanları,0.6615798802461791
 Grass Fact Check,India Today,0.7603134225772195
 Grass Fact Check,Lead Stories,0.7596655766561708
@@ -658,7 +658,7 @@ Grass Fact Check,Yalansavar,0.7501321902087252
 Grass Fact Check,annie lab,0.6651299922313703
 Günün Yalanları,India Today,0.7239178647974247
 Günün Yalanları,Lead Stories,0.7188326265583032
-Günün Yalanları,Malumatfuruş,0.3983580374339964
+Günün Yalanları,Malumatfuruş,0.39835803743399645
 Günün Yalanları,MindaNews,0.757314294981778
 Günün Yalanları,Myth Detector,0.6767829996068191
 Günün Yalanları,NewsMeter,0.7640700382032085
@@ -669,7 +669,7 @@ Günün Yalanları,PressOnePH,0.8425659304929827
 Günün Yalanları,RMIT ABC Fact Check,0.8918758442354298
 Günün Yalanları,Science Feedback,0.8250458026269456
 Günün Yalanları,Snopes,0.6327561766796084
-Günün Yalanları,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.3340306127944079
+Günün Yalanları,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.33403061279440793
 Günün Yalanları,THIP Media,0.8461142589729505
 Günün Yalanları,Teyit,0.3788456336971702
 Günün Yalanları,The Dispatch,0.7523252442150863
@@ -687,8 +687,8 @@ India Today,Lead Stories,0.6627055176886228
 India Today,Malumatfuruş,0.5602732890563504
 India Today,MindaNews,0.895902282739421
 India Today,Myth Detector,0.5857061753290652
-India Today,NewsMeter,0.0553865733713686
-India Today,NewsMobile,0.0185626485886779
+India Today,NewsMeter,0.05538657337136861
+India Today,NewsMobile,0.01856264858867797
 India Today,PA Fact Check,0.6573440189537869
 India Today,PolitiFact,0.6632339919606607
 India Today,PressOnePH,0.8661829736787767
@@ -704,8 +704,8 @@ India Today,The Stage Media Liberia,0.9719314439285158
 India Today,TheJournal.ie,0.6492478508280946
 India Today,USA TODAY,0.6674061884744689
 India Today,VERA Files,0.7364004699109605
-India Today,Vishvas News,0.0855507525154131
-India Today,WebQoof,0.0290691134525527
+India Today,Vishvas News,0.08555075251541319
+India Today,WebQoof,0.029069113452552704
 India Today,Wisconsin Watch,0.898019702774612
 India Today,Yalansavar,0.7064242186946705
 India Today,annie lab,0.5104290593529867
@@ -719,13 +719,13 @@ Lead Stories,PolitiFact,0.3557757784230626
 Lead Stories,PressOnePH,0.8140915127036735
 Lead Stories,RMIT ABC Fact Check,0.8422948430269368
 Lead Stories,Science Feedback,0.7831551238591699
-Lead Stories,Snopes,0.2340802221749457
+Lead Stories,Snopes,0.23408022217494576
 Lead Stories,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.6931270887397886
 Lead Stories,THIP Media,0.7985967557472746
-Lead Stories,Teyit,0.4900955339018149
-Lead Stories,The Dispatch,0.2839975156784404
+Lead Stories,Teyit,0.49009553390181493
+Lead Stories,The Dispatch,0.28399751567844045
 Lead Stories,The Ferret,0.8245577996317732
-Lead Stories,The Stage Media Liberia,0.9879374211171288
+Lead Stories,The Stage Media Liberia,0.9879374211171289
 Lead Stories,TheJournal.ie,0.6130531560132324
 Lead Stories,USA TODAY,0.2615142578329266
 Lead Stories,VERA Files,0.7367417005882522
@@ -733,7 +733,7 @@ Lead Stories,Vishvas News,0.7565688430820113
 Lead Stories,WebQoof,0.7110429026644036
 Lead Stories,Wisconsin Watch,0.7714749215909331
 Lead Stories,Yalansavar,0.695728735968697
-Lead Stories,annie lab,0.4892588827950531
+Lead Stories,annie lab,0.48925888279505314
 Malumatfuruş,MindaNews,0.784214912399237
 Malumatfuruş,Myth Detector,0.5089899754959457
 Malumatfuruş,NewsMeter,0.6359674076778968
@@ -744,12 +744,12 @@ Malumatfuruş,PressOnePH,0.8050626153652316
 Malumatfuruş,RMIT ABC Fact Check,0.8554334499973006
 Malumatfuruş,Science Feedback,0.7339409664445209
 Malumatfuruş,Snopes,0.3552660174659694
-Malumatfuruş,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.4747203713969535
+Malumatfuruş,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.47472037139695356
 Malumatfuruş,THIP Media,0.7592544322527799
-Malumatfuruş,Teyit,0.1582274842924018
+Malumatfuruş,Teyit,0.15822748429240188
 Malumatfuruş,The Dispatch,0.5977377459423163
 Malumatfuruş,The Ferret,0.763128313227917
-Malumatfuruş,The Stage Media Liberia,0.969696257475482
+Malumatfuruş,The Stage Media Liberia,0.9696962574754819
 Malumatfuruş,TheJournal.ie,0.5713079589820673
 Malumatfuruş,USA TODAY,0.6078284613414566
 Malumatfuruş,VERA Files,0.6736567623068008
@@ -762,10 +762,10 @@ MindaNews,Myth Detector,0.8996671879441238
 MindaNews,NewsMeter,0.914856168474947
 MindaNews,NewsMobile,0.8970056036762364
 MindaNews,PA Fact Check,0.9228649855676982
-MindaNews,PolitiFact,0.9179037513925984
+MindaNews,PolitiFact,0.9179037513925985
 MindaNews,PressOnePH,0.249987781197614
-MindaNews,RMIT ABC Fact Check,0.954312540887802
-MindaNews,Science Feedback,0.971157168708156
+MindaNews,RMIT ABC Fact Check,0.9543125408878019
+MindaNews,Science Feedback,0.9711571687081559
 MindaNews,Snopes,0.8046047242205745
 MindaNews,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.7450848292487383
 MindaNews,THIP Media,0.981943676373983
@@ -773,12 +773,12 @@ MindaNews,Teyit,0.7482678804186644
 MindaNews,The Dispatch,0.9863093308268696
 MindaNews,The Ferret,0.96209035985122
 MindaNews,The Stage Media Liberia,1.0
-MindaNews,TheJournal.ie,0.9194532055377448
+MindaNews,TheJournal.ie,0.9194532055377449
 MindaNews,USA TODAY,0.9276875042659108
 MindaNews,VERA Files,0.2652231022737099
-MindaNews,Vishvas News,0.9280024366915288
-MindaNews,WebQoof,0.9136226707493552
-MindaNews,Wisconsin Watch,0.985095755906338
+MindaNews,Vishvas News,0.9280024366915289
+MindaNews,WebQoof,0.9136226707493553
+MindaNews,Wisconsin Watch,0.9850957559063379
 MindaNews,Yalansavar,0.879925923878254
 MindaNews,annie lab,0.7754442933371553
 Myth Detector,NewsMeter,0.6770429456219196
@@ -792,17 +792,17 @@ Myth Detector,Snopes,0.4746993422420329
 Myth Detector,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.7318471534162749
 Myth Detector,THIP Media,0.6729972691482775
 Myth Detector,Teyit,0.4077126293739852
-Myth Detector,The Dispatch,0.4151634078361867
+Myth Detector,The Dispatch,0.41516340783618677
 Myth Detector,The Ferret,0.7496212371934299
-Myth Detector,The Stage Media Liberia,0.972634776761928
+Myth Detector,The Stage Media Liberia,0.9726347767619279
 Myth Detector,TheJournal.ie,0.5003781369327498
-Myth Detector,USA TODAY,0.4851370073751844
+Myth Detector,USA TODAY,0.48513700737518445
 Myth Detector,VERA Files,0.6816443589052231
 Myth Detector,Vishvas News,0.6568922117964571
 Myth Detector,WebQoof,0.6683765161560642
 Myth Detector,Wisconsin Watch,0.8650034960939754
 Myth Detector,Yalansavar,0.6030015923436536
-Myth Detector,annie lab,0.4120823772452154
+Myth Detector,annie lab,0.41208237724521546
 NewsMeter,NewsMobile,0.0344090516174219
 NewsMeter,PA Fact Check,0.7193981024843614
 NewsMeter,PolitiFact,0.7163633804015116
@@ -819,8 +819,8 @@ NewsMeter,The Stage Media Liberia,0.974103542550605
 NewsMeter,TheJournal.ie,0.7087743268077737
 NewsMeter,USA TODAY,0.7609032033552945
 NewsMeter,VERA Files,0.7349246770689913
-NewsMeter,Vishvas News,0.0331795351110387
-NewsMeter,WebQoof,0.0301191605116145
+NewsMeter,Vishvas News,0.03317953511103873
+NewsMeter,WebQoof,0.030119160511614528
 NewsMeter,Wisconsin Watch,0.9098360732447248
 NewsMeter,Yalansavar,0.69838115984223
 NewsMeter,annie lab,0.6085646806111771
@@ -840,8 +840,8 @@ NewsMobile,TheJournal.ie,0.6961334949788978
 NewsMobile,USA TODAY,0.7265628028131299
 NewsMobile,VERA Files,0.7529965397521998
 NewsMobile,Vishvas News,0.0618530395272605
-NewsMobile,WebQoof,0.0131924461334531
-NewsMobile,Wisconsin Watch,0.904777607936864
+NewsMobile,WebQoof,0.013192446133453117
+NewsMobile,Wisconsin Watch,0.9047776079368639
 NewsMobile,Yalansavar,0.7465522509121021
 NewsMobile,annie lab,0.5583420802217147
 PA Fact Check,PolitiFact,0.6224890261636946
@@ -853,8 +853,8 @@ PA Fact Check,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.672608
 PA Fact Check,THIP Media,0.8019459899480573
 PA Fact Check,Teyit,0.5058792180877907
 PA Fact Check,The Dispatch,0.6132134934785014
-PA Fact Check,The Ferret,0.2492582459164642
-PA Fact Check,The Stage Media Liberia,0.9491046311970248
+PA Fact Check,The Ferret,0.24925824591646423
+PA Fact Check,The Stage Media Liberia,0.9491046311970247
 PA Fact Check,TheJournal.ie,0.1991921338918608
 PA Fact Check,USA TODAY,0.6788760455518124
 PA Fact Check,VERA Files,0.7546026592184281
@@ -870,18 +870,18 @@ PolitiFact,Snopes,0.2491019100029338
 PolitiFact,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.7533728530833292
 PolitiFact,THIP Media,0.727230517546207
 PolitiFact,Teyit,0.5054344881414452
-PolitiFact,The Dispatch,0.2018570973281522
+PolitiFact,The Dispatch,0.20185709732815224
 PolitiFact,The Ferret,0.7558445527022803
 PolitiFact,The Stage Media Liberia,0.9758719379270302
 PolitiFact,TheJournal.ie,0.537307634826649
-PolitiFact,USA TODAY,0.3812740739187835
+PolitiFact,USA TODAY,0.38127407391878354
 PolitiFact,VERA Files,0.7058445789293264
 PolitiFact,Vishvas News,0.7126114847231757
 PolitiFact,WebQoof,0.7077945061920762
 PolitiFact,Wisconsin Watch,0.537321476377228
 PolitiFact,Yalansavar,0.6764800177083152
 PolitiFact,annie lab,0.5273201064897364
-PressOnePH,RMIT ABC Fact Check,0.9220279717966676
+PressOnePH,RMIT ABC Fact Check,0.9220279717966677
 PressOnePH,Science Feedback,0.9100472291759834
 PressOnePH,Snopes,0.7702926793074725
 PressOnePH,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.84586006476932
@@ -892,10 +892,10 @@ PressOnePH,The Ferret,0.9406096714413829
 PressOnePH,The Stage Media Liberia,0.9887615734029216
 PressOnePH,TheJournal.ie,0.8603973504373751
 PressOnePH,USA TODAY,0.8504838691403143
-PressOnePH,VERA Files,0.1191780698206921
+PressOnePH,VERA Files,0.11917806982069218
 PressOnePH,Vishvas News,0.8673346939533518
 PressOnePH,WebQoof,0.866718987362451
-PressOnePH,Wisconsin Watch,0.9493983247846228
+PressOnePH,Wisconsin Watch,0.9493983247846229
 PressOnePH,Yalansavar,0.8884025258715442
 PressOnePH,annie lab,0.7464936978916021
 RMIT ABC Fact Check,Science Feedback,0.8686851885531931
@@ -912,7 +912,7 @@ RMIT ABC Fact Check,VERA Files,0.8576378898787693
 RMIT ABC Fact Check,Vishvas News,0.8632156302636496
 RMIT ABC Fact Check,WebQoof,0.8542257665728248
 RMIT ABC Fact Check,Wisconsin Watch,0.9234938899221756
-RMIT ABC Fact Check,Yalansavar,0.9009487256952312
+RMIT ABC Fact Check,Yalansavar,0.9009487256952311
 RMIT ABC Fact Check,annie lab,0.7969669014622225
 Science Feedback,Snopes,0.6801521994576947
 Science Feedback,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,0.935511271458206
@@ -920,7 +920,7 @@ Science Feedback,THIP Media,0.3447302058710621
 Science Feedback,Teyit,0.6430158809301083
 Science Feedback,The Dispatch,0.5864634092553186
 Science Feedback,The Ferret,0.6711143806614503
-Science Feedback,The Stage Media Liberia,0.97766856217303
+Science Feedback,The Stage Media Liberia,0.9776685621730299
 Science Feedback,TheJournal.ie,0.4891153310391615
 Science Feedback,USA TODAY,0.6207045880056674
 Science Feedback,VERA Files,0.6822755623428913
@@ -934,7 +934,7 @@ Snopes,THIP Media,0.7032747844504139
 Snopes,Teyit,0.2852515156647588
 Snopes,The Dispatch,0.2343106945820082
 Snopes,The Ferret,0.7528210540521556
-Snopes,The Stage Media Liberia,0.9724091985429244
+Snopes,The Stage Media Liberia,0.9724091985429245
 Snopes,TheJournal.ie,0.5324478287715135
 Snopes,USA TODAY,0.3092272429979165
 Snopes,VERA Files,0.6627779862416057
@@ -968,7 +968,7 @@ THIP Media,WebQoof,0.7498558128900985
 THIP Media,Wisconsin Watch,0.9364962079570356
 THIP Media,Yalansavar,0.4648570714314823
 THIP Media,annie lab,0.6877549303841239
-Teyit,The Dispatch,0.4858083985300439
+Teyit,The Dispatch,0.48580839853004393
 Teyit,The Ferret,0.7180045886893303
 Teyit,The Stage Media Liberia,0.9632894788053286
 Teyit,TheJournal.ie,0.4797510458451154
@@ -980,9 +980,9 @@ Teyit,Wisconsin Watch,0.8665100403275376
 Teyit,Yalansavar,0.4482755569565367
 Teyit,annie lab,0.3444284502128842
 The Dispatch,The Ferret,0.7399812479996246
-The Dispatch,The Stage Media Liberia,0.9729434685900656
+The Dispatch,The Stage Media Liberia,0.9729434685900655
 The Dispatch,TheJournal.ie,0.4792736884487489
-The Dispatch,USA TODAY,0.3124142776446552
+The Dispatch,USA TODAY,0.31241427764465524
 The Dispatch,VERA Files,0.7136859447598567
 The Dispatch,Vishvas News,0.7061436464888238
 The Dispatch,WebQoof,0.7108321266624225
@@ -990,21 +990,21 @@ The Dispatch,Wisconsin Watch,0.7430809763904547
 The Dispatch,Yalansavar,0.6245627638417192
 The Dispatch,annie lab,0.4855052851443654
 The Ferret,The Stage Media Liberia,0.9759736016904802
-The Ferret,TheJournal.ie,0.1611577370666735
+The Ferret,TheJournal.ie,0.16115773706667358
 The Ferret,USA TODAY,0.8440026476204691
 The Ferret,VERA Files,0.7973226266228305
 The Ferret,Vishvas News,0.7965505778385167
 The Ferret,WebQoof,0.8429550545970473
-The Ferret,Wisconsin Watch,0.9415470478105024
+The Ferret,Wisconsin Watch,0.9415470478105025
 The Ferret,Yalansavar,0.7701544649006073
 The Ferret,annie lab,0.7295164589412488
 The Stage Media Liberia,TheJournal.ie,0.9775407021848762
 The Stage Media Liberia,USA TODAY,0.9852706852624444
 The Stage Media Liberia,VERA Files,0.978548111537375
-The Stage Media Liberia,Vishvas News,0.9762915892825024
+The Stage Media Liberia,Vishvas News,0.9762915892825025
 The Stage Media Liberia,WebQoof,0.9761563858532764
-The Stage Media Liberia,Wisconsin Watch,0.9926748465334396
-The Stage Media Liberia,Yalansavar,0.9803214124292384
+The Stage Media Liberia,Wisconsin Watch,0.9926748465334397
+The Stage Media Liberia,Yalansavar,0.9803214124292383
 The Stage Media Liberia,annie lab,0.977334752025367
 TheJournal.ie,USA TODAY,0.6035540904982784
 TheJournal.ie,VERA Files,0.679258247525032
@@ -1024,13 +1024,13 @@ VERA Files,WebQoof,0.7535783680528795
 VERA Files,Wisconsin Watch,0.9184882417091176
 VERA Files,Yalansavar,0.6793375186415275
 VERA Files,annie lab,0.6091190549724435
-Vishvas News,WebQoof,0.0510363189455056
+Vishvas News,WebQoof,0.05103631894550563
 Vishvas News,Wisconsin Watch,0.9231257708305006
 Vishvas News,Yalansavar,0.6608298130897211
 Vishvas News,annie lab,0.5964129747486769
 WebQoof,Wisconsin Watch,0.904815847086355
 WebQoof,Yalansavar,0.7477395406333486
 WebQoof,annie lab,0.5937997875255326
-Wisconsin Watch,Yalansavar,0.9340893028060776
+Wisconsin Watch,Yalansavar,0.9340893028060775
 Wisconsin Watch,annie lab,0.8537428934599511
-Yalansavar,annie lab,0.4836044216512026
+Yalansavar,annie lab,0.48360442165120265

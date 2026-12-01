@@ -1,20 +1,20 @@
 node_a,node_b,match_type,shared_claims,jaccard
 Doğrula,Doğruluk Payı,raw,0,0.0
-Doğrula,Doğruluk Payı,normalised,2,0.0004299226139294
-Doğrula,Teyit,raw,12,0.001652664922187
-Doğrula,Teyit,normalised,23,0.0031724137931034
+Doğrula,Doğruluk Payı,normalised,2,0.0004299226139294927
+Doğrula,Teyit,raw,12,0.0016526649221870265
+Doğrula,Teyit,normalised,23,0.003172413793103448
 Doğrula,Günün Yalanları,raw,0,0.0
 Doğrula,Günün Yalanları,normalised,0,0.0
 Doğrula,Malumatfuruş,raw,0,0.0
-Doğrula,Malumatfuruş,normalised,4,0.0006982021295164
+Doğrula,Malumatfuruş,normalised,4,0.0006982021295164951
 Doğrula,Yalansavar,raw,0,0.0
 Doğrula,Yalansavar,normalised,0,0.0
 Doğrula,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,raw,0,0.0
 Doğrula,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,normalised,0,0.0
 Doğrula,EN-IFCN,raw,0,0.0
 Doğrula,EN-IFCN,normalised,0,0.0
-Doğruluk Payı,Teyit,raw,1,0.0001124985937675
-Doğruluk Payı,Teyit,normalised,2,0.0002250478226623
+Doğruluk Payı,Teyit,raw,1,0.0001124985937675779
+Doğruluk Payı,Teyit,normalised,2,0.00022504782266231574
 Doğruluk Payı,Günün Yalanları,raw,0,0.0
 Doğruluk Payı,Günün Yalanları,normalised,0,0.0
 Doğruluk Payı,Malumatfuruş,raw,0,0.0
@@ -27,8 +27,8 @@ Doğruluk Payı,EN-IFCN,raw,0,0.0
 Doğruluk Payı,EN-IFCN,normalised,0,0.0
 Teyit,Günün Yalanları,raw,0,0.0
 Teyit,Günün Yalanları,normalised,0,0.0
-Teyit,Malumatfuruş,raw,5,0.000501705799719
-Teyit,Malumatfuruş,normalised,15,0.0015070832914699
+Teyit,Malumatfuruş,raw,5,0.0005017057997190448
+Teyit,Malumatfuruş,normalised,15,0.0015070832914699085
 Teyit,Yalansavar,raw,0,0.0
 Teyit,Yalansavar,normalised,0,0.0
 Teyit,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,raw,0,0.0

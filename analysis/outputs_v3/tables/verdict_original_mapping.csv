@@ -36685,7 +36685,7 @@ FACTurk,TR-IFCN,Doğrula,Doğru,true,28
 FACTurk,TR-IFCN,Doğrula,Yanlış,false,1230
 FACTurk,TR-IFCN,Doğrula,Yanlış,misleading,261
 FACTurk,TR-IFCN,Doğruluk Payı,Doğru,true,202
-FACTurk,TR-IFCN,Doğruluk Payı,Kısmen Yanlış,false,225
+FACTurk,TR-IFCN,Doğruluk Payı,Kısmen Yanlış,mixed,225
 FACTurk,TR-IFCN,Doğruluk Payı,Yanlış,false,2710
 FACTurk,TR-IFCN,Teyit,Doğru,true,376
 FACTurk,TR-IFCN,Teyit,Karma,mixed,198

@@ -40,6 +40,9 @@ Each stage is cached in `outputs_v3/cache/stage_<name>.pkl`; delete a stage pick
 Model outputs (embeddings, NER, sentiment) are cached separately, so re-running a stage is cheap.
 Claim embeddings are stored in `outputs_v3/claim_embeddings/`. After changing only the event settings,
 `tools/recompute_event_windows.py` updates the event-window tables without refitting the topic model.
+After changing the verdict normalisation, delete the `metadata`, `entities`, and `models` stage caches, run
+`tools/refresh_overlap_verdicts.py`, and re-run the pipeline: the tool re-attaches the verdicts to the cached claim
+pairs, which keeps them identical to the manually validated pairs (a fresh pair search can swap a few near-tied pairs).
 
 ## Stages and modules
 

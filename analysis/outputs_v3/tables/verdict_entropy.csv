@@ -1,8 +1,8 @@
 level,group,organisation,n,verdict_entropy
-group,EN-IFCN,,117023,1.473455603016908
-group,TR-IFCN,,10410,1.4106981029761658
+group,EN-IFCN,,117023,1.4734556030169081
+group,TR-IFCN,,10410,1.5003087035367755
 group,TR-State,,2810,-0.0
-group,TR-nonIFCN,,4400,0.131106529582345
+group,TR-nonIFCN,,4400,0.13110652958234503
 organisation,EN-IFCN,AFP Fact Check,11792,0.8193037861311939
 organisation,EN-IFCN,AP News,182,0.332811877441874
 organisation,EN-IFCN,Africa Check,6252,0.7285481972841401
@@ -10,11 +10,11 @@ organisation,EN-IFCN,Australian Associated Press,1472,0.85425432641606
 organisation,EN-IFCN,BOOM,2726,0.5909610842656513
 organisation,EN-IFCN,Check Your Fact,1712,0.5914684620275041
 organisation,EN-IFCN,DFRAC_ORG,2462,1.062377353251448
-organisation,EN-IFCN,DigitEye India | Fact Checkers,736,1.2535442059847597
+organisation,EN-IFCN,DigitEye India | Fact Checkers,736,1.2535442059847595
 organisation,EN-IFCN,Dubawa,1494,1.5927955025438925
 organisation,EN-IFCN,FACTLY,4783,0.618627606817802
 organisation,EN-IFCN,FactCheck.org,4109,1.271331870154867
-organisation,EN-IFCN,FactCheckNI,257,1.9861100813675556
+organisation,EN-IFCN,FactCheckNI,257,1.9861100813675554
 organisation,EN-IFCN,FactCheckZW,176,1.6355276825279814
 organisation,EN-IFCN,First Check,358,1.649781786607798
 organisation,EN-IFCN,Full Fact,4530,1.6277446371782145
@@ -22,30 +22,30 @@ organisation,EN-IFCN,Grass Fact Check,923,1.6413258912296564
 organisation,EN-IFCN,India Today,2928,0.9151871652209236
 organisation,EN-IFCN,Lead Stories,496,1.22934290810027
 organisation,EN-IFCN,MindaNews,100,0.7167310226808178
-organisation,EN-IFCN,Myth Detector,1671,0.959144773600654
+organisation,EN-IFCN,Myth Detector,1671,0.9591447736006539
 organisation,EN-IFCN,NewsMeter,4158,0.6857329820073342
 organisation,EN-IFCN,NewsMobile,6211,0.9253224363267202
-organisation,EN-IFCN,PA Fact Check,241,1.325274237121569
+organisation,EN-IFCN,PA Fact Check,241,1.3252742371215693
 organisation,EN-IFCN,PolitiFact,20977,1.349892175481403
-organisation,EN-IFCN,PressOnePH,258,0.2814126452281056
+organisation,EN-IFCN,PressOnePH,258,0.28141264522810566
 organisation,EN-IFCN,RMIT ABC Fact Check,132,1.2727653462205375
 organisation,EN-IFCN,Science Feedback,1212,1.4454747355032609
 organisation,EN-IFCN,Snopes,19631,1.4781709246507189
 organisation,EN-IFCN,THIP Media,1834,1.0197892167966165
 organisation,EN-IFCN,The Dispatch,898,1.2910835687143003
-organisation,EN-IFCN,The Ferret,138,1.508335254093932
+organisation,EN-IFCN,The Ferret,138,1.5083352540939319
 organisation,EN-IFCN,The Stage Media Liberia,193,2.014451115784972
-organisation,EN-IFCN,TheJournal.ie,760,1.3263669522771395
+organisation,EN-IFCN,TheJournal.ie,760,1.3263669522771397
 organisation,EN-IFCN,USA TODAY,94,0.2998025130558692
 organisation,EN-IFCN,VERA Files,2737,1.0508056984744456
 organisation,EN-IFCN,Vishvas News,1780,0.8209371624549092
 organisation,EN-IFCN,WebQoof,5755,0.7492435136606815
-organisation,EN-IFCN,Wisconsin Watch,534,1.1622510775136483
+organisation,EN-IFCN,Wisconsin Watch,534,1.1622510775136485
 organisation,EN-IFCN,annie lab,321,1.2840139657934546
 organisation,TR-IFCN,Doğrula,1519,0.7893447317232332
-organisation,TR-IFCN,Doğruluk Payı,3137,0.3446410690912043
+organisation,TR-IFCN,Doğruluk Payı,3137,0.7098116605909921
 organisation,TR-IFCN,Teyit,5754,1.382099775880873
 organisation,TR-State,T.C. Cumhurbaşkanlığı İletişim Başkanlığı - DMM,2810,-0.0
 organisation,TR-nonIFCN,Günün Yalanları,938,-0.0
-organisation,TR-nonIFCN,Malumatfuruş,3272,0.1657442933290603
+organisation,TR-nonIFCN,Malumatfuruş,3272,0.16574429332906035
 organisation,TR-nonIFCN,Yalansavar,190,-0.0

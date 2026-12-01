@@ -1,4 +1,4 @@
 statistic,df,p_value,cramers_v,n,metric,test,level,effect_size,effect_name
-13475.281569752451,12,0.0,0.1826486250005005,134643,verdict_category,chi-square independence,group,,
-10778.040135447216,24,0.0,0.3910541962971962,17620,verdict_category,chi-square independence,Turkish organisations,,
-3368.544880412781,3,0.0,,133506,severity,Kruskal-Wallis,,0.0252316009169153,epsilon_squared
+13200.3826561552,12,0.0,0.1807759877730895,134643,verdict_category,chi-square independence,group,,
+10833.443161187728,24,0.0,0.392057988012792,17620,verdict_category,chi-square independence,Turkish organisations,,
+3528.533161262605,3,0.0,,133506,severity,Kruskal-Wallis,,0.02642997012293626,epsilon_squared
