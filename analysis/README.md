@@ -52,6 +52,14 @@ annotated after the switch to lower-cased claims (`overlap_validation_annotation
 pairs by whether they were also matched before (`overlap_node_pairs_before_lowercasing.csv`), so that the earlier
 annotations of retained pairs can be reused.
 
+The topic model (BERTopic with HDBSCAN, `text.bertopic_min_topic_size`; optional `text.hdbscan_min_samples` and
+`text.topic_reduce_outliers`, both unset in the reported model) leaves 42-53% of the documents as outliers.
+`tools/topic_outlier_sensitivity.py` assigns every outlier to the topic with the most similar centroid and writes the
+comparison with the main model to `outputs_v3/tables/topic_outlier_sensitivity.csv`. Event topics are identified by
+keywords; topics whose top terms contain one of `text.event_exclude_terms` are excluded. UMAP can vary slightly between
+runs even with a fixed seed, so a refit may differ marginally from the reported assignments
+(`outputs_v3/tables/topic_document_assignments.csv`).
+
 ## Stages and modules
 
 | Stage | Module | Content |

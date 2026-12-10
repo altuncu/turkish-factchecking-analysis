@@ -136,7 +136,8 @@
         ]
       }
     ],
-    "event_exclude_topics": [66],
+    "event_exclude_topics": [],
+    "event_exclude_terms": ["contributed report"],
     "event_window_before": 6,
     "event_window_after": 12,
     "ner_models": {

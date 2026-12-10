@@ -57,7 +57,9 @@ def _make_model(seed: int, cfg: dict):
     vectorizer = CountVectorizer(lowercase=False, stop_words=stop, min_df=10, max_df=0.5, ngram_range=(1, 2))
     return BERTopic(
         umap_model=UMAP(n_neighbors=15, n_components=5, min_dist=0.0, metric="cosine", random_state=seed),
+        # min_samples defaults to min_cluster_size in HDBSCAN; lower values leave fewer documents as outliers
         hdbscan_model=HDBSCAN(min_cluster_size=int(cfg["bertopic_min_topic_size"]), metric="euclidean",
+                              min_samples=cfg.get("hdbscan_min_samples"),
                               cluster_selection_method="eom", prediction_data=True),
         vectorizer_model=vectorizer,
         language="multilingual",  # the "english" default strips all non-ASCII characters
@@ -104,6 +106,10 @@ def run_topic_analysis(docs: pd.DataFrame, emb: np.ndarray, settings: dict) -> t
         idx = rest_idx[s:s + 20000]
         t_rest, _ = model.transform([texts[i] for i in idx], embeddings=emb[idx])
         topics[idx] = t_rest
+    if cfg.get("topic_reduce_outliers"):
+        # Robustness variant: assign outlier documents to the most similar topic (BERTopic reduce_outliers).
+        topics = np.asarray(model.reduce_outliers(texts, topics.tolist(), strategy=cfg["topic_reduce_outliers"],
+                                                  embeddings=emb), dtype=int)
     x["topic"] = topics
     x["topic_fitted"] = fit
 
@@ -235,7 +241,11 @@ def _drift(xt: pd.DataFrame, all_topics: list[int], terms: pd.DataFrame, setting
 def event_windows(monthly: pd.DataFrame, terms: pd.DataFrame, cfg: dict) -> dict[str, pd.DataFrame]:
     """Monthly share of the event-related topic(s) around each event month."""
     # Topics whose top terms match event keywords only incidentally (e.g. contributor boilerplate) are excluded.
+    # They are identified by terms (stable across refits) and, optionally, by topic number.
     exclude = set(int(t) for t in cfg.get("event_exclude_topics", []))
+    ex_terms = [w.lower() for w in cfg.get("event_exclude_terms", [])]
+    exclude |= set(int(t) for t, s in zip(terms["topic"], terms["top_terms"])
+                   if any(w in [x.strip() for x in s.split(",")] for w in ex_terms))
     ev_rows, ev_summary = [], []
     for ev in cfg["events"]:
         kws = [k.lower() for k in ev["keywords"]]

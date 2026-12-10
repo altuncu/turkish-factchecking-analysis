@@ -1,73 +1,67 @@
 topic,size,share_en_docs,top_terms,cross_lingual
-0,18014,0.9977239924503164,"bjp, modi, gandhi, delhi, pradesh, singh, hindu, temple, muslim, hindi",False
-1,8647,0.891407424540303,"aşı, vaccine, vaccines, covıd, aşısı, covıd 19, pfizer, vaccination, virus, aşının",True
-2,2865,0.6778359511343804,"hamas, gazze, filistin, netanyahu, israel, ekim 2023, aviv, tel aviv, tel, filistinli",True
-3,1779,0.6453063518830804,"deprem, depremin, kahramanmaraş, şubat 2023, earthquake, hatay, depremi, depremlerin, tsunami, depremden",True
-4,2807,0.8482365514784468,"ukrayna, putin, ukraine, rus, ukrainian, rusya ukrayna, vladimir, vladimir putin, şubat 2022, ukraynalı",True
-5,1212,0.5297029702970297,"suriye, suriyeli, taliban, esad, suriyeliler, afganistan, suriyelilere, göç, halep, şam",True
-6,753,0.31341301460823373,"yücel, hikmet, seni, yazısıyla, sözün, cemal, aşk, tarihli yazısıyla, şair, sana",True
-7,4025,0.9818633540372671,"white house, clinton, rally, fbi, cohen, president trump, trump campaign, pelosi, bush, republican",False
-8,1165,0.7055793991416309,"nasa, güneş, uzay, mars, ufo, moon, iniş, neil, düz, tutulması",True
-9,552,0.27355072463768115,"tl, döviz, altın, enflasyon, bankası, merkez bankası, borç, kredi, ımf, faiz",True
-10,2756,0.9941944847605225,"kenya, zimbabwe, south africa, south african, uganda, mining, zimbabwean, census, factcheckzw, deputy",False
-11,1552,0.9967783505154639,"ireland, northern ireland, scotland, eu, scottish, irish, per cent, cent, labour, nhs",False
-12,373,0.21983914209115282,"kılıçdaroğlu, chp, ince, cumhurbaşkanı erdoğan, muharrem ince, tayyip erdoğan, muharrem, recep tayyip, recep, kemal kılıçdaroğlu",True
-13,741,0.6869095816464238,"idam, şapka, cenaze, istiklal, mahkemesi, intihar, 1925, kanunu, şehit, konya",True
-14,1908,0.9622641509433962,"cancer, kanser, cure, diet, blood, sugar, weight, kanseri, drinking, cells",False
-15,569,0.5905096660808435,"ronaldo, galatasaray, fenerbahçe, ligi, cristiano, cristiano ronaldo, futbol, kupası, futbolcu, kupa",True
-16,2120,0.9943396226415094,"nigeria, nigerian, dubawa, nigerians, haram, protest, investment, world bank, lt, currency",False
-17,670,0.746268656716418,"oy, sandık, seçmen, geçersiz, seçim kurulu, ak parti, chp, ilçe, oyların, elections",True
-18,351,0.4415954415954416,"aracın, cgı, kaza, kenarında, sonu videoyu, sonu tersine, paylaşıldı modal, yapay zeka, bilgisayar, sürücünün",True
-19,1775,0.9994366197183099,"duterte, marcos, vera files, vera, files, philippines, philippine, marcos jr, fb, rodrigo",False
-20,817,0.7870257037943696,"uçağın, uçak, uçağı, uçuş, uçağının, plane, iniş, havacılık, yolcu, uçaklar",True
-21,1826,0.9627601314348302,"başkanı joe, president joe, beyaz saray, white house, saray, hunter, jill, apr, tax, delaware",False
-22,416,0.6009615384615384,"alkol, cinsel, sayılı, genelge, cinayet, ceza, kadına, kanun, denetim, tecavüz",True
-23,680,0.7588235294117647,"orman, yangın, yangının, yangını, yangınları, hawaii, yangınlar, orman yangınları, yangına, fires",True
-24,240,0.2833333333333333,"gülen, imamoğlu, fethullah, fethullah gülen, ekrem imamoğlu, ekrem, kılıçdaroğlu, chp, kemal kılıçdaroğlu, soylu",True
-25,587,0.7751277683134583,"öğretim, ders, öğrenci, meb, sınav, milli eğitim, matematik, öğrencilerin, öğretmen, schools",True
-26,511,0.7573385518590998,"düğün, çiftin, gelin, wedding, organ, campus, boyun, bebek, ölen, paylaştığı gönderi",True
-27,552,0.8170289855072463,"dev, yılan, kuşu, bird, birds, kuş, türü, yapay zeka, snake, kuşların",True
-28,1478,1.0,"insurance, medicare, health care, medicaid, tax, health insurance, affordable, social security, budget, trillion",False
-29,337,0.6379821958456974,"robot, yapay zeka, dynamics, boston, zekâ aracıyla, aracıyla, oyuncak, aı, saç, cgı",True
-30,544,0.8272058823529411,"domuz, eti, gıda, meat, helal, yaban, tarım, süt, hayvan, chicken",True
-31,1289,1.0,"wisconsin, walker, milwaukee, burke, madison, tax, jobs, budget, voters, republican",False
-32,156,0.16666666666666666,"yapay zeka, 2025 tarihinde, paylaşımda videonun, platformunda, mart 2025, chp, ıce, edward, görüntülenme almış, almış yanlış",True
-33,310,0.6225806451612903,"heykel, heykelin, heykeli, statue, heykelinin, heykeller, belediyesi, fahrettin koca, koca, heykelini",True
-34,523,0.869980879541109,"simpsons, disney, simpson, homer, bölümde, dizinin, dizisinin, simpsons dizisinin, lisa, tahmin ettiği",True
-35,355,0.7718309859154929,"hastanesi, hekim, ücret, gizlilik, programme, hastane, mesajlaşma, iphone, sgk, hasta",True
-36,486,0.8477366255144033,"köpek, dog, dogs, hayvan, köpeğin, köpeği, sigorta, hayvanların, animal, hayvanları",True
-37,833,0.9699879951980792,"warming, climate change, co2, temperature, global warming, ice, scientists, emissions, heat, temperatures",False
-38,106,0.018867924528301886,"mustafa kemal, kemal atatürk, bey, elini, paşa, selanik, kralı, inönü, rıza, 1936",False
-39,221,0.6108597285067874,"cami, camii, kâbe, hz, caminin, camisi, hz muhammed, camide, muhammed, müslüman",True
-40,299,0.9966555183946488,"full text, unity, speaker, dubawa, fm, elections, legislature, rice, president george, costa",False
-41,970,1.0,"gun, guns, shooting, firearms, firearm, shootings, homicide, weapons, chicago, shooter",False
-42,568,0.9524647887323944,"musk, elon, elon musk, tesla, threads, satire, spacex, rogan, suspended, joe rogan",False
-43,440,0.9386363636363636,"hong, hong kong, kong, myanmar, annie lab, annie, xi, beijing, çince, weibo",False
-44,390,0.8615384615384616,"balığı, köpek, balık, fish, türü, yunus, karaya, wild, ocean, şeffaf",True
-45,638,1.0,"voted, vote, republican, tax, votes, murphy, democrats, bills, republicans, taxes",False
-46,157,0.4840764331210191,"gazze, israil gazze, hamas, görüntülerle ilgili, tespit edilmiştir, israil başbakanı, doğru iddiaya, unu, yaralı, elektrik",True
-47,126,0.3333333333333333,"hastanesi, hamas, şifa, gazze, hastane, jazeera, al jazeera, roket, resmi hesabı, hastaneye",True
-48,519,0.930635838150289,"masks, maske, mask, wear, face masks, cloth, wearing masks, face mask, cdc, oxygen",False
-49,241,0.7302904564315352,"epstein, jeffrey epstein, jeffrey, maxwell, abd adalet, stephen, adalet bakanlığı, cinsel, reşit, adası",True
-50,288,0.8229166666666666,"papa, francis, pope, vatikan, tanrı, catholic, midjourney, papaz, church, katolik",True
-51,439,0.9476082004555809,"prices, elektrik, gasoline, dağıtım, fuel, enerji, petrol, satış, nuclear, electricity",False
-52,584,0.9897260273972602,"harris, kamala, kamala harris, vance, president kamala, brown, nominee, presidential nominee, lead stories, tax credit",False
-53,180,0.6944444444444444,"otomobil, aracın, araba, elektrikli, erbakan, motor, üretim, marka, devrim, nova",True
-54,212,1.0,"indigenous, rmit, referendum, per cent, parliament, cent, australians, labor, abc news, torres",False
-55,739,1.0,"river, rains, floods, pradesh, tunnel, bridge, hyderabad, delhi, rainfall, flooded",False
-56,98,0.2857142857142857,"gazze, hastaneyi, vuran, bm, insani, füze, tespit edilmiştir, israil gazze, konu görüntülerin, görüntülerle ilgili",True
-57,61,0.0,"mustafa kemal, ege, kemal atatürk, fransızca, 1934, denizi, 1938, sözün, lloyd, öz",False
-58,84,0.2857142857142857,"twitter hesabının, aziz, taklit, gençlik, adına açılan, ıd, hesaptan, malta, taklit eden, uğur",True
-59,87,0.3333333333333333,"otobüs, metro, otobüsün, kanalizasyon, baz, yağmur, ibb, 5g, büyükşehir, belediyesi",True
-60,485,0.9958762886597938,"growth, usd, gel, gdp, export, economic growth, georgian, whilst, growth rate, graph",False
-61,242,0.859504132231405,"louisiana, 17 yaşındaki, kulübü, cezayir, protestolar, riots, öfkeli, protestolardan, coastal, river",True
-62,341,0.9090909090909091,"kraliçe, starmer, queen, kraliyet, prens, keir, keir starmer, kral, buckingham, murphy",False
-63,313,0.9840255591054313,"philippine, philippines, navy, coast, coast guard, south china, vessel, guard, vessels, ship",False
-64,224,0.84375,"emekli, emeklilik, pension, tl, asgari, prim, milletvekilliği, memur, milletvekillerinin, kanun",True
-65,600,0.9983333333333333,"immigration, immigrants, mexico, undocumented, illegally, enforcement, border wall, deportation, migrants, border patrol",False
-66,125,1.0,"contributed report, writer, contributed, vaccine, vaccines, ukraine, wrote email, real news, legit, monday",False
-67,142,0.7464788732394366,"bridge, köprüsü, köprü, köprünün, geçiş, otoyol, karayolları, sultan, zam, şehitler",True
-68,53,0.018867924528301886,"ayasofya, sultan, efendi, ömer, oğlum, kuran, hz, yavuz, selim, kur",False
-69,141,0.7092198581560284,"havalimanı, yolcu, airport, garantisi, rize, altyapı, airports, yap, büyüğü, ulaştırma",True
-70,88,0.4431818181818182,"hamas, yakaladı, gazze, askerleri, şahıs, gözaltına, ordusu, öldürüyor, yakalanan, işgalci",True
-71,172,0.7674418604651163,"katar, dünya kupası, kupası, qatar, 2022 dünya, fifa, world cup, cup, suudi, hediye",True
+0,18086,0.9978436359615172,"bjp, modi, delhi, pradesh, singh, hindu, khan, temple, pm, hindi",False
+1,8484,0.8916784535596417,"aşı, vaccine, vaccines, covıd, covıd 19, aşısı, pfizer, vaccination, aşının, sars",True
+2,2945,0.6723259762308998,"hamas, gazze, filistin, netanyahu, israel, ekim 2023, aviv, tel aviv, tel, lübnan",True
+3,1811,0.500276090557703,"oy, chp, kılıçdaroğlu, ak parti, cumhurbaşkanı erdoğan, tayyip erdoğan, sandık, seçmen, kemal kılıçdaroğlu, adayı",True
+4,2190,0.7004566210045662,"deprem, depremin, kahramanmaraş, şubat 2023, earthquake, hatay, depremi, depremlerin, depremden, tsunami",True
+5,1510,0.5668874172185431,"suriye, suriyeli, taliban, esad, suriyeliler, afganistan, göç, halep, mülteci, şam",True
+6,2824,0.8477337110481586,"ukrayna, putin, ukraine, rus, ukrainian, vladimir, rusya ukrayna, vladimir putin, şubat 2022, ukraynalı",True
+7,748,0.3114973262032086,"yücel, hikmet, seni, sözün, yazısıyla, cemal, aşk, tarihli yazısıyla, sana, şair",True
+8,1070,0.6158878504672897,"tl, altın, merkez, bankası, döviz, enflasyon, merkez bankası, kredi, borç, ımf",True
+9,3843,0.9823054905022118,"clinton, white house, rally, fbi, cohen, trump campaign, president trump, michelle, michelle obama, bush",False
+10,1187,0.7127211457455771,"nasa, güneş, uzay, mars, ufo, apollo, antarktika, moon, uzaylı, gezegen",True
+11,1369,0.7991234477720964,"havalimanı, uçak, uçağın, uçağı, yolcu, uçuş, airport, uçağının, plane, iniş",True
+12,1761,0.9965928449744463,"ireland, northern ireland, scotland, eu, per cent, cent, scottish, irish, emissions, labour",False
+13,918,0.7276688453159041,"idam, cenaze, şehit, intihar, şapka, istiklal, hayatını kaybeden, mahkemesi, pkk, eren",True
+14,682,0.6598240469208211,"ceza, yargıtay, kimlik, sayılı, kanunu, cezası, yetki, card, kurban, meşru",True
+15,594,0.5841750841750841,"ronaldo, fenerbahçe, galatasaray, ligi, uefa, futbol, kupası, futbolcu, kupa, maç",True
+16,347,0.2737752161383285,"kılıçdaroğlu, imamoğlu, gülen, kemal kılıçdaroğlu, ekrem imamoğlu, ekrem, chp, tayyip erdoğan, ak parti, adayı",True
+17,2255,0.9951219512195122,"nigeria, nigerian, dubawa, haram, currency, investment, world bank, federal government, central bank, birth",False
+18,1731,0.974581166955517,"cancer, cure, kanser, diet, weight, sugar, drinking, cells, eating, therapy",False
+19,360,0.42777777777777776,"aracın, trt, cgı, kaza, kenarında, sonu tersine, sonu videoyu, paylaşıldı modal, sonu videodan, gösteren gerçek",True
+20,1794,0.9994425863991081,"duterte, marcos, vera files, vera, files, philippines, philippine, marcos jr, jr, rodrigo",False
+21,696,0.7514367816091954,"orman, yangın, yangının, yangını, yangınları, yangından, hawaii, yangınlar, orman yangınları, yangına",True
+22,1793,0.9615170105967652,"başkanı joe, beyaz saray, white house, saray, hunter, jill, apr, tax, delaware, fbi",False
+23,1377,1.0,"tax, debt, budget, taxes, trillion, cuts, democrats, republicans, bush, jobs",False
+24,561,0.7540106951871658,"çiftin, düğün, gelin, wedding, organ, estetik, campus, boyun, reklamı, ölen",True
+25,656,0.8094512195121951,"ders, öğretmen, öğretim, meb, öğrenci, sınav, schools, matematik, milli eğitim, öğrencilerin",True
+26,1336,1.0,"wisconsin, walker, milwaukee, burke, madison, tax, budget, jobs, voters, legislature",False
+27,163,0.1901840490797546,"2025 tarihinde, paylaşımda videonun, mart 2025, ıce, chp, görüntülenme almış, zeka araçları, almış yanlış, konuda içeriği, faydalı bulabilirsin",True
+28,1289,0.9976726144297905,"kenya, kenyan, front page, uganda, elections, debt, august 2022, citizen, cabinet, nigeria",False
+29,324,0.6635802469135802,"robot, dynamics, boston, zekâ aracıyla, aracıyla, aı, cgı, bilim kurgu, oscar, saç",True
+30,463,0.8120950323974082,"kuşu, yılan, dev, bird, kuş, birds, snake, türü, kuşların, arı",True
+31,293,0.6348122866894198,"heykel, heykelin, heykeli, statue, heykelinin, fahrettin koca, koca, fahrettin, heykelini, müzesi",True
+32,877,0.9646522234891676,"warming, climate change, co2, temperature, global warming, ice, iklim, scientists, emissions, temperatures",False
+33,513,0.8518518518518519,"köpek, dog, dogs, hayvan, sokak, köpeğin, hayvanların, köpeği, sigorta, hayvanları",True
+34,471,0.9171974522292994,"köprüsü, bridge, philippine, köprü, philippines, geçiş, köprünün, coast, navy, coast guard",False
+35,1228,1.0,"insurance, medicare, health care, medicaid, health insurance, affordable, costs, tax, seniors, beneficiaries",False
+36,108,0.037037037037037035,"mustafa kemal, kemal atatürk, bey, bozkurt, elini, selanik, paşa, kralı, 1936, inönü",False
+37,543,0.990791896869245,"zimbabwe, south african, mining, hiv, zimbabwean, census, statistics, sa, factcheckzw, penalty",False
+38,215,0.6046511627906976,"cami, camii, hz, caminin, camisi, hz muhammed, muhammed, tokyo, camiye, kur",True
+39,280,0.9964285714285714,"full text, unity, speaker, dubawa, elections, fm, legislature, rice, president george, cdc",False
+40,492,0.9349593495934959,"prices, elektrik, fuel, dağıtım, gasoline, enerji, petrol, electricity, satış, nuclear",False
+41,882,1.0,"gun, guns, firearms, shooting, firearm, homicide, shootings, weapons, chicago, weapon",False
+42,381,0.8608923884514436,"domuz, eti, meat, helal, gıda, tarım, chicken, pig, hayvan, yaban",True
+43,569,0.9507908611599297,"musk, elon, elon musk, tesla, threads, spacex, rogan, suspended, joe rogan, disney",False
+44,448,0.9375,"hong, hong kong, kong, myanmar, annie lab, annie, xi, beijing, çince, weibo",False
+45,108,0.3333333333333333,"demirtaş, isveç, kaya, gözaltına, capitol, selahattin, ceza, yıldırım, hdp, sınır dışı",True
+46,244,0.7295081967213115,"epstein, jeffrey epstein, jeffrey, maxwell, abd adalet, adalet bakanlığı, cinsel, reşit, adası, milyarder",True
+47,182,1.0,"contributed report, contributed, vaccine, vaccines, vaccinated, 19 vaccines, real news, ukraine, wrote email, legit",False
+48,383,0.8798955613577023,"köpek, balık, fish, türü, yunus, wild, karaya, şeffaf, ocean, intihar",True
+49,223,0.7309417040358744,"otomobil, elektrikli, aracın, hidrojen, araba, marka, erbakan, motor, araçların, electric",True
+50,285,0.8245614035087719,"papa, francis, pope, vatikan, vatican, tanrı, catholic, midjourney, church, papaz",True
+51,589,0.9915110356536503,"harris, kamala, kamala harris, vance, president kamala, brown, nominee, presidential nominee, lead stories, democratic presidential",False
+52,527,0.9392789373814042,"masks, maske, mask, wear, face masks, cloth, cdc, surgical, face mask, oxygen",False
+53,757,1.0,"river, rains, floods, pradesh, hyderabad, bridge, flooded, visuals, rainfall, traffic",False
+54,77,0.1038961038961039,"nükleer, arap, seyahat, nato, afet, savunma, azerbaycan, silah, orta doğu, savaşa",True
+55,132,0.5075757575757576,"gazze, vuran, füze, kaybını, yapının, görüntülerle ilgili, patlama, ırak, konu görüntülerin, beri dolaşımda",True
+56,65,0.0,"mustafa kemal, ege, kemal atatürk, fransızca, 1938, 1934, castro, denizi, gram, öz",False
+57,355,0.9070422535211268,"kraliçe, starmer, queen, keir, kraliyet, prens, keir starmer, kral, queen elizabeth, kate",False
+58,92,0.32608695652173914,"metro, otobüs, otobüsün, büyükşehir, ibb, yolcu, boğazı, çamur, büyükşehir belediyesi, bus",True
+59,82,0.25609756097560976,"aziz, twitter hesabının, taklit, hesaptan, gençlik, adına açılan, taklit eden, hesapların, uğur, resmi hesabı",True
+60,146,0.6438356164383562,"simpsons, simpson, homer, dizinin, dizisinin, simpsons dizisinin, tahmin ettiği, lisa, sedat, bildiği",True
+61,91,0.3956043956043956,"gazze, insani, filistin, bm, hamas, şeridi, yardımlar, toprak, insani yardım, kapattı",True
+62,116,0.5948275862068966,"hekim, programme, hastanesi, sgk, ücret, hastane, diyanet, doktor, sağlık bakanlığı, doktorların",True
+63,603,0.9983416252072969,"immigration, immigrants, undocumented, illegally, border wall, deportation, migrants, immigrant, migration, border patrol",False
+64,226,0.8584070796460177,"17 yaşındaki, kulübü, cezayir, protestolar, riots, öfkeli, protestolardan, borç, belgium, emeklilik",True
+65,89,0.42696629213483145,"hamas, israilli, esir, kadını, görüntülerle ilgili, güçleri, gazze, doğru iddiaya, kadına, çocuğunun",True

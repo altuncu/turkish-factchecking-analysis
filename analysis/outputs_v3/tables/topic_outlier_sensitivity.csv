@@ -1,0 +1,59 @@
+variant,measure,item,value,ci_low,ci_high,pre_mean_share,peak_offset_months
+main,outlier_share,EN-IFCN,0.42316069597348993,,,,
+main,outlier_share,TR-IFCN,0.4447646493756004,,,,
+main,outlier_share,TR-State,0.5315315315315315,,,,
+main,outlier_share,TR-nonIFCN,0.49663928304705,,,,
+main,jsd,EN-IFCN / TR-IFCN,0.38348740699367734,0.37606262385956063,0.3945125599874697,,
+main,jsd,EN-IFCN / TR-State,0.647126502522628,0.6375888355151279,0.6683033925578278,,
+main,jsd,EN-IFCN / TR-nonIFCN,0.4780198813883827,0.4695644642036477,0.4953674990442354,,
+main,jsd,TR-IFCN / TR-State,0.34752286810324895,0.3363243617936519,0.37587312374013,,
+main,jsd,TR-IFCN / TR-nonIFCN,0.15110296981089655,0.14368397559475127,0.16903595692498555,,
+main,jsd,TR-State / TR-nonIFCN,0.35160009169866624,0.3385563530127115,0.38221695050103816,,
+main,topic_entropy_norm,EN-IFCN,0.7579191872466303,,,,
+main,topic_entropy_norm,TR-IFCN,0.7942453054130041,,,,
+main,topic_entropy_norm,TR-State,0.6325544732756248,,,,
+main,topic_entropy_norm,TR-nonIFCN,0.7594751590125298,,,,
+main,event_peak_share,COVID-19 pandemic / EN-IFCN,0.6500566251415628,,,0.08535531736042845,0.0
+main,event_peak_share,COVID-19 pandemic / TR-IFCN,0.6612903225806451,,,0.16582491582491582,9.0
+main,event_peak_share,COVID-19 pandemic / TR-nonIFCN,0.6363636363636364,,,0.06144781144781145,0.0
+main,event_peak_share,Russian invasion of Ukraine / EN-IFCN,0.429701230228471,,,0.009666575947800697,1.0
+main,event_peak_share,Russian invasion of Ukraine / TR-IFCN,0.7171717171717171,,,0.0024875621890547263,1.0
+main,event_peak_share,Russian invasion of Ukraine / TR-nonIFCN,0.35714285714285715,,,0.0040650406504065045,1.0
+main,event_peak_share,Kahramanmaraş earthquakes / EN-IFCN,0.16379310344827586,,,0.023153893399485814,0.0
+main,event_peak_share,Kahramanmaraş earthquakes / TR-IFCN,0.6715686274509803,,,0.03214727112153399,0.0
+main,event_peak_share,Kahramanmaraş earthquakes / TR-nonIFCN,0.6222222222222222,,,0.03167892156862745,0.0
+main,event_peak_share,Türkiye general elections / EN-IFCN,0.02759526938239159,,,0.01743476518065672,1.0
+main,event_peak_share,Türkiye general elections / TR-IFCN,0.5785714285714286,,,0.14817678535140882,0.0
+main,event_peak_share,Türkiye general elections / TR-nonIFCN,0.5517241379310345,,,0.18704212499079773,0.0
+main,event_peak_share,Israel-Gaza war / EN-IFCN,0.3712632594021215,,,0.0071335115408023364,0.0
+main,event_peak_share,Israel-Gaza war / TR-IFCN,0.824,,,0.027370777370777376,0.0
+main,event_peak_share,Israel-Gaza war / TR-nonIFCN,0.4722222222222222,,,0.03248970752718879,0.0
+outliers_reassigned,outlier_share,EN-IFCN,0.0,,,,
+outliers_reassigned,outlier_share,TR-IFCN,0.0,,,,
+outliers_reassigned,outlier_share,TR-State,0.0,,,,
+outliers_reassigned,outlier_share,TR-nonIFCN,0.0,,,,
+outliers_reassigned,jsd,EN-IFCN / TR-IFCN,0.3389407714976821,0.33407207581229814,0.3457301554592552,,
+outliers_reassigned,jsd,EN-IFCN / TR-State,0.5780812969073701,0.5698586600470308,0.594180761245304,,
+outliers_reassigned,jsd,EN-IFCN / TR-nonIFCN,0.3968696280234615,0.3913965552332865,0.4103592125539391,,
+outliers_reassigned,jsd,TR-IFCN / TR-State,0.3696294510273791,0.361887167703086,0.3893890405506989,,
+outliers_reassigned,jsd,TR-IFCN / TR-nonIFCN,0.1368193708091067,0.13243814339047372,0.1487089359666792,,
+outliers_reassigned,jsd,TR-State / TR-nonIFCN,0.34551073744077393,0.33800283555134625,0.3666247209369685,,
+outliers_reassigned,topic_entropy_norm,EN-IFCN,0.8654963796516445,,,,
+outliers_reassigned,topic_entropy_norm,TR-IFCN,0.8504033088756472,,,,
+outliers_reassigned,topic_entropy_norm,TR-State,0.6959636201398544,,,,
+outliers_reassigned,topic_entropy_norm,TR-nonIFCN,0.8274386908783011,,,,
+outliers_reassigned,event_peak_share,COVID-19 pandemic / EN-IFCN,0.516680227827502,,,0.056640146232783566,0.0
+outliers_reassigned,event_peak_share,COVID-19 pandemic / TR-IFCN,0.525,,,0.11484655017921147,0.0
+outliers_reassigned,event_peak_share,COVID-19 pandemic / TR-nonIFCN,0.4782608695652174,,,0.029564776043649283,0.0
+outliers_reassigned,event_peak_share,Russian invasion of Ukraine / EN-IFCN,0.3510711817553559,,,0.010683142652927418,1.0
+outliers_reassigned,event_peak_share,Russian invasion of Ukraine / TR-IFCN,0.5454545454545454,,,0.0068989908275622555,1.0
+outliers_reassigned,event_peak_share,Russian invasion of Ukraine / TR-nonIFCN,0.2916666666666667,,,0.006204462659380692,1.0
+outliers_reassigned,event_peak_share,Kahramanmaraş earthquakes / EN-IFCN,0.12207987942727958,,,0.018994830302032174,0.0
+outliers_reassigned,event_peak_share,Kahramanmaraş earthquakes / TR-IFCN,0.5625,,,0.03440296649929497,0.0
+outliers_reassigned,event_peak_share,Kahramanmaraş earthquakes / TR-nonIFCN,0.48333333333333334,,,0.035269250522813204,0.0
+outliers_reassigned,event_peak_share,Türkiye general elections / EN-IFCN,0.03179650238473768,,,0.022842226175662134,1.0
+outliers_reassigned,event_peak_share,Türkiye general elections / TR-IFCN,0.39669421487603307,,,0.10708103514264772,0.0
+outliers_reassigned,event_peak_share,Türkiye general elections / TR-nonIFCN,0.3181818181818182,,,0.1280815193507546,0.0
+outliers_reassigned,event_peak_share,Israel-Gaza war / EN-IFCN,0.357849196538937,,,0.007528730934658292,0.0
+outliers_reassigned,event_peak_share,Israel-Gaza war / TR-IFCN,0.7267080745341615,,,0.018185490153690895,0.0
+outliers_reassigned,event_peak_share,Israel-Gaza war / TR-nonIFCN,0.38461538461538464,,,0.027907576367158054,0.0
