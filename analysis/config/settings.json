@@ -52,6 +52,7 @@
     "exact_min_len": 20,
     "embedding_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "embedding_batch_size": 256,
+    "lowercase_claims": true,
     "primary_threshold": 0.86,
     "sensitivity_thresholds": [
       0.8,

@@ -15,8 +15,22 @@ REJECTED = {"false", "misleading"}
 NOT_REJECTED = {"true", "mixed"}
 
 
+def claim_texts_for_matching(df: pd.DataFrame, lowercase: bool) -> list[str]:
+    """Claim texts as encoded for semantic matching.
+
+    The embedding model is case-sensitive and the sources differ in capitalisation (e.g. Malumatfuruş and the DMM
+    headings use title case), so claims are lower-cased before encoding: with Turkish rules (I -> ı, İ -> i) for
+    FACTurk and DMM claims and standard rules for the English FACTors claims.
+    """
+    texts = df["claim"].fillna("").astype(str)
+    if not lowercase:
+        return texts.tolist()
+    turkish = df["source_dataset"].isin(["FACTurk", "DMM"]).to_numpy()
+    return [t.replace("I", "ı").replace("İ", "i").lower() if tr else t.lower() for t, tr in zip(texts, turkish)]
+
+
 def embed_claims(df: pd.DataFrame, cfg: dict, cache_dir: Path) -> np.ndarray:
-    return embed_texts(df["claim"].fillna("").astype(str).tolist(), cfg["embedding_model"],
+    return embed_texts(claim_texts_for_matching(df, bool(cfg.get("lowercase_claims", False))), cfg["embedding_model"],
                        int(cfg["embedding_batch_size"]), cache_dir, prefix="claim_embeddings")
 
 

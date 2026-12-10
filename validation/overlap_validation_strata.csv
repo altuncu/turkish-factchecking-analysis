@@ -1,0 +1,16 @@
+combo,stratum,n_pairs,n_annotated_before,n_topup
+EN-IFCN / TR-IFCN,new,132,0,9
+EN-IFCN / TR-IFCN,retained,254,11,5
+EN-IFCN / TR-State,new,4,0,4
+EN-IFCN / TR-nonIFCN,new,69,0,16
+EN-IFCN / TR-nonIFCN,retained,39,6,3
+TR-IFCN / TR-IFCN,new,220,0,5
+TR-IFCN / TR-IFCN,retained,838,20,0
+TR-IFCN / TR-State,new,38,0,17
+TR-IFCN / TR-State,retained,18,10,0
+TR-IFCN / TR-nonIFCN,new,416,0,12
+TR-IFCN / TR-nonIFCN,retained,420,16,0
+TR-State / TR-nonIFCN,new,17,0,17
+TR-State / TR-nonIFCN,retained,7,3,4
+TR-nonIFCN / TR-nonIFCN,new,13,0,13
+TR-nonIFCN / TR-nonIFCN,retained,4,4,0

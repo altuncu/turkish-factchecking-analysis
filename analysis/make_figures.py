@@ -454,14 +454,18 @@ def fig_semantic():
 # ---------------------------------------------------------------------------------------------- panels
 # Each panel draws onto a given axes, so that the composite figures of the paper and the single figures of the
 # supplement share the same drawing code.
-def panel_group_production(ax):
+def panel_group_production(ax, per_org: bool = False):
+    """Yearly reports per group; with per_org, divided by the number of organisations active in that year."""
     y = read("production_yearly")
+    if per_org:
+        y = y.merge(read("production_active_orgs"), on=["group", "year"])
+        y["n_reports"] = y["n_reports"] / y["n_active_orgs"]
     last = SET["production"]["last_complete_year"]  # partial final years are omitted
     for g in ["TR-IFCN", "TR-nonIFCN", "EN-FCN"]:
         s = y[(y.group == g) & (y.year >= 2009) & (y.year <= last[g])]
         group_line(ax, s.year, s.n_reports, g)
     ax.set_yscale("log")
-    ax.set_ylabel("Reports (log scale)")
+    ax.set_ylabel("Reports per active organisation (log scale)" if per_org else "Reports (log scale)")
     ax.set_xlabel("Year")
     ax.legend(loc="lower right")
 
@@ -478,19 +482,6 @@ def panel_first_verifier(ax):
     ax.set_yticklabels([short_org(x) for x in n.node])
     ax.set_xlabel("Shared claims verified first (%)")
     ax.set_xlim(0, 100)
-
-
-def panel_follow_lag(ax):
-    rec = read("response_cluster_records")
-    f = rec[(~rec.is_first) & rec.episode]
-    for g in ["TR-IFCN", "TR-nonIFCN", "EN-FCN"]:
-        v = np.sort(f[f.group == g].lag_days.to_numpy())
-        if len(v):
-            ax.step(v, np.arange(1, len(v) + 1) / len(v) * 100, where="post", color=COLOR[g], linestyle=LS[g],
-                    label=f"{g} (n={len(v)})")
-    ax.set_xlabel("Days after first verification")
-    ax.set_ylabel("Cumulative share of follow-ups (%)")
-    ax.legend(loc="lower right")
 
 
 def topic_labels() -> dict[int, str]:
@@ -661,13 +652,11 @@ def panel_knn(ax, fig):
 
 # ---------------------------------------------------------------------------------------------- paper figures
 def fig_production_response():
-    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.6), gridspec_kw={"width_ratios": [1, 1.15, 1]})
-    panel_group_production(axes[0])
-    axes[0].set_title("(a) Reports per year by group")
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.6), gridspec_kw={"width_ratios": [1, 1.1]})
+    panel_group_production(axes[0], per_org=True)
+    axes[0].set_title("(a) Reports per organisation and year")
     panel_first_verifier(axes[1])
     axes[1].set_title("(b) First verifier (30-day episodes)")
-    panel_follow_lag(axes[2])
-    axes[2].set_title("(c) Lag of follow-up verifications")
     fig.tight_layout()
     save(fig, "fig_production_response")
 

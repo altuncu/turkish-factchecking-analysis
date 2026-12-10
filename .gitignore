@@ -43,3 +43,7 @@ elk-creative.eps
 elk-creative-eps-converted-to.pdf
 make_preprint.py
 preprint/
+/paper.pdf
+/supplement.pdf
+/titlepage.pdf
+*.synctex(busy)

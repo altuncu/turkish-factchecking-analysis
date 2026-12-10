@@ -44,6 +44,14 @@ After changing the verdict normalisation, delete the `metadata`, `entities`, and
 `tools/refresh_overlap_verdicts.py`, and re-run the pipeline: the tool re-attaches the verdicts to the cached claim
 pairs, which keeps them identical to the manually validated pairs (a fresh pair search can swap a few near-tied pairs).
 
+Claims are lower-cased before encoding (`overlap.lowercase_claims`; Turkish rules for FACTurk and DMM claims), since
+the encoder is case-sensitive and some sources write claims in title case. The precision of the claim matches is
+computed from the manual annotations in `../validation/` with `tools/validation_precision.py`, which writes the
+precision per combination of groups and by similarity band. `tools/validation_topup.py` drew the additional sample
+annotated after the switch to lower-cased claims (`overlap_validation_annotation_topup.csv`): it stratifies the current
+pairs by whether they were also matched before (`overlap_node_pairs_before_lowercasing.csv`), so that the earlier
+annotations of retained pairs can be reused.
+
 ## Stages and modules
 
 | Stage | Module | Content |
