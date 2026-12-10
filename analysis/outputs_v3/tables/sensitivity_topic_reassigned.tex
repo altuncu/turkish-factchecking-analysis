@@ -1,0 +1,54 @@
+\begin{tabular}{llllrrrrrl}
+\toprule
+outcome & description & spec & group & coef & ci\_low & ci\_high & p\_value & n & variant \\
+\midrule
+false\_verdict & P(verdict = false), percentage points & M1 + topic & TR-nonIFCN & 48.496402 & 47.407929 & 49.584875 & 0.000000 & 134489 & main \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & TR-State & 51.298407 & 50.263818 & 52.332996 & 0.000000 & 134489 & main \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & EN-IFCN & 16.854731 & 15.814724 & 17.894739 & 0.000000 & 134489 & main \\
+false\_verdict & P(verdict = false), percentage points & M2 + topic + year & TR-nonIFCN & 51.349629 & 50.211699 & 52.487560 & 0.000000 & 131713 & main \\
+false\_verdict & P(verdict = false), percentage points & M2 + topic + year & EN-IFCN & 20.183715 & 19.112932 & 21.254499 & 0.000000 & 131713 & main \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & TR-nonIFCN & 10.513395 & 9.736689 & 11.290100 & 0.000000 & 134489 & main \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & TR-State & 12.892987 & 12.183692 & 13.602283 & 0.000000 & 134489 & main \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & EN-IFCN & -13.838024 & -14.527278 & -13.148769 & 0.000000 & 134489 & main \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M2 + topic + year & TR-nonIFCN & 14.305180 & 13.435972 & 15.174388 & 0.000000 & 131713 & main \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M2 + topic + year & EN-IFCN & -9.321320 & -10.028847 & -8.613794 & 0.000000 & 131713 & main \\
+log\_words & log(1 + words in full text) & M1 + topic & TR-nonIFCN & 0.188494 & 0.161451 & 0.215537 & 0.000000 & 136534 & main \\
+log\_words & log(1 + words in full text) & M1 + topic & TR-State & -1.841639 & -1.873112 & -1.810166 & 0.000000 & 136534 & main \\
+log\_words & log(1 + words in full text) & M1 + topic & EN-IFCN & 0.243617 & 0.233131 & 0.254102 & 0.000000 & 136534 & main \\
+log\_words & log(1 + words in full text) & M2 + topic + year & TR-nonIFCN & 0.183348 & 0.156554 & 0.210142 & 0.000000 & 133758 & main \\
+log\_words & log(1 + words in full text) & M2 + topic + year & EN-IFCN & 0.210614 & 0.199736 & 0.221493 & 0.000000 & 133758 & main \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M1 + topic & TR-nonIFCN & -0.016923 & -0.024457 & -0.009388 & 0.000011 & 18541 & main \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M1 + topic & TR-State & -0.188867 & -0.198494 & -0.179241 & 0.000000 & 18541 & main \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M2 + topic + year & TR-nonIFCN & -0.001747 & -0.009444 & 0.005950 & 0.656382 & 15765 & main \\
+atesman & Ateşman readability (Turkish only) & M1 + topic & TR-nonIFCN & -9.216730 & -9.732856 & -8.700605 & 0.000000 & 18541 & main \\
+atesman & Ateşman readability (Turkish only) & M1 + topic & TR-State & -12.383477 & -12.966661 & -11.800293 & 0.000000 & 18541 & main \\
+atesman & Ateşman readability (Turkish only) & M2 + topic + year & TR-nonIFCN & -8.454363 & -8.973504 & -7.935222 & 0.000000 & 15765 & main \\
+mattr & MATTR (Turkish only) & M1 + topic & TR-nonIFCN & -0.011572 & -0.012800 & -0.010345 & 0.000000 & 18541 & main \\
+mattr & MATTR (Turkish only) & M1 + topic & TR-State & 0.024265 & 0.021696 & 0.026834 & 0.000000 & 18541 & main \\
+mattr & MATTR (Turkish only) & M2 + topic + year & TR-nonIFCN & -0.012328 & -0.013579 & -0.011077 & 0.000000 & 15765 & main \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & TR-nonIFCN & 49.403862 & 48.284179 & 50.523544 & 0.000000 & 134489 & outliers reassigned \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & TR-State & 52.395727 & 51.230824 & 53.560630 & 0.000000 & 134489 & outliers reassigned \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & EN-IFCN & 22.249939 & 21.186478 & 23.313401 & 0.000000 & 134489 & outliers reassigned \\
+false\_verdict & P(verdict = false), percentage points & M2 + topic + year & TR-nonIFCN & 51.137608 & 49.982117 & 52.293099 & 0.000000 & 131713 & outliers reassigned \\
+false\_verdict & P(verdict = false), percentage points & M2 + topic + year & EN-IFCN & 23.130104 & 22.035042 & 24.225166 & 0.000000 & 131713 & outliers reassigned \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & TR-nonIFCN & 10.532502 & 9.717471 & 11.347532 & 0.000000 & 134489 & outliers reassigned \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & TR-State & 12.005162 & 11.169667 & 12.840658 & 0.000000 & 134489 & outliers reassigned \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & EN-IFCN & -8.322794 & -9.030597 & -7.614992 & 0.000000 & 134489 & outliers reassigned \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M2 + topic + year & TR-nonIFCN & 13.056657 & 12.179767 & 13.933546 & 0.000000 & 131713 & outliers reassigned \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M2 + topic + year & EN-IFCN & -6.685408 & -7.410208 & -5.960607 & 0.000000 & 131713 & outliers reassigned \\
+log\_words & log(1 + words in full text) & M1 + topic & TR-nonIFCN & 0.175206 & 0.148260 & 0.202152 & 0.000000 & 136534 & outliers reassigned \\
+log\_words & log(1 + words in full text) & M1 + topic & TR-State & -1.811978 & -1.844259 & -1.779696 & 0.000000 & 136534 & outliers reassigned \\
+log\_words & log(1 + words in full text) & M1 + topic & EN-IFCN & 0.173418 & 0.162494 & 0.184342 & 0.000000 & 136534 & outliers reassigned \\
+log\_words & log(1 + words in full text) & M2 + topic + year & TR-nonIFCN & 0.184458 & 0.157985 & 0.210931 & 0.000000 & 133758 & outliers reassigned \\
+log\_words & log(1 + words in full text) & M2 + topic + year & EN-IFCN & 0.166331 & 0.155104 & 0.177558 & 0.000000 & 133758 & outliers reassigned \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M1 + topic & TR-nonIFCN & -0.005633 & -0.013139 & 0.001874 & 0.141376 & 18541 & outliers reassigned \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M1 + topic & TR-State & -0.130052 & -0.140681 & -0.119423 & 0.000000 & 18541 & outliers reassigned \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M2 + topic + year & TR-nonIFCN & 0.005333 & -0.002357 & 0.013024 & 0.174067 & 15765 & outliers reassigned \\
+atesman & Ateşman readability (Turkish only) & M1 + topic & TR-nonIFCN & -9.652969 & -10.169454 & -9.136484 & 0.000000 & 18541 & outliers reassigned \\
+atesman & Ateşman readability (Turkish only) & M1 + topic & TR-State & -11.362476 & -12.029698 & -10.695255 & 0.000000 & 18541 & outliers reassigned \\
+atesman & Ateşman readability (Turkish only) & M2 + topic + year & TR-nonIFCN & -8.944842 & -9.467957 & -8.421726 & 0.000000 & 15765 & outliers reassigned \\
+mattr & MATTR (Turkish only) & M1 + topic & TR-nonIFCN & -0.011868 & -0.013143 & -0.010593 & 0.000000 & 18541 & outliers reassigned \\
+mattr & MATTR (Turkish only) & M1 + topic & TR-State & 0.020227 & 0.017397 & 0.023057 & 0.000000 & 18541 & outliers reassigned \\
+mattr & MATTR (Turkish only) & M2 + topic + year & TR-nonIFCN & -0.012687 & -0.013971 & -0.011403 & 0.000000 & 15765 & outliers reassigned \\
+\bottomrule
+\end{tabular}

@@ -193,7 +193,7 @@ def panel_false_rates(ax):
 
 
 MODEL_OUTCOMES = [("false_verdict", "Rated false (pp)"), ("log_words", "log(1 + words)"),
-                  ("sentiment_polarity", "Sentiment polarity"), ("atesman", "Ateşman (TR only)")]
+                  ("sentiment_polarity", "Sentiment polarity (TR only)"), ("atesman", "Ateşman (TR only)")]
 MODEL_SPECS = [("M0 group only", "unadjusted", "o", "white"), ("M1 + topic", "+ topic", "s", None),
                ("M2 + topic + year", "+ topic + year", "D", None)]
 

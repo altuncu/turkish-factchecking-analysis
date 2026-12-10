@@ -29,16 +29,12 @@ log_words,log(1 + words in full text),M1* + topic (dated sample),TR-nonIFCN,0.18
 log_words,log(1 + words in full text),M1* + topic (dated sample),EN-IFCN,0.24088410119193096,0.23038250136618316,0.25138570101767876,0.0,133758
 log_words,log(1 + words in full text),M2 + topic + year,TR-nonIFCN,0.18334789164056867,0.15655361388250322,0.21014216939863412,5.168165620894552e-41,133758
 log_words,log(1 + words in full text),M2 + topic + year,EN-IFCN,0.21061444287000167,0.19973604927371932,0.221492836466284,0.0,133758
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M0 group only,TR-nonIFCN,0.0034653903548827647,-0.00412422858921003,0.01105500929897556,0.3708341864411173,136534
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M0 group only,TR-State,-0.2024366693078881,-0.21160454307165036,-0.19326879554412582,0.0,136534
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M0 group only,EN-IFCN,-0.2838858987383184,-0.2878069571106816,-0.27996484036595515,0.0,136534
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M1 + topic,TR-nonIFCN,-0.01618109438398028,-0.023588316821484306,-0.008773871946476258,1.8559950095901963e-05,136534
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M1 + topic,TR-State,-0.18222454146953343,-0.19150370348830628,-0.17294537945076058,0.0,136534
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M1 + topic,EN-IFCN,-0.2898739901641577,-0.29393173827030694,-0.2858162420580085,0.0,136534
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M1* + topic (dated sample),TR-nonIFCN,-0.016116485294039085,-0.02352149467731575,-0.00871147591076242,1.9925444221399658e-05,133758
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M1* + topic (dated sample),EN-IFCN,-0.29046262143671614,-0.2945252292977381,-0.28640001357569417,0.0,133758
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M2 + topic + year,TR-nonIFCN,-0.012169196795864432,-0.019586171872040654,-0.004752221719688211,0.0013010107176643383,133758
-sentiment_polarity,sentiment polarity (p_pos - p_neg),M2 + topic + year,EN-IFCN,-0.2901457141784707,-0.2944759076044299,-0.2858155207525115,0.0,133758
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M0 group only,TR-nonIFCN,0.003465390355474173,-0.0041242285886049345,0.01105500929955328,0.37083418635860566,18541
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M0 group only,TR-State,-0.20243666930732263,-0.2116045430710823,-0.19326879554356294,0.0,18541
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-nonIFCN,-0.016922760338249708,-0.024457235136365538,-0.009388285540133878,1.0717602844310837e-05,18541
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-State,-0.18886731262736467,-0.19849387040135588,-0.17924075485337346,0.0,18541
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1* + topic (dated sample),TR-nonIFCN,-0.0167193448779925,-0.02426425085249775,-0.009174438903487247,1.4039861379842004e-05,15765
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M2 + topic + year,TR-nonIFCN,-0.0017472100404951317,-0.009444138130595643,0.00594971804960538,0.6563821218907213,15765
 atesman,Ateşman readability (Turkish only),M0 group only,TR-nonIFCN,-8.722960181988599,-9.244457649916393,-8.201462714060805,1.0008696734175262e-235,18541
 atesman,Ateşman readability (Turkish only),M0 group only,TR-State,-12.67175575195552,-13.225438779804858,-12.118072724106181,0.0,18541
 atesman,Ateşman readability (Turkish only),M1 + topic,TR-nonIFCN,-9.216730153691113,-9.732855637940862,-8.700604669441365,2.239582721528444e-268,18541

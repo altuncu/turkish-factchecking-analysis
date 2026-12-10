@@ -1,0 +1,61 @@
+outcome,description,spec,group,coef,ci_low,ci_high,p_value,n,variant
+false_verdict,"P(verdict = false), percentage points",M0 group only,TR-nonIFCN,47.643873897645115,46.605349131170485,48.682398664119745,0.0,134489,full period
+false_verdict,"P(verdict = false), percentage points",M0 group only,TR-State,49.4620557156916,48.5015292966113,50.42258213477189,0.0,134489,full period
+false_verdict,"P(verdict = false), percentage points",M0 group only,EN-IFCN,15.879800189793096,14.881849806112275,16.877750573473918,1.5614490743020817e-213,134489,full period
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-nonIFCN,48.496401923295096,47.40792921561704,49.584874630973154,0.0,134489,full period
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-State,51.298406878456944,50.263817976471564,52.332995780442324,0.0,134489,full period
+false_verdict,"P(verdict = false), percentage points",M1 + topic,EN-IFCN,16.85473126253359,15.814723604263932,17.89473892080325,2.0432317671600341e-221,134489,full period
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,TR-nonIFCN,8.700550170282506,7.991100828115504,9.409999512449508,1.1521597039909602e-127,134489,full period
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,TR-State,10.518731988439312,9.929329171789718,11.108134805088905,4.8023818560987225e-268,134489,full period
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,EN-IFCN,-14.367499449323851,-15.006891174516152,-13.72810772413155,0.0,134489,full period
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-nonIFCN,10.51339483229906,9.736689212006366,11.290100452591753,4.388676450782794e-155,134489,full period
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-State,12.892987278248702,12.183691843570458,13.602282712926947,5.4269158000116735e-278,134489,full period
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,EN-IFCN,-13.83802370944488,-14.52727828016679,-13.148769138722969,0.0,134489,full period
+log_words,log(1 + words in full text),M0 group only,TR-nonIFCN,0.22220640927212434,0.19577960674708625,0.24863321179716244,5.099369842950914e-61,136534,full period
+log_words,log(1 + words in full text),M0 group only,TR-State,-1.8391177055828698,-1.8700677170903552,-1.8081676940753844,0.0,136534,full period
+log_words,log(1 + words in full text),M0 group only,EN-IFCN,0.27113171714561035,0.2610700858319481,0.28119334845927263,0.0,136534,full period
+log_words,log(1 + words in full text),M1 + topic,TR-nonIFCN,0.18849379682045006,0.16145072735585975,0.21553686628504037,1.7308341346901318e-42,136534,full period
+log_words,log(1 + words in full text),M1 + topic,TR-State,-1.8416389939636786,-1.8731115471645428,-1.8101664407628144,0.0,136534,full period
+log_words,log(1 + words in full text),M1 + topic,EN-IFCN,0.24361674821438145,0.23313113555818046,0.25410236087058247,0.0,136534,full period
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M0 group only,TR-nonIFCN,0.003465390355474173,-0.0041242285886049345,0.01105500929955328,0.37083418635860566,18541,full period
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M0 group only,TR-State,-0.20243666930732263,-0.2116045430710823,-0.19326879554356294,0.0,18541,full period
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-nonIFCN,-0.016922760338249708,-0.024457235136365538,-0.009388285540133878,1.0717602844310837e-05,18541,full period
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-State,-0.18886731262736467,-0.19849387040135588,-0.17924075485337346,0.0,18541,full period
+atesman,Ateşman readability (Turkish only),M0 group only,TR-nonIFCN,-8.722960181988599,-9.244457649916393,-8.201462714060805,1.0008696734175262e-235,18541,full period
+atesman,Ateşman readability (Turkish only),M0 group only,TR-State,-12.67175575195552,-13.225438779804858,-12.118072724106181,0.0,18541,full period
+atesman,Ateşman readability (Turkish only),M1 + topic,TR-nonIFCN,-9.216730153691113,-9.732855637940862,-8.700604669441365,2.239582721528444e-268,18541,full period
+atesman,Ateşman readability (Turkish only),M1 + topic,TR-State,-12.383476903180256,-12.96666121573019,-11.800292590630322,0.0,18541,full period
+mattr,MATTR (Turkish only),M0 group only,TR-nonIFCN,-0.013416278810408975,-0.014602560762338606,-0.012229996858479343,7.272138972043436e-109,18541,full period
+mattr,MATTR (Turkish only),M0 group only,TR-State,0.024193053871404902,0.02174216283979033,0.026643944903019474,2.158432757855492e-83,18541,full period
+mattr,MATTR (Turkish only),M1 + topic,TR-nonIFCN,-0.011572261822111279,-0.01279982071540056,-0.010344702928821998,3.181500426738516e-76,18541,full period
+mattr,MATTR (Turkish only),M1 + topic,TR-State,0.024264891264308367,0.021695814836213894,0.02683396769240284,1.6576384455794522e-76,18541,full period
+false_verdict,"P(verdict = false), percentage points",M0 group only,TR-nonIFCN,39.682897319084994,38.21969529669754,41.14609934147245,0.0,64190,2022 onwards
+false_verdict,"P(verdict = false), percentage points",M0 group only,TR-State,43.68087302758803,42.500174881702165,44.86157117347389,0.0,64190,2022 onwards
+false_verdict,"P(verdict = false), percentage points",M0 group only,EN-IFCN,17.07902715422191,15.83947382267915,18.318580485764674,1.287058759416295e-160,64190,2022 onwards
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-nonIFCN,40.06132406974449,38.537892745569295,41.58475539391968,0.0,64190,2022 onwards
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-State,44.7744289108252,43.50940650512729,46.03945131652311,0.0,64190,2022 onwards
+false_verdict,"P(verdict = false), percentage points",M1 + topic,EN-IFCN,19.09275625885274,17.789680218018017,20.395832299687466,2.305654153979804e-181,64190,2022 onwards
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,TR-nonIFCN,4.230899088721007,3.146995818355399,5.314802359086616,2.001880397649204e-14,64190,2022 onwards
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,TR-State,8.228874797220087,7.57470795849421,8.883041635945963,3.275501299764196e-134,64190,2022 onwards
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,EN-IFCN,-5.641762143032029,-6.359459840745258,-4.9240644453188,1.466137346010012e-53,64190,2022 onwards
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-nonIFCN,5.078979636418936,3.944427821134036,6.213531451703835,1.7234885011451558e-18,64190,2022 onwards
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-State,9.44850281644411,8.690376582616247,10.206629050271973,8.843671870221204e-132,64190,2022 onwards
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,EN-IFCN,-5.325033611468111,-6.11646054581867,-4.533606677117552,1.0368213636952328e-39,64190,2022 onwards
+log_words,log(1 + words in full text),M0 group only,TR-nonIFCN,0.592609325381929,0.5624327179361307,0.6227859328277273,0.0,65027,2022 onwards
+log_words,log(1 + words in full text),M0 group only,TR-State,-1.7775750373732426,-1.8090178294010093,-1.746132245345476,0.0,65027,2022 onwards
+log_words,log(1 + words in full text),M0 group only,EN-IFCN,0.2656009051711976,0.2537112425812465,0.2774905677611487,0.0,65027,2022 onwards
+log_words,log(1 + words in full text),M1 + topic,TR-nonIFCN,0.5725871753974315,0.5421246205350865,0.6030497302597766,4.1791052725165574e-297,65027,2022 onwards
+log_words,log(1 + words in full text),M1 + topic,TR-State,-1.7983026695541788,-1.8302607051046103,-1.7663446340037474,0.0,65027,2022 onwards
+log_words,log(1 + words in full text),M1 + topic,EN-IFCN,0.257514023781986,0.2448418491869763,0.27018619837699576,0.0,65027,2022 onwards
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M0 group only,TR-nonIFCN,0.03540922161409734,0.024963292265343186,0.04585515096285149,3.05670767761866e-11,11927,2022 onwards
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M0 group only,TR-State,-0.20857045399733104,-0.21805733717134518,-0.1990835708233169,0.0,11927,2022 onwards
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-nonIFCN,0.015927587340132467,0.005672886271301908,0.026182288408963028,0.0023328965856345757,11927,2022 onwards
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-State,-0.1999409173194494,-0.20997816545486406,-0.18990366918403476,0.0,11927,2022 onwards
+atesman,Ateşman readability (Turkish only),M0 group only,TR-nonIFCN,-7.587757722140314,-8.332231688844413,-6.8432837554362145,8.87951230662129e-89,11927,2022 onwards
+atesman,Ateşman readability (Turkish only),M0 group only,TR-State,-12.778099777248432,-13.348081614055019,-12.208117940441845,0.0,11927,2022 onwards
+atesman,Ateşman readability (Turkish only),M1 + topic,TR-nonIFCN,-8.254182743437589,-8.967137799147107,-7.541227687728072,5.4558404500468866e-114,11927,2022 onwards
+atesman,Ateşman readability (Turkish only),M1 + topic,TR-State,-12.663944629213667,-13.272302852197173,-12.05558640623016,0.0,11927,2022 onwards
+mattr,MATTR (Turkish only),M0 group only,TR-nonIFCN,-0.018698039708091384,-0.02030389134195128,-0.017092188074231487,2.823507144072771e-115,11927,2022 onwards
+mattr,MATTR (Turkish only),M0 group only,TR-State,0.02294293161685757,0.020456439094249743,0.0254294241394654,4.211163294849729e-73,11927,2022 onwards
+mattr,MATTR (Turkish only),M1 + topic,TR-nonIFCN,-0.017719558553267307,-0.019369436950367497,-0.016069680156167117,2.2939353930195832e-98,11927,2022 onwards
+mattr,MATTR (Turkish only),M1 + topic,TR-State,0.02272813095237631,0.020094497158225227,0.02536176474652739,3.5242656375233276e-64,11927,2022 onwards

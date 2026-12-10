@@ -1,0 +1,49 @@
+outcome,description,spec,group,coef,ci_low,ci_high,p_value,n,variant
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-nonIFCN,48.496401923295096,47.40792921561704,49.584874630973154,0.0,134489,main
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-State,51.298406878456944,50.263817976471564,52.332995780442324,0.0,134489,main
+false_verdict,"P(verdict = false), percentage points",M1 + topic,EN-IFCN,16.85473126253359,15.814723604263932,17.89473892080325,2.0432317671600341e-221,134489,main
+false_verdict,"P(verdict = false), percentage points",M2 + topic + year,TR-nonIFCN,51.34962942408901,50.21169866740172,52.4875601807763,0.0,131713,main
+false_verdict,"P(verdict = false), percentage points",M2 + topic + year,EN-IFCN,20.18371519539788,19.112931807083726,21.254498583712035,8.988436223774177e-299,131713,main
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-nonIFCN,10.51339483229906,9.736689212006366,11.290100452591753,4.388676450782794e-155,134489,main
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-State,12.892987278248702,12.183691843570458,13.602282712926947,5.4269158000116735e-278,134489,main
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,EN-IFCN,-13.83802370944488,-14.52727828016679,-13.148769138722969,0.0,134489,main
+rejected_verdict,"P(verdict = false or misleading), percentage points",M2 + topic + year,TR-nonIFCN,14.30518003547889,13.435971957293253,15.174388113664525,2.8491529081003417e-228,131713,main
+rejected_verdict,"P(verdict = false or misleading), percentage points",M2 + topic + year,EN-IFCN,-9.321320425149747,-10.028846675661589,-8.613794174637905,5.074727896337949e-147,131713,main
+log_words,log(1 + words in full text),M1 + topic,TR-nonIFCN,0.18849379682045006,0.16145072735585975,0.21553686628504037,1.7308341346901318e-42,136534,main
+log_words,log(1 + words in full text),M1 + topic,TR-State,-1.8416389939636786,-1.8731115471645428,-1.8101664407628144,0.0,136534,main
+log_words,log(1 + words in full text),M1 + topic,EN-IFCN,0.24361674821438145,0.23313113555818046,0.25410236087058247,0.0,136534,main
+log_words,log(1 + words in full text),M2 + topic + year,TR-nonIFCN,0.18334789164056867,0.15655361388250322,0.21014216939863412,5.168165620894552e-41,133758,main
+log_words,log(1 + words in full text),M2 + topic + year,EN-IFCN,0.21061444287000167,0.19973604927371932,0.221492836466284,0.0,133758,main
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-nonIFCN,-0.016922760338249708,-0.024457235136365538,-0.009388285540133878,1.0717602844310837e-05,18541,main
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-State,-0.18886731262736467,-0.19849387040135588,-0.17924075485337346,0.0,18541,main
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M2 + topic + year,TR-nonIFCN,-0.0017472100404951317,-0.009444138130595643,0.00594971804960538,0.6563821218907213,15765,main
+atesman,Ateşman readability (Turkish only),M1 + topic,TR-nonIFCN,-9.216730153691113,-9.732855637940862,-8.700604669441365,2.239582721528444e-268,18541,main
+atesman,Ateşman readability (Turkish only),M1 + topic,TR-State,-12.383476903180256,-12.96666121573019,-11.800292590630322,0.0,18541,main
+atesman,Ateşman readability (Turkish only),M2 + topic + year,TR-nonIFCN,-8.45436346607307,-8.973504477589753,-7.935222454556388,1.474614006414715e-223,15765,main
+mattr,MATTR (Turkish only),M1 + topic,TR-nonIFCN,-0.011572261822111279,-0.01279982071540056,-0.010344702928821998,3.181500426738516e-76,18541,main
+mattr,MATTR (Turkish only),M1 + topic,TR-State,0.024264891264308367,0.021695814836213894,0.02683396769240284,1.6576384455794522e-76,18541,main
+mattr,MATTR (Turkish only),M2 + topic + year,TR-nonIFCN,-0.012328025018391479,-0.013579065452011268,-0.01107698458477169,4.102847733947705e-83,15765,main
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-nonIFCN,49.40386162000645,48.28417886349454,50.523544376518366,0.0,134489,outliers reassigned
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-State,52.39572697129063,51.23082388343444,53.56063005914682,0.0,134489,outliers reassigned
+false_verdict,"P(verdict = false), percentage points",M1 + topic,EN-IFCN,22.24993931264811,21.186477783247106,23.313400842049113,0.0,134489,outliers reassigned
+false_verdict,"P(verdict = false), percentage points",M2 + topic + year,TR-nonIFCN,51.13760818299408,49.98211741309567,52.293098952892485,0.0,131713,outliers reassigned
+false_verdict,"P(verdict = false), percentage points",M2 + topic + year,EN-IFCN,23.130104084372217,22.03504176148931,24.225166407255124,0.0,131713,outliers reassigned
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-nonIFCN,10.532501569035542,9.7174711515554,11.347531986515683,1.559225462011503e-141,134489,outliers reassigned
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-State,12.00516232498616,11.169667097945041,12.840657552027277,1.681736588432191e-174,134489,outliers reassigned
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,EN-IFCN,-8.322794456103802,-9.030597047399981,-7.614991864807623,1.5944575489459523e-117,134489,outliers reassigned
+rejected_verdict,"P(verdict = false or misleading), percentage points",M2 + topic + year,TR-nonIFCN,13.05665657320773,12.17976720709567,13.93354593931979,3.153926331445771e-187,131713,outliers reassigned
+rejected_verdict,"P(verdict = false or misleading), percentage points",M2 + topic + year,EN-IFCN,-6.685407873732109,-7.410208443224289,-5.96060730423993,4.724648053757712e-73,131713,outliers reassigned
+log_words,log(1 + words in full text),M1 + topic,TR-nonIFCN,0.17520611602281655,0.14826028034979005,0.20215195169584305,3.3668859380848474e-37,136534,outliers reassigned
+log_words,log(1 + words in full text),M1 + topic,TR-State,-1.8119776751948995,-1.8442592797707213,-1.7796960706190776,0.0,136534,outliers reassigned
+log_words,log(1 + words in full text),M1 + topic,EN-IFCN,0.17341790203814028,0.1624942954318546,0.18434150864442597,1.4890885586156686e-212,136534,outliers reassigned
+log_words,log(1 + words in full text),M2 + topic + year,TR-nonIFCN,0.18445815314823222,0.15798540467894026,0.21093090161752417,1.8405031615746545e-42,133758,outliers reassigned
+log_words,log(1 + words in full text),M2 + topic + year,EN-IFCN,0.1663309394005481,0.15510435667832395,0.17755752212277226,2.1524918134262964e-185,133758,outliers reassigned
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-nonIFCN,-0.00563252733672463,-0.013138923671333354,0.0018738689978840938,0.14137610012395443,18541,outliers reassigned
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-State,-0.13005224633308898,-0.14068145940865973,-0.11942303325751825,4.40436392115034e-127,18541,outliers reassigned
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M2 + topic + year,TR-nonIFCN,0.005333463665734202,-0.0023570900209584954,0.013024017352426899,0.1740669043782228,15765,outliers reassigned
+atesman,Ateşman readability (Turkish only),M1 + topic,TR-nonIFCN,-9.652969000604594,-10.169453948139836,-9.136484053069353,9.112023840736131e-294,18541,outliers reassigned
+atesman,Ateşman readability (Turkish only),M1 + topic,TR-State,-11.362476420205056,-12.02969817708856,-10.69525466332155,2.929795192157025e-244,18541,outliers reassigned
+atesman,Ateşman readability (Turkish only),M2 + topic + year,TR-nonIFCN,-8.944841778807094,-9.467957425045759,-8.421726132568429,3.0390047369623294e-246,15765,outliers reassigned
+mattr,MATTR (Turkish only),M1 + topic,TR-nonIFCN,-0.011867704397272463,-0.013142832532366701,-0.010592576262178225,2.4165177873583945e-74,18541,outliers reassigned
+mattr,MATTR (Turkish only),M1 + topic,TR-State,0.02022677762911263,0.017396582849557973,0.02305697240866729,1.4039390609927885e-44,18541,outliers reassigned
+mattr,MATTR (Turkish only),M2 + topic + year,TR-nonIFCN,-0.012686520426892231,-0.01397053173141468,-0.011402509122369783,1.5179329747855944e-83,15765,outliers reassigned

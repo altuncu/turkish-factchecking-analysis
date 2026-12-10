@@ -1,0 +1,15 @@
+measure,group,value,n
+"median MATTR, all documents",TR-IFCN,0.8890026760264005,10410
+"median MATTR, documents >= 50 words",TR-IFCN,0.889003984063745,10403
+"median MATTR, all documents",TR-State,0.9130434782608695,2775
+"median MATTR, documents >= 50 words",TR-State,0.8898039215686274,1685
+"median MATTR, all documents",TR-nonIFCN,0.8776506910978128,5356
+"median MATTR, documents >= 50 words",TR-nonIFCN,0.8772769953051643,5247
+share of documents mentioning a person,EN-IFCN,0.6398006661412118,117993
+person mentions per 100 words (mean),EN-IFCN,0.346514388878127,117993
+share of documents mentioning a person,TR-IFCN,0.4053794428434198,10410
+person mentions per 100 words (mean),TR-IFCN,0.2072233070643779,10410
+share of documents mentioning a person,TR-State,0.19855855855855856,2775
+person mentions per 100 words (mean),TR-State,0.7046036192886037,2775
+share of documents mentioning a person,TR-nonIFCN,0.5388349514563107,5356
+person mentions per 100 words (mean),TR-nonIFCN,0.269531126257397,5356

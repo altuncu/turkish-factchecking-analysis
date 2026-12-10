@@ -56,7 +56,11 @@ The topic model (BERTopic with HDBSCAN, `text.bertopic_min_topic_size`; optional
 `text.topic_reduce_outliers`, both unset in the reported model) leaves 42-53% of the documents as outliers.
 `tools/topic_outlier_sensitivity.py` assigns every outlier to the topic with the most similar centroid and writes the
 comparison with the main model to `outputs_v3/tables/topic_outlier_sensitivity.csv`. Event topics are identified by
-keywords; topics whose top terms contain one of `text.event_exclude_terms` are excluded. UMAP can vary slightly between
+keywords; topics whose top terms contain one of `text.event_exclude_terms` are excluded. `tools/sensitivity_checks.py` writes the sensitivity analyses reported in the paper (`outputs_v3/tables/sensitivity_*.csv`):
+topic-adjusted models with reassigned outliers, sentiment polarity controlling for text length, length-robust MATTR and
+person-mention rates, the comparison of TR-State with the dated groups restricted to 2022 onwards, and responsiveness to
+claims with clusters built at a similarity of 0.90 (the 0.86 clusters remain the main, manually validated result).
+UMAP can vary slightly between
 runs even with a fixed seed, so a refit may differ marginally from the reported assignments
 (`outputs_v3/tables/topic_document_assignments.csv`).
 

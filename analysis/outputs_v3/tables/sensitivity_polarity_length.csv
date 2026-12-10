@@ -1,0 +1,11 @@
+outcome,description,spec,group,coef,ci_low,ci_high,p_value,n,variant
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M0 group only,TR-nonIFCN,0.003465390355474173,-0.0041242285886049345,0.01105500929955328,0.37083418635860566,18541,main
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M0 group only,TR-State,-0.20243666930732263,-0.2116045430710823,-0.19326879554356294,0.0,18541,main
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-nonIFCN,-0.016922760338249708,-0.024457235136365538,-0.009388285540133878,1.0717602844310837e-05,18541,main
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M1 + topic,TR-State,-0.18886731262736467,-0.19849387040135588,-0.17924075485337346,0.0,18541,main
+sentiment_polarity,sentiment polarity (p_pos - p_neg; Turkish only),M2 + topic + year,TR-nonIFCN,-0.0017472100404951317,-0.009444138130595643,0.00594971804960538,0.6563821218907213,15765,main
+sentiment_polarity,"polarity, controlling for log(1 + words)",M0 group only,TR-nonIFCN,-0.0035153355917821646,-0.0111497232073914,0.00411905202382707,0.3667985317171273,18541,controlling for log(1 + words)
+sentiment_polarity,"polarity, controlling for log(1 + words)",M0 group only,TR-State,-0.14465986291578586,-0.1577559172578406,-0.13156380857373112,6.092700615942597e-104,18541,controlling for log(1 + words)
+sentiment_polarity,"polarity, controlling for log(1 + words)",M1 + topic,TR-nonIFCN,-0.022051236949018168,-0.029616936808622468,-0.014485537089413868,1.11279142408011e-08,18541,controlling for log(1 + words)
+sentiment_polarity,"polarity, controlling for log(1 + words)",M1 + topic,TR-State,-0.139531336112526,-0.1527041320647127,-0.1263585401603393,9.813799861944831e-96,18541,controlling for log(1 + words)
+sentiment_polarity,"polarity, controlling for log(1 + words)",M2 + topic + year,TR-nonIFCN,-0.006747488306651821,-0.014614094119729417,0.001119117506425774,0.09273650526063551,15765,controlling for log(1 + words)

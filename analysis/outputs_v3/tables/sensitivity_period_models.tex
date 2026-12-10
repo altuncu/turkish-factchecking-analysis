@@ -1,0 +1,66 @@
+\begin{tabular}{llllrrrrrl}
+\toprule
+outcome & description & spec & group & coef & ci\_low & ci\_high & p\_value & n & variant \\
+\midrule
+false\_verdict & P(verdict = false), percentage points & M0 group only & TR-nonIFCN & 47.643874 & 46.605349 & 48.682399 & 0.000000 & 134489 & full period \\
+false\_verdict & P(verdict = false), percentage points & M0 group only & TR-State & 49.462056 & 48.501529 & 50.422582 & 0.000000 & 134489 & full period \\
+false\_verdict & P(verdict = false), percentage points & M0 group only & EN-IFCN & 15.879800 & 14.881850 & 16.877751 & 0.000000 & 134489 & full period \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & TR-nonIFCN & 48.496402 & 47.407929 & 49.584875 & 0.000000 & 134489 & full period \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & TR-State & 51.298407 & 50.263818 & 52.332996 & 0.000000 & 134489 & full period \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & EN-IFCN & 16.854731 & 15.814724 & 17.894739 & 0.000000 & 134489 & full period \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M0 group only & TR-nonIFCN & 8.700550 & 7.991101 & 9.410000 & 0.000000 & 134489 & full period \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M0 group only & TR-State & 10.518732 & 9.929329 & 11.108135 & 0.000000 & 134489 & full period \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M0 group only & EN-IFCN & -14.367499 & -15.006891 & -13.728108 & 0.000000 & 134489 & full period \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & TR-nonIFCN & 10.513395 & 9.736689 & 11.290100 & 0.000000 & 134489 & full period \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & TR-State & 12.892987 & 12.183692 & 13.602283 & 0.000000 & 134489 & full period \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & EN-IFCN & -13.838024 & -14.527278 & -13.148769 & 0.000000 & 134489 & full period \\
+log\_words & log(1 + words in full text) & M0 group only & TR-nonIFCN & 0.222206 & 0.195780 & 0.248633 & 0.000000 & 136534 & full period \\
+log\_words & log(1 + words in full text) & M0 group only & TR-State & -1.839118 & -1.870068 & -1.808168 & 0.000000 & 136534 & full period \\
+log\_words & log(1 + words in full text) & M0 group only & EN-IFCN & 0.271132 & 0.261070 & 0.281193 & 0.000000 & 136534 & full period \\
+log\_words & log(1 + words in full text) & M1 + topic & TR-nonIFCN & 0.188494 & 0.161451 & 0.215537 & 0.000000 & 136534 & full period \\
+log\_words & log(1 + words in full text) & M1 + topic & TR-State & -1.841639 & -1.873112 & -1.810166 & 0.000000 & 136534 & full period \\
+log\_words & log(1 + words in full text) & M1 + topic & EN-IFCN & 0.243617 & 0.233131 & 0.254102 & 0.000000 & 136534 & full period \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M0 group only & TR-nonIFCN & 0.003465 & -0.004124 & 0.011055 & 0.370834 & 18541 & full period \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M0 group only & TR-State & -0.202437 & -0.211605 & -0.193269 & 0.000000 & 18541 & full period \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M1 + topic & TR-nonIFCN & -0.016923 & -0.024457 & -0.009388 & 0.000011 & 18541 & full period \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M1 + topic & TR-State & -0.188867 & -0.198494 & -0.179241 & 0.000000 & 18541 & full period \\
+atesman & Ateşman readability (Turkish only) & M0 group only & TR-nonIFCN & -8.722960 & -9.244458 & -8.201463 & 0.000000 & 18541 & full period \\
+atesman & Ateşman readability (Turkish only) & M0 group only & TR-State & -12.671756 & -13.225439 & -12.118073 & 0.000000 & 18541 & full period \\
+atesman & Ateşman readability (Turkish only) & M1 + topic & TR-nonIFCN & -9.216730 & -9.732856 & -8.700605 & 0.000000 & 18541 & full period \\
+atesman & Ateşman readability (Turkish only) & M1 + topic & TR-State & -12.383477 & -12.966661 & -11.800293 & 0.000000 & 18541 & full period \\
+mattr & MATTR (Turkish only) & M0 group only & TR-nonIFCN & -0.013416 & -0.014603 & -0.012230 & 0.000000 & 18541 & full period \\
+mattr & MATTR (Turkish only) & M0 group only & TR-State & 0.024193 & 0.021742 & 0.026644 & 0.000000 & 18541 & full period \\
+mattr & MATTR (Turkish only) & M1 + topic & TR-nonIFCN & -0.011572 & -0.012800 & -0.010345 & 0.000000 & 18541 & full period \\
+mattr & MATTR (Turkish only) & M1 + topic & TR-State & 0.024265 & 0.021696 & 0.026834 & 0.000000 & 18541 & full period \\
+false\_verdict & P(verdict = false), percentage points & M0 group only & TR-nonIFCN & 39.682897 & 38.219695 & 41.146099 & 0.000000 & 64190 & 2022 onwards \\
+false\_verdict & P(verdict = false), percentage points & M0 group only & TR-State & 43.680873 & 42.500175 & 44.861571 & 0.000000 & 64190 & 2022 onwards \\
+false\_verdict & P(verdict = false), percentage points & M0 group only & EN-IFCN & 17.079027 & 15.839474 & 18.318580 & 0.000000 & 64190 & 2022 onwards \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & TR-nonIFCN & 40.061324 & 38.537893 & 41.584755 & 0.000000 & 64190 & 2022 onwards \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & TR-State & 44.774429 & 43.509407 & 46.039451 & 0.000000 & 64190 & 2022 onwards \\
+false\_verdict & P(verdict = false), percentage points & M1 + topic & EN-IFCN & 19.092756 & 17.789680 & 20.395832 & 0.000000 & 64190 & 2022 onwards \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M0 group only & TR-nonIFCN & 4.230899 & 3.146996 & 5.314802 & 0.000000 & 64190 & 2022 onwards \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M0 group only & TR-State & 8.228875 & 7.574708 & 8.883042 & 0.000000 & 64190 & 2022 onwards \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M0 group only & EN-IFCN & -5.641762 & -6.359460 & -4.924064 & 0.000000 & 64190 & 2022 onwards \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & TR-nonIFCN & 5.078980 & 3.944428 & 6.213531 & 0.000000 & 64190 & 2022 onwards \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & TR-State & 9.448503 & 8.690377 & 10.206629 & 0.000000 & 64190 & 2022 onwards \\
+rejected\_verdict & P(verdict = false or misleading), percentage points & M1 + topic & EN-IFCN & -5.325034 & -6.116461 & -4.533607 & 0.000000 & 64190 & 2022 onwards \\
+log\_words & log(1 + words in full text) & M0 group only & TR-nonIFCN & 0.592609 & 0.562433 & 0.622786 & 0.000000 & 65027 & 2022 onwards \\
+log\_words & log(1 + words in full text) & M0 group only & TR-State & -1.777575 & -1.809018 & -1.746132 & 0.000000 & 65027 & 2022 onwards \\
+log\_words & log(1 + words in full text) & M0 group only & EN-IFCN & 0.265601 & 0.253711 & 0.277491 & 0.000000 & 65027 & 2022 onwards \\
+log\_words & log(1 + words in full text) & M1 + topic & TR-nonIFCN & 0.572587 & 0.542125 & 0.603050 & 0.000000 & 65027 & 2022 onwards \\
+log\_words & log(1 + words in full text) & M1 + topic & TR-State & -1.798303 & -1.830261 & -1.766345 & 0.000000 & 65027 & 2022 onwards \\
+log\_words & log(1 + words in full text) & M1 + topic & EN-IFCN & 0.257514 & 0.244842 & 0.270186 & 0.000000 & 65027 & 2022 onwards \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M0 group only & TR-nonIFCN & 0.035409 & 0.024963 & 0.045855 & 0.000000 & 11927 & 2022 onwards \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M0 group only & TR-State & -0.208570 & -0.218057 & -0.199084 & 0.000000 & 11927 & 2022 onwards \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M1 + topic & TR-nonIFCN & 0.015928 & 0.005673 & 0.026182 & 0.002333 & 11927 & 2022 onwards \\
+sentiment\_polarity & sentiment polarity (p\_pos - p\_neg; Turkish only) & M1 + topic & TR-State & -0.199941 & -0.209978 & -0.189904 & 0.000000 & 11927 & 2022 onwards \\
+atesman & Ateşman readability (Turkish only) & M0 group only & TR-nonIFCN & -7.587758 & -8.332232 & -6.843284 & 0.000000 & 11927 & 2022 onwards \\
+atesman & Ateşman readability (Turkish only) & M0 group only & TR-State & -12.778100 & -13.348082 & -12.208118 & 0.000000 & 11927 & 2022 onwards \\
+atesman & Ateşman readability (Turkish only) & M1 + topic & TR-nonIFCN & -8.254183 & -8.967138 & -7.541228 & 0.000000 & 11927 & 2022 onwards \\
+atesman & Ateşman readability (Turkish only) & M1 + topic & TR-State & -12.663945 & -13.272303 & -12.055586 & 0.000000 & 11927 & 2022 onwards \\
+mattr & MATTR (Turkish only) & M0 group only & TR-nonIFCN & -0.018698 & -0.020304 & -0.017092 & 0.000000 & 11927 & 2022 onwards \\
+mattr & MATTR (Turkish only) & M0 group only & TR-State & 0.022943 & 0.020456 & 0.025429 & 0.000000 & 11927 & 2022 onwards \\
+mattr & MATTR (Turkish only) & M1 + topic & TR-nonIFCN & -0.017720 & -0.019369 & -0.016070 & 0.000000 & 11927 & 2022 onwards \\
+mattr & MATTR (Turkish only) & M1 + topic & TR-State & 0.022728 & 0.020094 & 0.025362 & 0.000000 & 11927 & 2022 onwards \\
+\bottomrule
+\end{tabular}

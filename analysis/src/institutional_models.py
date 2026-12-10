@@ -19,7 +19,8 @@ OUTCOMES = [
     ("false_verdict", "is_false", "substantive", "P(verdict = false), percentage points"),
     ("rejected_verdict", "is_rejected", "substantive", "P(verdict = false or misleading), percentage points"),
     ("log_words", "log_words", "all", "log(1 + words in full text)"),
-    ("sentiment_polarity", "polarity", "sentiment", "sentiment polarity (p_pos - p_neg)"),
+    # Turkish only: sentiment scores of the multilingual model are not comparable across languages
+    ("sentiment_polarity", "polarity", "turkish", "sentiment polarity (p_pos - p_neg; Turkish only)"),
     ("atesman", "atesman", "turkish", "Ateşman readability (Turkish only)"),
     ("mattr", "mattr", "turkish", "MATTR (Turkish only)"),
 ]
