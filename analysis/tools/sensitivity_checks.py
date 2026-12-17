@@ -8,6 +8,10 @@ Writes outputs_v3/tables/sensitivity_*.csv:
   sensitivity_length_measures      MATTR for documents of at least 50 words; person mentions per 100 words
   sensitivity_period_*             TR-State against the dated groups restricted to 2022 onwards (the DMM period)
   sensitivity_response_090         responsiveness to claims with claim clusters built at a similarity of 0.90
+  sensitivity_agreement_090        verdict agreement on group-level MNN pairs built at a similarity of 0.90
+  sensitivity_actors_claims        political-actor shares from the entities recognised in the claims only
+  sensitivity_kismen_*             FACTurk's original mapping of Doğruluk Payı's "Kısmen Yanlış" (false instead of mixed)
+  sensitivity_turkish_only_models  verdict and length models estimated on Turkish documents only
 """
 from __future__ import annotations
 
@@ -24,6 +28,8 @@ sys.path.insert(0, str(BASE))
 sys.path.insert(0, str(BASE / "tools"))
 
 from src.documents import build_documents  # noqa: E402
+from src.entity_analysis import actor_attention  # noqa: E402
+from src.semantic_analysis import semantic_overlap_analysis  # noqa: E402
 from src.harmonize import harmonize_all  # noqa: E402
 from src.institutional_models import build_model_frame, run_models  # noqa: E402
 from src.io_utils import load_settings, read_sources, resolve_path  # noqa: E402
@@ -136,6 +142,44 @@ def main() -> None:
     node = node_overlap_analysis(canon, s90, resolve_path(BASE, s["output"]["embedding_cache_dir"]))
     out["sensitivity_response_090"] = node["response_summary"].assign(threshold=0.90)
     out["sensitivity_response_090_tests"] = node["response_tests"].assign(threshold=0.90)
+
+    # 6. Verdict agreement on group-level MNN pairs at 0.90 (main: 0.86)
+    grp90 = semantic_overlap_analysis(canon, s90, resolve_path(BASE, s["output"]["embedding_cache_dir"]))
+    out["sensitivity_agreement_090"] = grp90["verdict_agreement"].assign(threshold=0.90)
+
+    # 7. Political-actor ratios from the entities recognised in the claims only (main: full texts)
+    claim_ent = pd.read_parquet(cache / "entity_claim_mentions.parquet").merge(msd[["doc_id", "group"]], on="doc_id")
+    ca = actor_attention(msd, claim_ent, BASE / "config" / "political_actors.csv")
+    out["sensitivity_actors_claims"] = ca["actor_attention_group"]
+
+    # 8. FACTurk's original mapping of Doğruluk Payı's "Kısmen Yanlış" (false instead of mixed)
+    kis = msd["verdict_original"].fillna("").str.strip().str.lower().eq("kısmen yanlış")
+    alt = msd.assign(verdict_normalized=np.where(kis, "false", msd["verdict_normalized"]))
+    out["sensitivity_kismen_models"] = pd.concat(
+        [effects(load(cache, "models"), "main (mixed)"),
+         effects(run_models(build_model_frame(alt, assign, lang, sent)), "FACTurk mapping (false)")],
+        ignore_index=True).query("outcome in ['false_verdict', 'rejected_verdict']")
+    c_alt = canon.copy()
+    kc = c_alt["verdict_original"].fillna("").str.strip().str.lower().eq("kısmen yanlış")
+    c_alt.loc[kc, "verdict_normalized"] = "false"
+    rows = []
+    for label, c in (("main (mixed)", canon), ("FACTurk mapping (false)", c_alt)):
+        sub = c[c["verdict_normalized"].isin(SUBSTANTIVE)]
+        for (g, o), d in sub.groupby(["group", "organisation"]):
+            if g in ("TR-IFCN", "TR-nonIFCN"):
+                rows.append({"mapping": label, "group": g, "organisation": o,
+                             "share_false": (d["verdict_normalized"] == "false").mean()})
+        for g, d in sub.groupby("group"):
+            p = d["verdict_normalized"].value_counts(normalize=True)
+            rows.append({"mapping": label, "group": g, "organisation": "(group)",
+                         "share_false": p.get("false", 0.0), "entropy_bits": float(-(p * np.log2(p)).sum())})
+    out["sensitivity_kismen_verdicts"] = pd.DataFrame(rows)
+
+    # 9. Verdict and length models on Turkish documents only (main: all groups with shared fixed effects)
+    tr = run_models(frame[frame["language"] == "tr"])
+    out["sensitivity_turkish_only_models"] = pd.concat(
+        [effects(load(cache, "models"), "all groups"), effects(tr, "Turkish documents only")], ignore_index=True
+    ).query("outcome in ['false_verdict', 'rejected_verdict', 'log_words']")
 
     export_tables(out, resolve_path(BASE, s["output"]["tables_dir"]))
     for k, v in out.items():

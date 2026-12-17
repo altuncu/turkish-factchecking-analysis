@@ -64,18 +64,29 @@ def main() -> None:
         old_keys = set(key(pd.read_csv(prev)))
     cur["stratum"] = np.where(cur.k.isin(old_keys), "retained", "new")
 
-    rows = []
+    # Stratified bootstrap: resample the annotated pairs within each stratum of each combination and recompute the
+    # stratum-weighted precision, so that the intervals match the weighted estimator.
+    rng = np.random.default_rng(int(settings["random_seed"]))
+    B = 10000
+    rows, boots = [], {}
     n_pairs = pairs.groupby("combo").size()
     for combo, g in cur.groupby("combo"):
         d = g[g.same_claim.isin(["0", "1"])]
-        y = (d.same_claim == "1").astype(int)
+        y = (d.same_claim == "1").astype(int).to_numpy()
+        st = d.stratum.to_numpy()
         k, n = int(y.sum()), len(d)
-        lo, hi = wilson(k, n)
-        p = k / n if n else np.nan
-        if strata is not None and n:
-            w = strata[strata.combo == combo].set_index("stratum").n_pairs
-            est = [(w.get(s, 0), y[d.stratum == s].mean()) for s in ("retained", "new") if (d.stratum == s).any()]
-            p = sum(wi * pi for wi, pi in est) / sum(wi for wi, _ in est)
+        w = (strata[strata.combo == combo].set_index("stratum").n_pairs if strata is not None
+             else pd.Series({"retained": 1.0, "new": 0.0}))
+        present = [s for s in ("retained", "new") if (st == s).any()]
+        ws = np.array([float(w.get(s, 0)) for s in present])
+        ws = ws / ws.sum() if ws.sum() > 0 else np.full(len(present), 1 / len(present))
+        p = float(sum(wi * y[st == s].mean() for wi, s in zip(ws, present)))
+        draws = np.zeros(B)
+        for wi, s in zip(ws, present):
+            ys = y[st == s]
+            draws += wi * rng.choice(ys, size=(B, len(ys)), replace=True).mean(axis=1)
+        boots[combo] = draws
+        lo, hi = np.percentile(draws, [2.5, 97.5])
         a, b = combo.split(" / ")
         rows.append({"group_a": a, "group_b": b, "n_annotated": n, "n_same": k, "n_unsure": int((g.same_claim == "?").sum()),
                      "n_mnn_pairs": int(n_pairs[combo]), "precision": p, "ci_low": lo, "ci_high": hi})
@@ -85,10 +96,14 @@ def main() -> None:
     lo, hi = wilson(k, n)
     v = prec.dropna(subset=["precision"])
     weighted = float((v.precision * v.n_mnn_pairs).sum() / v.n_mnn_pairs.sum())
+    wsum = sum(n_pairs[c] for c in boots)
+    wdraws = sum(boots[c] * n_pairs[c] for c in boots) / wsum
+    wlo, whi = np.percentile(wdraws, [2.5, 97.5])
     prec = pd.concat([prec, pd.DataFrame([{"group_a": "All", "group_b": "unweighted / weighted", "n_annotated": n,
                                            "n_same": k, "n_unsure": int((cur.same_claim == "?").sum()), "n_mnn_pairs": int(len(pairs)),
                                            "precision": k / n, "ci_low": lo, "ci_high": hi,
-                                           "precision_weighted": weighted}])], ignore_index=True)
+                                           "precision_weighted": weighted, "weighted_ci_low": wlo,
+                                           "weighted_ci_high": whi}])], ignore_index=True)
     prec.to_csv(VALIDATION / "overlap_validation_precision.csv", index=False)
     print(prec.round(3).to_string(index=False))
 

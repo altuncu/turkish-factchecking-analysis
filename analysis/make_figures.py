@@ -156,7 +156,7 @@ def panel_events(axes, letters=None):
         ax.set_title(f"({letters[k]}) {title}" if letters else title, fontsize=7.5)
         ax.set_xlabel("Months from event")
     axes[0].set_ylabel("Share of documents (%)")
-    axes[0].legend(loc="upper left", fontsize=6.5)
+    # no legend: the event panels use the group colours and line styles of the topic-profile panel above them
 
 
 VERDICTS = ["true", "mixed", "misleading", "false", "unverifiable"]
@@ -279,7 +279,7 @@ def panel_knn(ax, fig):
 
 # ---------------------------------------------------------------------------------------------- paper figures
 def fig_production_response():
-    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.6), gridspec_kw={"width_ratios": [1, 1.1]})
+    fig, axes = plt.subplots(1, 2, figsize=(7.2, 2.25), gridspec_kw={"width_ratios": [1, 1.1]})
     panel_group_production(axes[0], per_org=True)
     axes[0].set_title("(a) Reports per organisation and year")
     panel_first_verifier(axes[1])
@@ -289,18 +289,18 @@ def fig_production_response():
 
 
 def fig_topics_events():
-    fig = plt.figure(figsize=(7.2, 5.6))
+    fig = plt.figure(figsize=(7.2, 4.8))
     gs = fig.add_gridspec(2, 5, height_ratios=[1.55, 1], hspace=1.0)
     ax = fig.add_subplot(gs[0, :])
     panel_topic_profile(ax)
     ax.set_title("(a) Topic profiles (20 most prominent topics; ordered by the group with the highest share)")
     panel_events([fig.add_subplot(gs[1, i]) for i in range(5)], letters="bcdef")
-    fig.subplots_adjust(left=0.08, right=0.99, top=0.95, bottom=0.08, wspace=0.45)
+    fig.subplots_adjust(left=0.08, right=0.99, top=0.94, bottom=0.09, wspace=0.45)
     save(fig, "fig_topics_events")
 
 
 def fig_verdicts_models():
-    fig = plt.figure(figsize=(7.2, 5.0))
+    fig = plt.figure(figsize=(7.2, 4.35))
     gs = fig.add_gridspec(2, 4, height_ratios=[1.2, 1], hspace=0.55, wspace=0.35)
     ax = fig.add_subplot(gs[0, :2])
     panel_verdict_profile(ax)
@@ -311,12 +311,12 @@ def fig_verdicts_models():
     handles = panel_models([fig.add_subplot(gs[1, i]) for i in range(4)], letters="cdef")
     fig.legend(handles=handles, loc="lower center", ncol=3, bbox_to_anchor=(0.5, -0.01), title="Difference from TR-IFCN (95% CI):",
                title_fontsize=7)
-    fig.subplots_adjust(left=0.12, right=0.99, top=0.95, bottom=0.17)
+    fig.subplots_adjust(left=0.12, right=0.99, top=0.94, bottom=0.195)
     save(fig, "fig_verdicts_models")
 
 
 def fig_overlap_semantic():
-    fig = plt.figure(figsize=(7.2, 3.3))
+    fig = plt.figure(figsize=(7.2, 2.9))
     gs = fig.add_gridspec(1, 3, width_ratios=[1.45, 1, 1], wspace=0.95)
     ax = fig.add_subplot(gs[0])
     panel_overlap(ax, fig)
@@ -327,13 +327,13 @@ def fig_overlap_semantic():
     ax = fig.add_subplot(gs[2])
     panel_knn(ax, fig)
     ax.set_title("(c) Neighbours vs. corpus share")
-    fig.subplots_adjust(left=0.13, right=0.99, top=0.92, bottom=0.27)
+    fig.subplots_adjust(left=0.13, right=0.99, top=0.91, bottom=0.31)
     save(fig, "fig_overlap_semantic")
 
 
 def fig_depth():
     met = read("language_doc_metrics")
-    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.3))
+    fig, axes = plt.subplots(1, 3, figsize=(7.2, 2.0))
     for ax, col, title, log in [(axes[0], "n_chars", "(a) Full-text length (characters)", True),
                                 (axes[1], "n_sentences", "(b) Sentences", True),
                                 (axes[2], "numeric_per_100_words", "(c) Numeric tokens per 100 words", False)]:

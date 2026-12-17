@@ -1,0 +1,21 @@
+mapping,group,organisation,share_false,entropy_bits
+main (mixed),TR-IFCN,Doğrula,0.8097432521395656,
+main (mixed),TR-IFCN,Doğruluk Payı,0.8638826904686006,
+main (mixed),TR-IFCN,Teyit,0.22957942301007994,
+main (mixed),TR-nonIFCN,Günün Yalanları,1.0,
+main (mixed),TR-nonIFCN,Malumatfuruş,0.9755501222493888,
+main (mixed),TR-nonIFCN,Yalansavar,1.0,
+main (mixed),EN-IFCN,(group),0.6642027635593003,1.4734556030169081
+main (mixed),TR-IFCN,(group),0.5053794428434197,1.5003087035367755
+main (mixed),TR-State,(group),1.0,-0.0
+main (mixed),TR-nonIFCN,(group),0.9818181818181818,0.13110652958234503
+FACTurk mapping (false),TR-IFCN,Doğrula,0.8097432521395656,
+FACTurk mapping (false),TR-IFCN,Doğruluk Payı,0.9356072680905324,
+FACTurk mapping (false),TR-IFCN,Teyit,0.22957942301007994,
+FACTurk mapping (false),TR-nonIFCN,Günün Yalanları,1.0,
+FACTurk mapping (false),TR-nonIFCN,Malumatfuruş,0.9755501222493888,
+FACTurk mapping (false),TR-nonIFCN,Yalansavar,1.0,
+FACTurk mapping (false),EN-IFCN,(group),0.6642027635593003,1.4734556030169081
+FACTurk mapping (false),TR-IFCN,(group),0.5269932756964457,1.4106981029761658
+FACTurk mapping (false),TR-State,(group),1.0,-0.0
+FACTurk mapping (false),TR-nonIFCN,(group),0.9818181818181818,0.13110652958234503

@@ -1,0 +1,40 @@
+outcome,description,spec,group,coef,ci_low,ci_high,p_value,n,variant
+false_verdict,"P(verdict = false), percentage points",M0 group only,TR-nonIFCN,47.643873897645115,46.605349131170485,48.682398664119745,0.0,134489,all groups
+false_verdict,"P(verdict = false), percentage points",M0 group only,TR-State,49.4620557156916,48.5015292966113,50.42258213477189,0.0,134489,all groups
+false_verdict,"P(verdict = false), percentage points",M0 group only,EN-IFCN,15.879800189793096,14.881849806112275,16.877750573473918,1.5614490743020817e-213,134489,all groups
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-nonIFCN,48.496401923295096,47.40792921561704,49.584874630973154,0.0,134489,all groups
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-State,51.298406878456944,50.263817976471564,52.332995780442324,0.0,134489,all groups
+false_verdict,"P(verdict = false), percentage points",M1 + topic,EN-IFCN,16.85473126253359,15.814723604263932,17.89473892080325,2.0432317671600341e-221,134489,all groups
+false_verdict,"P(verdict = false), percentage points",M2 + topic + year,TR-nonIFCN,51.34962942408901,50.21169866740172,52.4875601807763,0.0,131713,all groups
+false_verdict,"P(verdict = false), percentage points",M2 + topic + year,EN-IFCN,20.18371519539788,19.112931807083726,21.254498583712035,8.988436223774177e-299,131713,all groups
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,TR-nonIFCN,8.700550170282506,7.991100828115504,9.409999512449508,1.1521597039909602e-127,134489,all groups
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,TR-State,10.518731988439312,9.929329171789718,11.108134805088905,4.8023818560987225e-268,134489,all groups
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,EN-IFCN,-14.367499449323851,-15.006891174516152,-13.72810772413155,0.0,134489,all groups
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-nonIFCN,10.51339483229906,9.736689212006366,11.290100452591753,4.388676450782794e-155,134489,all groups
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-State,12.892987278248702,12.183691843570458,13.602282712926947,5.4269158000116735e-278,134489,all groups
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,EN-IFCN,-13.83802370944488,-14.52727828016679,-13.148769138722969,0.0,134489,all groups
+rejected_verdict,"P(verdict = false or misleading), percentage points",M2 + topic + year,TR-nonIFCN,14.30518003547889,13.435971957293253,15.174388113664525,2.8491529081003417e-228,131713,all groups
+rejected_verdict,"P(verdict = false or misleading), percentage points",M2 + topic + year,EN-IFCN,-9.321320425149747,-10.028846675661589,-8.613794174637905,5.074727896337949e-147,131713,all groups
+log_words,log(1 + words in full text),M0 group only,TR-nonIFCN,0.22220640927212434,0.19577960674708625,0.24863321179716244,5.099369842950914e-61,136534,all groups
+log_words,log(1 + words in full text),M0 group only,TR-State,-1.8391177055828698,-1.8700677170903552,-1.8081676940753844,0.0,136534,all groups
+log_words,log(1 + words in full text),M0 group only,EN-IFCN,0.27113171714561035,0.2610700858319481,0.28119334845927263,0.0,136534,all groups
+log_words,log(1 + words in full text),M1 + topic,TR-nonIFCN,0.18849379682045006,0.16145072735585975,0.21553686628504037,1.7308341346901318e-42,136534,all groups
+log_words,log(1 + words in full text),M1 + topic,TR-State,-1.8416389939636786,-1.8731115471645428,-1.8101664407628144,0.0,136534,all groups
+log_words,log(1 + words in full text),M1 + topic,EN-IFCN,0.24361674821438145,0.23313113555818046,0.25410236087058247,0.0,136534,all groups
+log_words,log(1 + words in full text),M2 + topic + year,TR-nonIFCN,0.18334789164056867,0.15655361388250322,0.21014216939863412,5.168165620894552e-41,133758,all groups
+log_words,log(1 + words in full text),M2 + topic + year,EN-IFCN,0.21061444287000167,0.19973604927371932,0.221492836466284,0.0,133758,all groups
+false_verdict,"P(verdict = false), percentage points",M0 group only,TR-nonIFCN,47.643873897481235,46.60534913101137,48.6823986639511,0.0,17585,Turkish documents only
+false_verdict,"P(verdict = false), percentage points",M0 group only,TR-State,49.462055715657236,48.501529296579044,50.42258213473543,0.0,17585,Turkish documents only
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-nonIFCN,47.60933082227706,46.49959836106961,48.71906328348451,0.0,17585,Turkish documents only
+false_verdict,"P(verdict = false), percentage points",M1 + topic,TR-State,50.48979388303949,49.39211355407555,51.58747421200343,0.0,17585,Turkish documents only
+false_verdict,"P(verdict = false), percentage points",M2 + topic + year,TR-nonIFCN,49.11141161539253,47.91923211550131,50.303591115283744,0.0,14809,Turkish documents only
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,TR-nonIFCN,8.70055017029099,7.991100828126932,9.409999512455048,1.1521597005735614e-127,17585,Turkish documents only
+rejected_verdict,"P(verdict = false or misleading), percentage points",M0 group only,TR-State,10.51873198847211,9.92932917182373,11.108134805120491,4.802381825644933e-268,17585,Turkish documents only
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-nonIFCN,9.469211071367905,8.694015775943186,10.244406366792624,1.1338941460296212e-126,17585,Turkish documents only
+rejected_verdict,"P(verdict = false or misleading), percentage points",M1 + topic,TR-State,11.987862500851632,11.253659093680138,12.722065908023126,1.0316541482500258e-224,17585,Turkish documents only
+rejected_verdict,"P(verdict = false or misleading), percentage points",M2 + topic + year,TR-nonIFCN,9.554395456334149,8.674030344983384,10.434760567684913,2.106139180303645e-100,14809,Turkish documents only
+log_words,log(1 + words in full text),M0 group only,TR-nonIFCN,0.22220640927119298,0.19577960674619696,0.248633211796189,5.099369846562604e-61,18541,Turkish documents only
+log_words,log(1 + words in full text),M0 group only,TR-State,-1.83911770558323,-1.870067717090711,-1.808167694075749,0.0,18541,Turkish documents only
+log_words,log(1 + words in full text),M1 + topic,TR-nonIFCN,0.189045350787618,0.16162086402062187,0.21646983755461413,1.3535911623255444e-41,18541,Turkish documents only
+log_words,log(1 + words in full text),M1 + topic,TR-State,-1.8186174364353058,-1.8511666200333194,-1.7860682528372922,0.0,18541,Turkish documents only
+log_words,log(1 + words in full text),M2 + topic + year,TR-nonIFCN,0.2567860269176815,0.22959757672397474,0.28397447711138823,1.6766220106159177e-76,15765,Turkish documents only
